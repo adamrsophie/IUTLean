@@ -1,0 +1,1829 @@
+{
+ "IUT.Applications.DupuyHilado.dh_explicit_pre_result": {
+  "binders": {
+   "hF": {
+    "class": "side",
+    "note": "[F:Q] > 0"
+   },
+   "hPi": {
+    "class": "side",
+    "note": "π(B) ≥ 0"
+   },
+   "hinf": {
+    "class": "claim",
+    "note": "the infinite place estimate (8.3)"
+   },
+   "hl": {
+    "class": "side",
+    "note": "l ≥ 5, the range of the prime l"
+   },
+   "hlarge": {
+    "class": "claim",
+    "note": "the large place estimate (8.4) with the coefficient (l+5)/2 of its proof, and (8.5)"
+   },
+   "hlogB": {
+    "class": "side",
+    "note": "ln B ≥ 1/2, used to absorb the +1 of the small places"
+   },
+   "hred": {
+    "class": "conclusion_form",
+    "note": "display (8.9), which the authors derive from their Theorem 7.5.1 (their form of Corollary 3.12) and Claim 5.0.1; the decisive comparison of the chain enters here"
+   },
+   "hsmall": {
+    "class": "claim",
+    "note": "the small place estimate (8.7), with +1"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "Displays (8.3) to (8.9) for an actual elliptic curve, and through (8.9) the authors' Theorem 7.5.1, which is their form of IUT III Corollary 3.12.",
+  "page_hypotheses": [
+   "(per record DH.PS.Thm8_2_1.frag.dh_explicit_szpiro_steps, pages 30 to 35 of the cited paper) l ≥ 5, [F:Q] > 0, ln B ≥ 1/2; displays (8.9), (8.7), (8.4) with (8.5), (8.3)."
+  ],
+  "paper_objects": "None: every quantity is a free real number; no elliptic curve, field or conductor occurs.",
+  "summary": "Real arithmetic of the last step of Dupuy and Hilado Theorem 8.2.1; the reduced form of their version of Corollary 3.12 (hred) and the three place estimates enter as hypotheses."
+ },
+ "IUT.Applications.DupuyHilado.dh_probSzpiro_of_intermediate": {
+  "binders": {
+   "hD": {
+    "class": "side",
+    "note": "the log-different is nonnegative"
+   },
+   "hP0": {
+    "class": "side",
+    "note": "0 ≤ Punr p on S"
+   },
+   "hP1": {
+    "class": "side",
+    "note": "Punr p ≤ 1 on S"
+   },
+   "hinter": {
+    "class": "conclusion_form",
+    "note": "the first display of the proof, derived by the authors from their Theorem 7.5.1 (their form of Corollary 3.12) and further bounds"
+   },
+   "hl": {
+    "class": "side",
+    "note": "l = 2n + 1"
+   },
+   "hn": {
+    "class": "side",
+    "note": "n ≥ 2, so l ≥ 5"
+   },
+   "hq": {
+    "class": "claim",
+    "note": "display (3.2), deg(P_q) = ln|Δ|/(2l[F:Q]), from Tate uniformization"
+   },
+   "hθ": {
+    "class": "claim",
+    "note": "the pilot relation below (3.3); proved only for pilot degrees given as data, not from an elliptic curve"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The first display of the proof of Theorem 7.12.1 for an actual curve, which carries the authors' form of Corollary 3.12.",
+  "page_hypotheses": [
+   "(per record DH.PS.Thm7_12_1.frag.dh_probSzpiro_of_intermediate, pages 27 and 28 of the cited paper) l = 2n + 1 ≥ 5; the first display of the proof; display (3.2); the pilot relation below (3.3)."
+  ],
+  "paper_objects": "None: X, dq, dθ and the functions on primes are free.",
+  "summary": "Real arithmetic after the first display of the proof of Dupuy and Hilado Theorem 7.12.1; the display itself (hinter), which rests on their form of Corollary 3.12, is a hypothesis."
+ },
+ "IUT.Applications.ZhouExplicit.abcWithExponent_of_zhouCorollary33": {
+  "binders": {
+   "h": {
+    "class": "claim",
+    "note": "Zhou I Corollary 3.3 (ZhouCorollary33, unfolded below), an external claim"
+   },
+   "hκ": {
+    "class": "side",
+    "note": "κ > 3/2"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "Zhou I Corollary 3.3 itself, which rests on Theorem 3.2 (i) and through it on the author's version of Corollary 3.12.",
+  "page_hypotheses": [
+   "(per record ZHOU1.Cor3_3.frag.fixed_exponent, page 29 of the cited paper) κ > 3/2."
+  ],
+  "paper_objects": "None needed: both sides are closed Diophantine statements about integers.",
+  "summary": "Zhou I Corollary 3.3, stated as a proposition and assumed, gives the weak abc form with every exponent above 3/2."
+ },
+ "IUT.Applications.ZhouExplicit.zhouCorollary33_of_theorem32i": {
+  "binders": {
+   "h": {
+    "class": "claim",
+    "note": "Zhou I Theorem 3.2 (i) (ZhouTheorem32i), an external claim"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "Zhou I Theorem 3.2 (i).",
+  "page_hypotheses": [
+   "(per record ZHOU1.Cor3_3.frag.from_thm32, page 29 of the cited paper) none beyond Theorem 3.2 (i)."
+  ],
+  "paper_objects": "None needed: closed statements about integers.",
+  "summary": "Zhou I Theorem 3.2 (i), assumed, implies Zhou I Corollary 3.3."
+ },
+ "IUT.Applications.ZhouExplicit.zhouTheorem32i_of_nLevel": {
+  "binders": {
+   "h": {
+    "class": "claim",
+    "note": "(3-2-eq4) of Zhou I for log N ≥ 680 (ZhouNLevelBound 680)"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "The proof of (3-2-eq4), which uses the author's Propositions 1.9, 2.7 and 2.9.",
+  "page_hypotheses": [
+   "(per record ZHOU1.Thm3_2.frag.transfer, pages 28 and 29 of the cited paper) none beyond (3-2-eq4)."
+  ],
+  "paper_objects": "None needed: closed statements about integers.",
+  "summary": "The bound (3-2-eq4) for log N ≥ 680, assumed, implies Zhou I Theorem 3.2 (i)."
+ },
+ "IUT.Applications.ZhouExplicit.zhou_prop110_of_model": {
+  "binders": {
+   "hP": {
+    "class": "side",
+    "note": "the elements of P are at least 2"
+   },
+   "harc": {
+    "class": "claim",
+    "note": "Zhou I Lemma 1.5"
+   },
+   "hd": {
+    "class": "side",
+    "note": "d_p ≥ 1 − 1/e_p"
+   },
+   "hdint": {
+    "class": "side",
+    "note": "d_p ∈ (1/e_p)ℤ"
+   },
+   "he": {
+    "class": "side",
+    "note": "e_p ≥ 1"
+   },
+   "hloc": {
+    "class": "claim",
+    "note": "Zhou I Lemma 1.4 (1.1) at the diagonal tuple"
+   },
+   "hm": {
+    "class": "side",
+    "note": "m ≥ 2"
+   },
+   "hmodel": {
+    "class": "conclusion_form",
+    "note": "Zhou I Proposition 1.9 in numerical form, the author's version of IUT III Corollary 3.12; the decisive comparison enters here"
+   },
+   "hq": {
+    "class": "side",
+    "note": "2l divides e_p v_p"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "Proposition 1.9 and Lemmas 1.4, 1.5 of Zhou I for actual data, and the primes outside P.",
+  "page_hypotheses": [
+   "(per record ZHOU1.Prop1_10.frag.model_chain, pages 11 to 13 of the cited paper) l = 2m + 1 with m ≥ 2; e_p ≥ 1; d_p in (1/e_p)ℤ, d_p ≥ 1 − 1/e_p; 2l divides e_p v_p; Lemma 1.4 (1.1), Lemma 1.5, Proposition 1.9."
+  ],
+  "paper_objects": "None: the volumes are free real functions; the sum is over a finite set P only.",
+  "summary": "Real arithmetic of Zhou I Proposition 1.10 up to (1.11-eq7); hmodel, the numerical form of the author's version of Corollary 3.12, is a hypothesis."
+ },
+ "IUT.Applications.ZhouExplicit.zhou_prop27_of_cor113": {
+  "binders": {
+   "hRl": {
+    "class": "side",
+    "note": "log rad N_l ≥ 0"
+   },
+   "hcor": {
+    "class": "claim",
+    "note": "Zhou I Corollary 1.13 for the dataset of type (l, N², N'²) with e_0 = 3"
+   },
+   "hl": {
+    "class": "side",
+    "note": "l ≥ 5"
+   }
+  },
+  "flags": [
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "Zhou I Corollary 1.13 for the Frey and Hellegouarch curves of Proposition 2.5 and Lemma 2.6.",
+  "page_hypotheses": [
+   "(per record ZHOU1.Prop2_7.frag.from_cor113, page 21 of the cited paper) l ≥ 5, log rad N_l ≥ 0, Corollary 1.13."
+  ],
+  "paper_objects": "None: free real numbers.",
+  "summary": "Real arithmetic of Zhou I Proposition 2.7 from Corollary 1.13 in real-number form (hcor), which is a hypothesis."
+ },
+ "IUT.CompactlyBounded.abc_on_arch_of_cbDegreeOne": {
+  "binders": {
+   "#5": {
+    "class": "side",
+    "note": "ε > 0"
+   },
+   "h": {
+    "class": "claim",
+    "note": "cbDegreeAtMostStatement K 1, the degree one piece of GenEll Theorem 2.1 (ii)"
+   },
+   "hV": {
+    "class": "regularity",
+    "note": "the support of K is {∞} only, a choice of this lemma"
+   }
+  },
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {
+   "IUT.CompactlyBounded.CompactlyBoundedSubset": "inhabited by concrete subsets of the library: cbDisk (support {∞}, a disk around 1/2) and cbTwoAdic (support {2, ∞}). The interface has instances; what is open is the statement assumed."
+  },
+  "missing_implication": "cbDegreeAtMostStatement K 1, which is a consequence of the open statements of the papers.",
+  "page_hypotheses": [
+   "(per record IUT4.ThmA.frag.compactly_bounded_degree_one_abc, page 3) none printed: the degree one statements are auxiliary statements of the library."
+  ],
+  "paper_objects": "K is a compactly bounded subset; the statement it assumes is open.",
+  "summary": "The degree one compactly bounded statement for a subset supported at infinity only gives abc on the triples with a/c in the archimedean domain. A model test per its record."
+ },
+ "IUT.CompactlyBounded.genEllTheorem2_1ii_of_boundedDegree": {
+  "binders": {
+   "h": {
+    "class": "claim",
+    "note": "VojtaLineMinusThreePointsBoundedDegree, the instance (P, C) of GenEll Theorem 2.1 (i) and of IUT IV Corollary 2.3; open"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "The bounded degree Vojta statement for the projective line minus three points.",
+  "page_hypotheses": [
+   "(per record GENELL.Thm2_1.frag.genell_i_implies_ii, page 11 of the cited paper) the instance (P, C) of Theorem 2.1 (i)."
+  ],
+  "paper_objects": "The statements are about number fields and heights defined in the library; the assumed statement is open.",
+  "summary": "The direction (i) implies (ii) of GenEll Theorem 2.1, immediate from the definitions; the bounded degree Vojta statement is assumed."
+ },
+ "IUT.CompactlyBounded.iutIVCor2_3ReducedForm_of_genEll": {
+  "binders": {
+   "h": {
+    "class": "claim",
+    "note": "genEllTheorem2_1iiStatement {2}, open"
+   }
+  },
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The converse reduction of page 55 and Corollary 2.2 (i) to (iii).",
+  "page_hypotheses": [
+   "(per record IUT4.Cor2_3.frag.reduced_form_of_genell, pages 41 and 55) GenEll Theorem 2.1 (ii) with support containing 2."
+  ],
+  "paper_objects": "As for the previous entry.",
+  "summary": "GenEll Theorem 2.1 (ii) for Σ = {2} implies the reduced form of IUT IV Corollary 2.3, by dropping a condition. A model test per its record: page 55 prints the converse."
+ },
+ "IUT.ExplicitEstimates.abcWithExponent_three_add_of_thm5_4Claim": {
+  "binders": {
+   "#3": {
+    "class": "side",
+    "note": "ε > 0"
+   },
+   "h": {
+    "class": "claim",
+    "note": "Thm5_4Claim, Theorem 5.4 of the explicit estimates paper"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "Thm5_4Claim itself, a claim of the explicit estimates paper that rests on IUT.",
+  "page_hypotheses": [
+   "(per record EXPL.Thm5_4.frag.abc_three, pages 46 to 48 of the cited paper) ε > 0."
+  ],
+  "paper_objects": "None needed: closed statements about integers.",
+  "summary": "Thm5_4Claim, assumed, gives abc with exponent 3 + ε."
+ },
+ "IUT.ExplicitEstimates.abcWithExponent_three_halves_add_of_thm5_3iiRationalClaim": {
+  "binders": {
+   "#3": {
+    "class": "side",
+    "note": "ε > 0"
+   },
+   "h": {
+    "class": "claim",
+    "note": "Thm5_3iiRationalClaim, the case L = ℚ of Theorem 5.3 (ii) of the explicit estimates paper"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "Thm5_3iiRationalClaim itself, a claim of the explicit estimates paper that rests on IUT.",
+  "page_hypotheses": [
+   "(per record EXPL.Thm5_3.frag.abc_three_halves, pages 43 to 45 of the cited paper) ε > 0."
+  ],
+  "paper_objects": "None needed: closed statements about integers.",
+  "summary": "Thm5_3iiRationalClaim, assumed, gives abc with exponent 3/2 + ε."
+ },
+ "IUT.ExplicitEstimates.c_le_of_thm5_3iiRationalClaim": {
+  "binders": {
+   "h": {
+    "class": "claim",
+    "note": "Thm5_3iiRationalClaim, a claim of the explicit estimates paper"
+   },
+   "ha": {
+    "class": "page",
+    "note": "0 < a"
+   },
+   "hab": {
+    "class": "page",
+    "note": "a, b coprime"
+   },
+   "habc": {
+    "class": "page",
+    "note": "a + b = c"
+   },
+   "hb": {
+    "class": "page",
+    "note": "0 < b"
+   },
+   "hε0": {
+    "class": "page",
+    "note": "0 < ε"
+   },
+   "hε1": {
+    "class": "page",
+    "note": "ε ≤ 1"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "Thm5_3iiRationalClaim itself.",
+  "page_hypotheses": [
+   "(per record EXPL.Thm5_3.frag.c_bound, pages 43 to 45 of the cited paper) 0 < a, 0 < b, gcd(a, b) = 1, a + b = c, 0 < ε ≤ 1."
+  ],
+  "paper_objects": "None needed: integers.",
+  "summary": "Thm5_3iiRationalClaim, assumed, applied to one coprime triple."
+ },
+ "IUT.ExplicitEstimates.c_le_of_thm5_4Claim": {
+  "binders": {
+   "h": {
+    "class": "claim",
+    "note": "Thm5_4Claim, a claim of the explicit estimates paper"
+   },
+   "ha": {
+    "class": "page",
+    "note": "0 < a"
+   },
+   "hab": {
+    "class": "page",
+    "note": "a, b coprime"
+   },
+   "habc": {
+    "class": "page",
+    "note": "a + b = c"
+   },
+   "hb": {
+    "class": "page",
+    "note": "0 < b"
+   },
+   "hε0": {
+    "class": "page",
+    "note": "0 < ε"
+   },
+   "hε1": {
+    "class": "page",
+    "note": "ε ≤ 1"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "Thm5_4Claim itself.",
+  "page_hypotheses": [
+   "(per record EXPL.Thm5_4.frag.c_bound, pages 46 to 48 of the cited paper) 0 < a, 0 < b, gcd(a, b) = 1, a + b = c, 0 < ε ≤ 1."
+  ],
+  "paper_objects": "None needed: integers.",
+  "summary": "Thm5_4Claim, assumed, applied to one coprime triple."
+ },
+ "IUT.ExplicitEstimates.cor5_8_of_thm5_3iiRationalClaim_of_lemma5_7Claim": {
+  "binders": {
+   "h53": {
+    "class": "claim",
+    "note": "Thm5_3iiRationalClaim"
+   },
+   "h57": {
+    "class": "claim",
+    "note": "Lemma5_7Claim, elementary and proved in the paper, not proved here"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "Theorem 5.3 (ii) of the explicit estimates paper; Lemma 5.7 could be proved in Lean.",
+  "page_hypotheses": [
+   "(per record EXPL.Cor5_8.frag.conditional, pages 53 to 54 of the cited paper) Theorem 5.3 (ii), Lemma 5.7."
+  ],
+  "paper_objects": "None needed: integers.",
+  "summary": "Theorem 5.3 (ii) (case L = ℚ) and Lemma 5.7 of the explicit estimates paper, assumed, give Corollary 5.8 (Fermat for primes above 1.615·10^14)."
+ },
+ "IUT.PaperI.Capsule": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {
+   "IUT.PaperI.Capsule": "a structure of data with no proposition field: every finite index type with a family of objects is a term; no declaration of the library builds one with the constructor."
+  },
+  "missing_implication": "None for the definition itself; its use needs the categories of IUT I (Frobenioids, Hodge theaters), which are not formalized.",
+  "page_hypotheses": [
+   "(per record IUT1.Sec0.Capsule, 33 to 34) none: a definition."
+  ],
+  "paper_objects": "A definition for an arbitrary category; it applies to the categories of the papers once they are defined, which they are not in the library.",
+  "summary": "A capsule: a finite family of objects of a category, as on page 33 to 34 per record."
+ },
+ "IUT.PaperI.Capsule.capsuleFullPolyMorphism": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {
+   "IUT.PaperI.Capsule": "a structure of data with no proposition field: every finite index type with a family of objects is a term; no declaration of the library builds one with the constructor."
+  },
+  "missing_implication": "None for the definition itself; its use needs the categories of IUT I (Frobenioids, Hodge theaters), which are not formalized.",
+  "page_hypotheses": [
+   "(per record IUT1.Sec0.CapsuleFullPolyMorphism, 34) none: a definition."
+  ],
+  "paper_objects": "A definition for an arbitrary category; it applies to the categories of the papers once they are defined, which they are not in the library.",
+  "summary": "The capsule-full poly-morphism attached to an injection of index sets."
+ },
+ "IUT.PaperI.IsPolyAut": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None for the definition itself; the categories of IUT I are not formalized.",
+  "page_hypotheses": [
+   "(per record IUT1.Sec0.PolyAutomorphism, 33) none: a definition."
+  ],
+  "paper_objects": "A definition for an arbitrary category; see IUT.PaperI.Capsule.",
+  "summary": "A poly-automorphism."
+ },
+ "IUT.PaperI.IsPolyIso": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None for the definition itself; the categories of IUT I are not formalized.",
+  "page_hypotheses": [
+   "(per record IUT1.Sec0.PolyIsomorphism, 33) none: a definition."
+  ],
+  "paper_objects": "A definition for an arbitrary category; see IUT.PaperI.Capsule.",
+  "summary": "A poly-isomorphism."
+ },
+ "IUT.PaperI.PolyMorphism": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None for the definition itself; the categories of IUT I are not formalized.",
+  "page_hypotheses": [
+   "(per record IUT1.Sec0.PolyMorphism, 33) none: a definition."
+  ],
+  "paper_objects": "A definition for an arbitrary category; see IUT.PaperI.Capsule.",
+  "summary": "A poly-morphism: a set of morphisms."
+ },
+ "IUT.PaperI.PolyMorphism.comp": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None for the definition itself; the categories of IUT I are not formalized.",
+  "page_hypotheses": [
+   "(per record IUT1.Sec0.PolyMorphismComposite, 33) none: a definition."
+  ],
+  "paper_objects": "A definition for an arbitrary category; see IUT.PaperI.Capsule.",
+  "summary": "The composite of poly-morphisms."
+ },
+ "IUT.PaperI.fullPolyIso": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None for the definition itself; the categories of IUT I are not formalized.",
+  "page_hypotheses": [
+   "(per record IUT1.Sec0.FullPolyIsomorphism, 33) none: a definition."
+  ],
+  "paper_objects": "A definition for an arbitrary category; see IUT.PaperI.Capsule.",
+  "summary": "The full poly-isomorphism."
+ },
+ "IUT.PaperIII.Corollary312.ComparisonSetting": {
+  "binders": {
+   "isHullMap": {
+    "class": "page",
+    "note": "IsHullMap: the hull axioms (P1) to (P3) and ℍ ⊆ ℙ, φ(ℙ) ⊆ ℍ"
+   },
+   "union_mem": {
+    "class": "regularity",
+    "note": "the union of the possible images lies in the hull domain; per the module, the paper does not say that this union is a direct product region; a choice"
+   }
+  },
+  "flags": [
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.ComparisonSetting": "inhabited by the interval model IntervalExample.setting on ℝ (a model test); IndeterminacyOrbit.toSetting builds a setting from abstract inputs. No setting is built from objects of the papers."
+  },
+  "missing_implication": "A term built from initial Θ-data. The containment of the q-pilot region in the hull of the union of the possible images, for regions that the papers produce; per the record, the text asserts only the numerical inclusion of Step (xi-f), page 184, so even the containment is a sufficient route chosen here, not a quotation. Also finiteness of the hull (page 175, compactness) and the construction of every region from initial Θ-data and Theorem 3.11.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.ComparisonSetting, pages 115 to 117, 127, 173 to 175, 181 to 184) the hull axioms (P1) to (P3)."
+  ],
+  "paper_objects": "None in Lean. An instance would take X to be the space in which the regions of Corollary 3.12 lie, the q-pilot region and the possible images of a Θ-pilot object under (Ind1), (Ind2), (Ind3), the holomorphic hull of Remark 3.9.5 and the normalized log-volume of Proposition 3.9; none of these is constructed in the library. The only terms are the interval models on ℝ (IntervalExample, TwoPlaceExample) and the generic constructors padicRegionComparison (a p-adic Haar measure) and IndeterminacyOrbit.toSetting (images as an orbit of two subgroups), which take the regions, the hull and the images as inputs; none is built from initial Θ-data.",
+  "summary": "The measure form of the interface of Corollary 3.12: regions, hull and possible images are inputs; no field states the comparison."
+ },
+ "IUT.PaperIII.Corollary312.ComparisonSetting.Containment": {
+  "binders": {},
+  "flags": [
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.ComparisonSetting": "inhabited by the interval model IntervalExample.setting on ℝ (a model test); IndeterminacyOrbit.toSetting builds a setting from abstract inputs. No setting is built from objects of the papers."
+  },
+  "missing_implication": "The containment of the q-pilot region in the hull of the union of the possible images, for regions that the papers produce; per the record, the text asserts only the numerical inclusion of Step (xi-f), page 184, so even the containment is a sufficient route chosen here, not a quotation. Also finiteness of the hull (page 175, compactness) and the construction of every region from initial Θ-data and Theorem 3.11.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.Containment, pages 115 to 117, 127, 173 to 175, 181 to 184) not stated by the text: Steps (xi-c) and (xi-d), pages 182 and 183, say \"linked/related\"."
+  ],
+  "paper_objects": "None in Lean. An instance would take X to be the space in which the regions of Corollary 3.12 lie, the q-pilot region and the possible images of a Θ-pilot object under (Ind1), (Ind2), (Ind3), the holomorphic hull of Remark 3.9.5 and the normalized log-volume of Proposition 3.9; none of these is constructed in the library. The only terms are the interval models on ℝ (IntervalExample, TwoPlaceExample) and the generic constructors padicRegionComparison (a p-adic Haar measure) and IndeterminacyOrbit.toSetting (images as an orbit of two subgroups), which take the regions, the hull and the images as inputs; none is built from initial Θ-data.",
+  "summary": "The region form of the comparison: the q-pilot region lies in the hull of the union. A definition; it is the hypothesis of the bridges below."
+ },
+ "IUT.PaperIII.Corollary312.ComparisonSetting.LogVolumeComparison": {
+  "binders": {},
+  "flags": [
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.ComparisonSetting": "inhabited by the interval model IntervalExample.setting on ℝ (a model test); IndeterminacyOrbit.toSetting builds a setting from abstract inputs. No setting is built from objects of the papers."
+  },
+  "missing_implication": "Its derivation, Theorem 3.11 and Steps (i) to (xi-e).",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.LogVolumeComparison, pages 115 to 117, 127, 173 to 175, 181 to 184) the inclusion of Step (xi-f), page 184."
+  ],
+  "paper_objects": "None in Lean. An instance would take X to be the space in which the regions of Corollary 3.12 lie, the q-pilot region and the possible images of a Θ-pilot object under (Ind1), (Ind2), (Ind3), the holomorphic hull of Remark 3.9.5 and the normalized log-volume of Proposition 3.9; none of these is constructed in the library. The only terms are the interval models on ℝ (IntervalExample, TwoPlaceExample) and the generic constructors padicRegionComparison (a p-adic Haar measure) and IndeterminacyOrbit.toSetting (images as an orbit of two subgroups), which take the regions, the hull and the images as inputs; none is built from initial Θ-data.",
+  "summary": "The numerical form of the comparison, −|log(q)| ≤ −|log(Θ)|. A definition; it is the inequality conjunct of the conclusion of Corollary 3.12."
+ },
+ "IUT.PaperIII.Corollary312.ComparisonSetting.conclusion_iff": {
+  "binders": {
+   "hq0": {
+    "class": "side",
+    "note": "μ(q-pilot) ≠ 0, so −|log(q)| is not −∞"
+   },
+   "hq1": {
+    "class": "side",
+    "note": "μ(q-pilot) < 1, the sign condition |log(q)| > 0 of page 174 for log μ"
+   },
+   "hΘ": {
+    "class": "regularity",
+    "note": "μ(hull) ≠ 0, so −|log(Θ)| ≠ −∞, the value set ℝ ∪ {+∞}"
+   }
+  },
+  "flags": [
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.ComparisonSetting": "inhabited by the interval model IntervalExample.setting on ℝ (a model test); IndeterminacyOrbit.toSetting builds a setting from abstract inputs. No setting is built from objects of the papers."
+  },
+  "joint": "jointly satisfied in IntervalExample (example_bridge_hypotheses) and with the conclusion false in example_comparison_fails.",
+  "missing_implication": "None for the equivalence; it shows that the conclusion is LogVolumeComparison plus finiteness, so any theorem assuming LogVolumeComparison assumes the inequality of the statement.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.conclusion_iff, pages 115 to 117, 127, 173 to 175, 181 to 184) |log(q)| > 0."
+  ],
+  "paper_objects": "None in Lean. An instance would take X to be the space in which the regions of Corollary 3.12 lie, the q-pilot region and the possible images of a Θ-pilot object under (Ind1), (Ind2), (Ind3), the holomorphic hull of Remark 3.9.5 and the normalized log-volume of Proposition 3.9; none of these is constructed in the library. The only terms are the interval models on ℝ (IntervalExample, TwoPlaceExample) and the generic constructors padicRegionComparison (a p-adic Haar measure) and IndeterminacyOrbit.toSetting (images as an orbit of two subgroups), which take the regions, the hull and the images as inputs; none is built from initial Θ-data.",
+  "summary": "For a setting, the conclusion of Corollary 3.12 for the numbers it defines is equivalent to finiteness of the hull and LogVolumeComparison: an unfolding, nothing derived."
+ },
+ "IUT.PaperIII.Corollary312.ComparisonSetting.conclusion_of_containment": {
+  "binders": {
+   "hcont": {
+    "class": "conclusion_form",
+    "note": "Containment: the q-pilot region lies in the hull of the union of the possible images, which implies LogVolumeComparison, the inequality of the conclusion (logVolumeComparison_of_containment)"
+   },
+   "hfin": {
+    "class": "claim",
+    "note": "μ(hull) ≠ ∞, the finiteness conjunct of the conclusion, argued on page 175 from compactness"
+   },
+   "hq0": {
+    "class": "side",
+    "note": "μ(q-pilot) ≠ 0"
+   },
+   "hq1": {
+    "class": "side",
+    "note": "μ(q-pilot) < 1, the sign condition of page 174"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.ComparisonSetting": "inhabited by the interval model IntervalExample.setting on ℝ (a model test); IndeterminacyOrbit.toSetting builds a setting from abstract inputs. No setting is built from objects of the papers."
+  },
+  "joint": "jointly satisfied in the interval model (example_bridge_hypotheses).",
+  "missing_implication": "The containment of the q-pilot region in the hull of the union of the possible images, for regions that the papers produce; per the record, the text asserts only the numerical inclusion of Step (xi-f), page 184, so even the containment is a sufficient route chosen here, not a quotation. Also finiteness of the hull (page 175, compactness) and the construction of every region from initial Θ-data and Theorem 3.11.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.conclusion_of_containment, pages 115 to 117, 127, 173 to 175, 181 to 184) |log(q)| > 0; finiteness of −|log(Θ)| (page 175)."
+  ],
+  "paper_objects": "None in Lean. An instance would take X to be the space in which the regions of Corollary 3.12 lie, the q-pilot region and the possible images of a Θ-pilot object under (Ind1), (Ind2), (Ind3), the holomorphic hull of Remark 3.9.5 and the normalized log-volume of Proposition 3.9; none of these is constructed in the library. The only terms are the interval models on ℝ (IntervalExample, TwoPlaceExample) and the generic constructors padicRegionComparison (a p-adic Haar measure) and IndeterminacyOrbit.toSetting (images as an orbit of two subgroups), which take the regions, the hull and the images as inputs; none is built from initial Θ-data.",
+  "summary": "Containment plus finiteness gives the conclusion of Corollary 3.12 for the numbers of a setting. The containment is the region form of the comparison that the proof of the corollary is about."
+ },
+ "IUT.PaperIII.Corollary312.ComparisonSetting.logVolumeComparison_of_containment": {
+  "binders": {
+   "h": {
+    "class": "conclusion_form",
+    "note": "Containment, the region form of the comparison; the conclusion LogVolumeComparison is the numerical form"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.ComparisonSetting": "inhabited by the interval model IntervalExample.setting on ℝ (a model test); IndeterminacyOrbit.toSetting builds a setting from abstract inputs. No setting is built from objects of the papers."
+  },
+  "missing_implication": "The containment of the q-pilot region in the hull of the union of the possible images, for regions that the papers produce; per the record, the text asserts only the numerical inclusion of Step (xi-f), page 184, so even the containment is a sufficient route chosen here, not a quotation. Also finiteness of the hull (page 175, compactness) and the construction of every region from initial Θ-data and Theorem 3.11.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.StepXI.f.frag.logVolumeComparison_of_containment, pages 115 to 117, 127, 173 to 175, 181 to 184) none beyond the containment."
+  ],
+  "paper_objects": "None in Lean. An instance would take X to be the space in which the regions of Corollary 3.12 lie, the q-pilot region and the possible images of a Θ-pilot object under (Ind1), (Ind2), (Ind3), the holomorphic hull of Remark 3.9.5 and the normalized log-volume of Proposition 3.9; none of these is constructed in the library. The only terms are the interval models on ℝ (IntervalExample, TwoPlaceExample) and the generic constructors padicRegionComparison (a p-adic Haar measure) and IndeterminacyOrbit.toSetting (images as an orbit of two subgroups), which take the regions, the hull and the images as inputs; none is built from initial Θ-data.",
+  "summary": "Containment implies LogVolumeComparison, by monotonicity of the log-volume."
+ },
+ "IUT.PaperIII.Corollary312.IntervalExample.example_bridge_hypotheses": {
+  "binders": {},
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {},
+  "missing_implication": "Not applicable; a model test shows only that the interface is not vacuous.",
+  "page_hypotheses": [
+   "none: a closed statement about intervals of ℝ."
+  ],
+  "paper_objects": "Not about the papers: Lebesgue measure on ℝ and an interval hull.",
+  "summary": "In the interval model every hypothesis of the bridge holds. A model test."
+ },
+ "IUT.PaperIII.Corollary312.IntervalExample.example_comparison_fails": {
+  "binders": {},
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {},
+  "missing_implication": "Not applicable; a model test shows only that the interface is not vacuous.",
+  "page_hypotheses": [
+   "none: a closed statement about intervals of ℝ."
+  ],
+  "paper_objects": "Not about the papers: Lebesgue measure on ℝ and an interval hull.",
+  "summary": "In the interval model with q-pilot region [0, 3/4] every side hypothesis holds and the comparison and the conclusion fail: the side hypotheses do not imply the comparison. A model test."
+ },
+ "IUT.PaperIII.Corollary312.IntervalExample.example_union_matters": {
+  "binders": {},
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {},
+  "missing_implication": "Not applicable; a model test shows only that the interface is not vacuous.",
+  "page_hypotheses": [
+   "none: a closed statement about intervals of ℝ."
+  ],
+  "paper_objects": "Not about the papers: Lebesgue measure on ℝ and an interval hull.",
+  "summary": "In the interval model the hull of the union contains the q-pilot region while no single image does. A model test."
+ },
+ "IUT.PaperIII.Corollary312.RegionComparison": {
+  "binders": {
+   "isHullMap": {
+    "class": "page",
+    "note": "the hull axioms (P1) to (P3)"
+   },
+   "logVol_mono": {
+    "class": "regularity",
+    "note": "monotonicity of the abstract log-volume into the hull domain; the normalization of Proposition 3.9 (i) is not modeled"
+   },
+   "union_mem": {
+    "class": "regularity",
+    "note": "the union of the possible images lies in the hull domain; a choice"
+   }
+  },
+  "flags": [
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.RegionComparison": "inhabited through ComparisonSetting.toRegionComparison of the interval model, and by the generic constructor padicRegionComparison, whose regions and hull are inputs. No term is built from objects of the papers."
+  },
+  "missing_implication": "A term built from initial Θ-data with the normalized log-volume of Proposition 3.9. The containment of the q-pilot region in the hull of the union of the possible images, for regions that the papers produce; per the record, the text asserts only the numerical inclusion of Step (xi-f), page 184, so even the containment is a sufficient route chosen here, not a quotation. Also finiteness of the hull (page 175, compactness) and the construction of every region from initial Θ-data and Theorem 3.11.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.RegionComparison, pages 95 to 97, 173 to 174) the hull axioms (P1) to (P3)."
+  ],
+  "paper_objects": "None in Lean. An instance would take X to be the space in which the regions of Corollary 3.12 lie, the q-pilot region and the possible images of a Θ-pilot object under (Ind1), (Ind2), (Ind3), the holomorphic hull of Remark 3.9.5 and the normalized log-volume of Proposition 3.9; none of these is constructed in the library. The only terms are the interval models on ℝ (IntervalExample, TwoPlaceExample) and the generic constructors padicRegionComparison (a p-adic Haar measure) and IndeterminacyOrbit.toSetting (images as an orbit of two subgroups), which take the regions, the hull and the images as inputs; none is built from initial Θ-data.",
+  "summary": "The interface of Corollary 3.12 with an abstract monotone log-volume; data only, no field states the comparison."
+ },
+ "IUT.PaperIII.Corollary312.RegionComparison.conclusion_of_containment": {
+  "binders": {
+   "hcont": {
+    "class": "conclusion_form",
+    "note": "Containment, the region form of the comparison of the conclusion"
+   },
+   "hfin": {
+    "class": "claim",
+    "note": "−|log(Θ)| ≠ +∞, argued on page 175 from compactness"
+   },
+   "hneg": {
+    "class": "side",
+    "note": "−|log(q)| < 0, that is |log(q)| > 0"
+   },
+   "hq": {
+    "class": "side",
+    "note": "−|log(q)| ≠ −∞"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.RegionComparison": "inhabited through ComparisonSetting.toRegionComparison of the interval model, and by the generic constructor padicRegionComparison, whose regions and hull are inputs. No term is built from objects of the papers."
+  },
+  "missing_implication": "The containment of the q-pilot region in the hull of the union of the possible images, for regions that the papers produce; per the record, the text asserts only the numerical inclusion of Step (xi-f), page 184, so even the containment is a sufficient route chosen here, not a quotation. Also finiteness of the hull (page 175, compactness) and the construction of every region from initial Θ-data and Theorem 3.11.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.RegionComparison_conclusion_of_containment, pages 173 to 175, 184) |log(q)| > 0; finiteness (page 175)."
+  ],
+  "paper_objects": "None in Lean. An instance would take X to be the space in which the regions of Corollary 3.12 lie, the q-pilot region and the possible images of a Θ-pilot object under (Ind1), (Ind2), (Ind3), the holomorphic hull of Remark 3.9.5 and the normalized log-volume of Proposition 3.9; none of these is constructed in the library. The only terms are the interval models on ℝ (IntervalExample, TwoPlaceExample) and the generic constructors padicRegionComparison (a p-adic Haar measure) and IndeterminacyOrbit.toSetting (images as an orbit of two subgroups), which take the regions, the hull and the images as inputs; none is built from initial Θ-data.",
+  "summary": "The bridge at the level of an abstract log-volume: finiteness and containment give the conclusion of Corollary 3.12 for the numbers defined from the regions."
+ },
+ "IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_not_placewise": {
+  "binders": {},
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {},
+  "missing_implication": "Not applicable; it shows that conclusion_of_placewiseContainment assumes more than Step (xi-f) asserts.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.StepXI.f.frag.example_global_not_placewise, pages 174, 184) none: a closed statement."
+  ],
+  "paper_objects": "Not about the papers: intervals of ℝ.",
+  "summary": "On two places the global comparison holds while the placewise one fails: the placewise containment route is strictly stronger than the global inequality. A model on ℝ."
+ },
+ "IUT.PaperIII.Corollary312.conclusion_iff_constantForm": {
+  "binders": {
+   "hfin": {
+    "class": "claim",
+    "note": "−|log(Θ)| ≠ +∞, the finiteness conjunct of the conclusion"
+   }
+  },
+  "flags": [
+   "free_reals",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.PilotLogVolumes": "inhabited by any θ ≠ −∞ and q > 0 (pilotLogVolumes_conclusion_iff_real); some values satisfy Conclusion and some do not (pilotLogVolumes_exists_not_conclusion). No value is computed from objects of the papers."
+  },
+  "missing_implication": "The construction of −|log(Θ)| and −|log(q)| from initial Θ-data; here both are free numbers, so the statement holds or fails for reasons that do not involve the papers.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.conclusion_iff_constantForm, page 174) the \"i.e.\" clause."
+  ],
+  "paper_objects": "None: free numbers.",
+  "summary": "For given numbers with −|log(Θ)| finite, the conclusion and the \"i.e.\" form are equivalent."
+ },
+ "IUT.PaperIII.Corollary312.conclusion_of_constantForm": {
+  "binders": {
+   "h": {
+    "class": "conclusion_form",
+    "note": "ConstantForm: C_Θ ≥ −1 for every admissible C_Θ, the \"i.e.\" form of the inequality of the conclusion"
+   },
+   "hfin": {
+    "class": "claim",
+    "note": "finiteness of −|log(Θ)|, a conjunct of the conclusion"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "free_reals",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.PilotLogVolumes": "inhabited by any θ ≠ −∞ and q > 0 (pilotLogVolumes_conclusion_iff_real); some values satisfy Conclusion and some do not (pilotLogVolumes_exists_not_conclusion). No value is computed from objects of the papers."
+  },
+  "missing_implication": "The construction of −|log(Θ)| and −|log(q)| from initial Θ-data; here both are free numbers, so the statement holds or fails for reasons that do not involve the papers.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.conclusion_of_constantForm, page 174) the \"i.e.\" clause."
+  ],
+  "paper_objects": "None: free numbers.",
+  "summary": "For given numbers, finiteness and the \"i.e.\" form give the conclusion; the \"i.e.\" form is the conclusion restated."
+ },
+ "IUT.PaperIII.Corollary312.conclusion_of_placewiseContainment": {
+  "binders": {
+   "hcont": {
+    "class": "conclusion_form",
+    "note": "PlacewiseContainment, containment at every place: stronger than the global inequality that Step (xi-f) asserts (example_global_not_placewise)"
+   },
+   "hfin": {
+    "class": "claim",
+    "note": "every hull has finite measure; page 175 argues finiteness from compactness"
+   },
+   "hneg": {
+    "class": "side",
+    "note": "the global q-side log-volume is negative, |log(q)| > 0"
+   },
+   "hq0": {
+    "class": "side",
+    "note": "every q-pilot component has positive measure"
+   },
+   "hqs": {
+    "class": "page",
+    "note": "support condition of page 117 for the q-pilot family"
+   },
+   "hΘ0": {
+    "class": "regularity",
+    "note": "every hull component has positive measure, so no local term is −∞"
+   },
+   "hΘs": {
+    "class": "claim",
+    "note": "support condition for the hull family; per the record not argued on the pages read, and without it the global value is 0 by convention (conclusion_globalPilotLogVolumes_of_not_almostAllZero)"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.ComparisonSetting": "inhabited by the interval model IntervalExample.setting on ℝ (a model test); IndeterminacyOrbit.toSetting builds a setting from abstract inputs. No setting is built from objects of the papers.",
+   "IUT.PaperIII.Corollary312.PlaceWeights": "inhabited by unitPlaceWeights (weight 1 at every place)."
+  },
+  "joint": "jointly satisfied in TwoPlaceExample (example_global_conclusion).",
+  "missing_implication": "Placewise containment for regions of the papers, which the text does not assert, and the support condition for the hulls. The containment of the q-pilot region in the hull of the union of the possible images, for regions that the papers produce; per the record, the text asserts only the numerical inclusion of Step (xi-f), page 184, so even the containment is a sufficient route chosen here, not a quotation. Also finiteness of the hull (page 175, compactness) and the construction of every region from initial Θ-data and Theorem 3.11.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.conclusion_of_placewiseContainment, pages 117, 173 to 175) the support condition of Proposition 3.9 (iii), page 117; |log(q)| > 0."
+  ],
+  "paper_objects": "None in Lean. An instance would take X to be the space in which the regions of Corollary 3.12 lie, the q-pilot region and the possible images of a Θ-pilot object under (Ind1), (Ind2), (Ind3), the holomorphic hull of Remark 3.9.5 and the normalized log-volume of Proposition 3.9; none of these is constructed in the library. The only terms are the interval models on ℝ (IntervalExample, TwoPlaceExample) and the generic constructors padicRegionComparison (a p-adic Haar measure) and IndeterminacyOrbit.toSetting (images as an orbit of two subgroups), which take the regions, the hull and the images as inputs; none is built from initial Θ-data.",
+  "summary": "The bridge from places: placewise containment, finiteness of the hulls and the support condition for both families give the conclusion for the global numbers."
+ },
+ "IUT.PaperIII.Corollary312.conclusion_of_procContainment": {
+  "binders": {
+   "hcont": {
+    "class": "conclusion_form",
+    "note": "ProcContainment, containment for every label, the region form of the comparison"
+   },
+   "hfin": {
+    "class": "claim",
+    "note": "each hull component has finite measure, page 175"
+   },
+   "hneg": {
+    "class": "side",
+    "note": "the averaged q-side log-volume is negative"
+   },
+   "hq": {
+    "class": "side",
+    "note": "each q-pilot component has measure in (0, ∞)"
+   },
+   "hΘ": {
+    "class": "regularity",
+    "note": "each hull component has positive measure"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.ComparisonSetting": "inhabited by the interval model IntervalExample.setting on ℝ (a model test); IndeterminacyOrbit.toSetting builds a setting from abstract inputs. No setting is built from objects of the papers."
+  },
+  "missing_implication": "The label set 𝔽_l^⊛ with its packets (tensor products over j + 1 labels), not modeled. The containment of the q-pilot region in the hull of the union of the possible images, for regions that the papers produce; per the record, the text asserts only the numerical inclusion of Step (xi-f), page 184, so even the containment is a sufficient route chosen here, not a quotation. Also finiteness of the hull (page 175, compactness) and the construction of every region from initial Θ-data and Theorem 3.11.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.conclusion_of_procContainment, pages 115 to 117, 127, 173 to 175, 181 to 184) the procession-normalization of Proposition 3.9 (i), page 116; |log(q)| > 0."
+  ],
+  "paper_objects": "None in Lean. An instance would take X to be the space in which the regions of Corollary 3.12 lie, the q-pilot region and the possible images of a Θ-pilot object under (Ind1), (Ind2), (Ind3), the holomorphic hull of Remark 3.9.5 and the normalized log-volume of Proposition 3.9; none of these is constructed in the library. The only terms are the interval models on ℝ (IntervalExample, TwoPlaceExample) and the generic constructors padicRegionComparison (a p-adic Haar measure) and IndeterminacyOrbit.toSetting (images as an orbit of two subgroups), which take the regions, the hull and the images as inputs; none is built from initial Θ-data.",
+  "summary": "The bridge with an equal-weight average over labels: containment for every label gives the conclusion for the averaged numbers."
+ },
+ "IUT.PaperIII.Corollary312.constantForm_of_conclusion": {
+  "binders": {
+   "h": {
+    "class": "conclusion_form",
+    "note": "Conclusion v, the conclusion of Corollary 3.12 for the given numbers; the lemma reformulates it"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "free_reals",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.PilotLogVolumes": "inhabited by any θ ≠ −∞ and q > 0 (pilotLogVolumes_conclusion_iff_real); some values satisfy Conclusion and some do not (pilotLogVolumes_exists_not_conclusion). No value is computed from objects of the papers."
+  },
+  "missing_implication": "The construction of −|log(Θ)| and −|log(q)| from initial Θ-data; here both are free numbers, so the statement holds or fails for reasons that do not involve the papers.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.constantForm_of_conclusion, page 174) the \"i.e.\" clause."
+  ],
+  "paper_objects": "None: free numbers.",
+  "summary": "For given numbers, the conclusion implies the \"i.e.\" form."
+ },
+ "IUT.PaperIII.Corollary312.constantForm_of_top": {
+  "binders": {
+   "h": {
+    "class": "regularity",
+    "note": "−|log(Θ)| = +∞, the degenerate case the lemma isolates"
+   }
+  },
+  "flags": [
+   "free_reals",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.PilotLogVolumes": "inhabited by any θ ≠ −∞ and q > 0 (pilotLogVolumes_conclusion_iff_real); some values satisfy Conclusion and some do not (pilotLogVolumes_exists_not_conclusion). No value is computed from objects of the papers."
+  },
+  "missing_implication": "Not applicable; a limit of the \"i.e.\" form.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.constantForm_of_top, page 174) none."
+  ],
+  "paper_objects": "None: free numbers.",
+  "summary": "For given numbers with −|log(Θ)| = +∞ the \"i.e.\" form holds vacuously, so it does not imply finiteness."
+ },
+ "IUT.PaperIII.Corollary312.globalLogVolume": {
+  "binders": {},
+  "flags": [
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.PlaceWeights": "inhabited by unitPlaceWeights (weight 1 at every place)."
+  },
+  "missing_implication": "The local log-volumes of Proposition 3.9 (i) and the support condition as a domain condition of the definition.",
+  "page_hypotheses": [
+   "(per record IUT3.Prop3_9.iii.frag.globalLogVolume, page 117) the support condition, which this definition does not require."
+  ],
+  "paper_objects": "None: the measures and regions at each place are inputs; the local log-volumes of Proposition 3.9 (i) are not constructed.",
+  "summary": "The global log-volume: the finite sum over places of weight times log of the measure; ∑ᶠ gives 0 on an infinite support."
+ },
+ "IUT.PaperIII.Corollary312.globalLogVolume_mono": {
+  "binders": {
+   "h": {
+    "class": "page",
+    "note": "placewise containment of the two families (the statement of monotonicity)"
+   },
+   "hR": {
+    "class": "page",
+    "note": "support condition of page 117 for R"
+   },
+   "hR'": {
+    "class": "page",
+    "note": "support condition of page 117 for R'"
+   }
+  },
+  "flags": [
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.PlaceWeights": "inhabited by unitPlaceWeights (weight 1 at every place)."
+  },
+  "missing_implication": "Not applicable; a general lemma.",
+  "page_hypotheses": [
+   "(per record IUT3.Prop3_9.iii.frag.globalLogVolume_mono, page 117) the support condition."
+  ],
+  "paper_objects": "None: arbitrary measures and regions.",
+  "summary": "Under the support condition for both families, placewise containment gives monotonicity of the global log-volume."
+ },
+ "IUT.PaperIII.Corollary312.inequality_of_nonneg": {
+  "binders": {
+   "h": {
+    "class": "page",
+    "note": "0 ≤ −|log(Θ)|, the case that the proof disposes of first"
+   }
+  },
+  "flags": [
+   "free_reals",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.PilotLogVolumes": "inhabited by any θ ≠ −∞ and q > 0 (pilotLogVolumes_conclusion_iff_real); some values satisfy Conclusion and some do not (pilotLogVolumes_exists_not_conclusion). No value is computed from objects of the papers."
+  },
+  "missing_implication": "The construction of −|log(Θ)| and −|log(q)| from initial Θ-data; here both are free numbers, so the statement holds or fails for reasons that do not involve the papers.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Reduction.frag.inequality_of_nonneg, page 174) the case −|log(Θ)| ≥ 0."
+  ],
+  "paper_objects": "None: free numbers.",
+  "summary": "For given numbers, −|log(Θ)| ≥ 0 gives the inequality: the reduction at the start of the proof."
+ },
+ "IUT.PaperIII.Corollary312.logVolume": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "The normalization at the integral structure and the scaling rules of Proposition 3.9 (i).",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.logVolume, pages 115 to 117, 127, 173 to 175, 181 to 184) log-volume as the logarithm of a measure; the normalizations are not modeled."
+  ],
+  "paper_objects": "The measure is arbitrary; the normalized measures of Proposition 3.9 (i) are not constructed.",
+  "summary": "The log-volume of a region for a measure, log μ(S) in EReal."
+ },
+ "IUT.PaperIII.Corollary312.stepXIf_inclusion_iff_inequality": {
+  "binders": {},
+  "flags": [
+   "free_reals",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.PilotLogVolumes": "inhabited by any θ ≠ −∞ and q > 0 (pilotLogVolumes_conclusion_iff_real); some values satisfy Conclusion and some do not (pilotLogVolumes_exists_not_conclusion). No value is computed from objects of the papers."
+  },
+  "missing_implication": "The inclusion −|log(q)| ∈ ℝ_{≤ −|log(Θ)|}, which is the whole content of Steps (xi-a) to (xi-f).",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.StepXI.f.frag.stepXIf_inclusion_iff_inequality, pages 183, 184) none."
+  ],
+  "paper_objects": "None: free numbers.",
+  "summary": "The inclusion of Step (xi-f) and the inequality are the same proposition (Iff.rfl): stated about numbers only, the premise of the last step is the conclusion."
+ },
+ "IUT.PaperIII.Corollary312.thm1_10_final_of_cor312": {
+  "binders": {
+   "hD": {
+    "class": "side",
+    "note": "D ≥ 0: a sum of nonnegative quantities in the paper"
+   },
+   "hE": {
+    "class": "side",
+    "note": "E ≥ 0: a sum of nonnegative quantities in the paper"
+   },
+   "hbound": {
+    "class": "claim",
+    "note": "−|log(Θ)| ≤ C_Θ·|log(q)|, the first assertion of IUT IV Theorem 1.10 (Steps (i) to (viii)); not proved"
+   },
+   "hcor": {
+    "class": "conclusion_form",
+    "note": "Conclusion v, the conclusion of IUT III Corollary 3.12; the final inequality is its arithmetic consequence"
+   },
+   "hd": {
+    "class": "page",
+    "note": "d_mod ≥ 1"
+   },
+   "hl": {
+    "class": "page",
+    "note": "l ≥ 7"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "free_reals",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.PilotLogVolumes": "inhabited by any θ ≠ −∞ and q > 0 (pilotLogVolumes_conclusion_iff_real); some values satisfy Conclusion and some do not (pilotLogVolumes_exists_not_conclusion). No value is computed from objects of the papers."
+  },
+  "missing_implication": "Corollary 3.12 and the bound of Theorem 1.10 for an actual elliptic curve, and the specialization of the variables. The identification of the real variables with the arithmetic quantities of an elliptic curve, and the inputs that the paper derives elsewhere.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.final.frag.of_cor312, IUT III pages 173 to 174; IUT IV page 23) l ≥ 7, d_mod ≥ 1; D, E ≥ 0 hold for the paper's quantities."
+  ],
+  "paper_objects": "The real variables stand for quantities of IUT IV Theorem 1.10 (l, d_mod, log(𝔡)+log(𝔣), e*_mod·l+η_prm, log(𝔮), |log(q)|); no specialization to an elliptic curve over a number field exists in Lean.",
+  "summary": "The conclusion of Corollary 3.12 and the bound −|log(Θ)| ≤ C_Θ·|log(q)| of IUT IV Theorem 1.10, both hypotheses, give the final inequality of Theorem 1.10 for free real numbers."
+ },
+ "IUT.PaperIV.Corollary2_3.BDle": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None for the definition.",
+  "page_hypotheses": [
+   "(per record IUT4.Rem2_3_1.frag.BDle, page 55) the corrected meaning of ≲."
+  ],
+  "paper_objects": "A definition on arbitrary functions.",
+  "summary": "The relation f ≲ g on S: f − g bounded above on S."
+ },
+ "IUT.PaperIV.Corollary2_3.BDle_mono_eps": {
+  "binders": {
+   "h": {
+    "class": "regularity",
+    "note": "the bound for ε, which the lemma transports to ε'; a monotonicity lemma, not the conclusion of Corollary 2.3"
+   },
+   "hΛ": {
+    "class": "side",
+    "note": "Λ ≥ 0 on S"
+   },
+   "hεε'": {
+    "class": "side",
+    "note": "ε ≤ ε'"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "Not applicable; a general lemma.",
+  "page_hypotheses": [
+   "(per record IUT4.Cor2_3.frag.BDle_mono_eps, page 55) none printed; ε ≤ 1 in Corollary 2.2 (iii)."
+  ],
+  "paper_objects": "None: arbitrary functions.",
+  "summary": "Monotonicity of the bound in ε for Λ ≥ 0."
+ },
+ "IUT.PaperIV.Corollary2_3.BDle_of_finite_exceptions": {
+  "binders": {
+   "h": {
+    "class": "page",
+    "note": "f − g ≤ C outside a finite exceptional set"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "Not applicable; a general lemma.",
+  "page_hypotheses": [
+   "(per record IUT4.Cor2_3.frag.BDle_of_finite_exceptions, page 55) implicit in the proof."
+  ],
+  "paper_objects": "None: arbitrary functions.",
+  "summary": "A bound outside a finite set gives ≲ on the whole set."
+ },
+ "IUT.PaperIV.Corollary2_3.cor2_3_on_KV": {
+  "binders": {
+   "hC2": {
+    "class": "claim",
+    "note": "Corollary 2.2 (ii), (C2): (1/6)·H ≤ (1 + ε_E)·Λ + C_K outside a finite set"
+   },
+   "hi": {
+    "class": "claim",
+    "note": "Corollary 2.2 (i): ht ≈ (1/6)·H on S"
+   },
+   "hiii": {
+    "class": "claim",
+    "note": "Corollary 2.2 (iii): ε_E ≤ ε outside a finite set"
+   },
+   "hΛ": {
+    "class": "claim",
+    "note": "log-diff + log-cond ≥ 0 on S"
+   }
+  },
+  "flags": [
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "Corollary 2.2 (i) to (iii) for the actual functions on K_V ∩ U_X(Q̄)^{≤d}, which rest on Theorem 1.10 and so on Corollary 3.12.",
+  "page_hypotheses": [
+   "(per record IUT4.Cor2_3.frag.cor2_3_on_KV, page 55) Corollary 2.2 (i), (ii), (iii) for the functions on K_V ∩ U_X(Q̄)^{≤d}."
+  ],
+  "paper_objects": "None: S and the functions are arbitrary; the curve, K_V and the height functions of the paper do not occur.",
+  "summary": "For arbitrary functions on an arbitrary set: the hypotheses standing for Corollary 2.2 (i) to (iii) give the bound of Corollary 2.3. True for every set, the empty set included."
+ },
+ "IUT.PaperIV.LocalFields.prop1_3Full": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None: the record states the whole proposition.",
+  "page_hypotheses": [
+   "(per record IUT4.Prop1_3, pages 11 to 12) the notation of Proposition 1.2; for (ii) k_i Galois over k_1, k_1 tame over k_0. Per the record these hypotheses of (ii) are carried by the statement and not used."
+  ],
+  "paper_objects": "The statement is about arbitrary finite extensions of ℚ_p, which are the objects of the page; it applies to the local fields of the papers.",
+  "summary": "IUT IV Proposition 1.3 in full for finite extensions of ℚ_p; unconditional."
+ },
+ "IUT.PaperIV.LocalFields.psuit_proposition1_1": {
+  "binders": {
+   "hI": {
+    "class": "page",
+    "note": "|I| ≥ 2"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None: the record states the whole proposition.",
+  "page_hypotheses": [
+   "(per record IUT4.Prop1_1, pages 9 to 10) p prime; I finite with |I| ≥ 2; a fixed index ∗."
+  ],
+  "paper_objects": "Finite extensions of ℚ_p and their rings of integers, the objects of the page.",
+  "summary": "IUT IV Proposition 1.1 for a finite family of finite extensions of ℚ_p; unconditional."
+ },
+ "IUT.PaperIV.Proposition1_6.proposition1_6": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None.",
+  "page_hypotheses": [
+   "(per record IUT4.Prop1_6, page 16) p_n the n-th prime."
+  ],
+  "paper_objects": "The primes; no further object.",
+  "summary": "IUT IV Proposition 1.6 from the prime number theorem; unconditional, no hypothesis."
+ },
+ "IUT.PaperIV.Proposition1_7.weighted_averages": {
+  "binders": {
+   "hlam": {
+    "class": "page",
+    "note": "λ_e > 0"
+   },
+   "hn": {
+    "class": "page",
+    "note": "n ≥ 1"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None.",
+  "page_hypotheses": [
+   "(per record IUT4.Prop1_7, pages 16 to 17) E nonempty finite, n ≥ 1, λ_e > 0."
+  ],
+  "paper_objects": "Arbitrary finite sets and weights, as on the page.",
+  "summary": "IUT IV Proposition 1.7 on weighted averages; unconditional."
+ },
+ "IUT.PaperIV.Proposition2_1.proposition2_1": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None.",
+  "page_hypotheses": [
+   "(per record IUT4.Prop2_1, page 40) θ(x) the Chebyshev function; A a finite set of primes."
+  ],
+  "paper_objects": "The primes.",
+  "summary": "IUT IV Proposition 2.1 from Chebyshev's estimates; unconditional, no hypothesis."
+ },
+ "IUT.PaperIV.Theorem1_10.E1": {
+  "binders": {
+   "hn": {
+    "class": "page",
+    "note": "n ≥ 1"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None: an identity.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepI.frag.E1, pages 23 to 24) n ≥ 1"
+  ],
+  "paper_objects": "Natural numbers.",
+  "summary": "(E1): the mean of 1, ..., n is (n+1)/2."
+ },
+ "IUT.PaperIV.Theorem1_10.E2": {
+  "binders": {
+   "hn": {
+    "class": "page",
+    "note": "n ≥ 1"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None: an identity.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepI.frag.E2, pages 23 to 24) n ≥ 1"
+  ],
+  "paper_objects": "Natural numbers.",
+  "summary": "(E2): the mean of the squares of 1, ..., n."
+ },
+ "IUT.PaperIV.Theorem1_10.betaAvg_affine": {
+  "binders": {
+   "hlam": {
+    "class": "page",
+    "note": "positive weights"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None: an identity.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepV.frag.betaAvg_affine, pages 28 to 29) positive weights"
+  ],
+  "paper_objects": "Arbitrary weights and functions.",
+  "summary": "The weighted average is affine."
+ },
+ "IUT.PaperIV.Theorem1_10.constant": {
+  "binders": {},
+  "flags": [
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "That this value is admissible for Corollary 3.12 (Steps (iv) to (viii)), and the relation |log(q)| = log(𝔮)/(2l), which is not built in.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.frag.constant, page 23) the displayed expression."
+  ],
+  "paper_objects": "The real variables stand for quantities of IUT IV Theorem 1.10 (l, d_mod, log(𝔡)+log(𝔣), e*_mod·l+η_prm, log(𝔮), |log(q)|); no specialization to an elliptic curve over a number field exists in Lean.",
+  "summary": "The value of C_Θ displayed in Theorem 1.10, as a function of six real variables; |log(q)| and log(𝔮) are separate arguments."
+ },
+ "IUT.PaperIV.Theorem1_10.constant_bound_of_raw": {
+  "binders": {
+   "hE": {
+    "class": "side",
+    "note": "E ≥ 0"
+   },
+   "hL": {
+    "class": "claim",
+    "note": "L ≤ (4/3)·E, the consequence of Proposition 1.6 drawn in the proof"
+   },
+   "habs": {
+    "class": "page",
+    "note": "the absorption bound 2 log l + 56 ≤ (1/3)(4/3)E (step_viii_absorb)"
+   },
+   "hl": {
+    "class": "side",
+    "note": "l > 0"
+   },
+   "hq": {
+    "class": "side",
+    "note": "|log(q)| > 0"
+   },
+   "hqQ": {
+    "class": "side",
+    "note": "|log(q)| = log(𝔮)/(2l), the relation of the two quantities"
+   },
+   "hraw": {
+    "class": "conclusion_form",
+    "note": "the first display of Step (viii) for X = C_Θ·|log(q)|, the summed local bounds of Steps (v) to (vii); the conclusion multiplied out"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The identification of the real variables with the arithmetic quantities of an elliptic curve, and the inputs that the paper derives elsewhere.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepVIII.frag.constant_bound_of_raw, pages 30 to 31) the absorption bound 2 log l + 56 ≤ (1/3)(4/3)E (step_viii_absorb)"
+  ],
+  "paper_objects": "The real variables stand for quantities of IUT IV Theorem 1.10 (l, d_mod, log(𝔡)+log(𝔣), e*_mod·l+η_prm, log(𝔮), |log(q)|); no specialization to an elliptic curve over a number field exists in Lean.",
+  "summary": "The raw bound of Step (viii) for X = C_Θ·|log(q)|, assumed, gives X/|log(q)| ≤ the displayed constant."
+ },
+ "IUT.PaperIV.Theorem1_10.final_estimate_one": {
+  "binders": {
+   "hl": {
+    "class": "page",
+    "note": "l ≥ 7"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.final.frag.final_estimate_one, page 31) l ≥ 7"
+  ],
+  "paper_objects": "A real number l.",
+  "summary": "(1 − 12/l²)⁻¹ ≤ 2 for l ≥ 7."
+ },
+ "IUT.PaperIV.Theorem1_10.final_estimate_two": {
+  "binders": {
+   "hd": {
+    "class": "page",
+    "note": "d_mod ≥ 1"
+   },
+   "hl": {
+    "class": "page",
+    "note": "l ≥ 7"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.final.frag.final_estimate_two, page 31) l ≥ 7; d_mod ≥ 1"
+  ],
+  "paper_objects": "Real numbers.",
+  "summary": "(1 − 12/l²)⁻¹(1 + 12d/l) ≤ 1 + 20d/l."
+ },
+ "IUT.PaperIV.Theorem1_10.final_inequality": {
+  "binders": {
+   "hC": {
+    "class": "conclusion_form",
+    "note": "−1 ≤ constant: Corollary 3.12 applied to the value of C_Θ of Step (viii); the whole of Corollary 3.12 and of Steps (i) to (viii) enters here"
+   },
+   "hD": {
+    "class": "side",
+    "note": "D ≥ 0"
+   },
+   "hE": {
+    "class": "side",
+    "note": "E ≥ 0"
+   },
+   "hd": {
+    "class": "page",
+    "note": "d_mod ≥ 1"
+   },
+   "hl": {
+    "class": "page",
+    "note": "l ≥ 7"
+   },
+   "hq": {
+    "class": "side",
+    "note": "|log(q)| > 0"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The identification of the real variables with the arithmetic quantities of an elliptic curve, and the inputs that the paper derives elsewhere.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.final.frag.final_inequality, page 31) l ≥ 7; d_mod ≥ 1"
+  ],
+  "paper_objects": "The real variables stand for quantities of IUT IV Theorem 1.10 (l, d_mod, log(𝔡)+log(𝔣), e*_mod·l+η_prm, log(𝔮), |log(q)|); no specialization to an elliptic curve over a number field exists in Lean.",
+  "summary": "If C_Θ ≥ −1 for the displayed constant, the final inequality of Theorem 1.10 follows: the hypothesis C_Θ ≥ −1 is the \"i.e.\" form of Corollary 3.12 for that constant."
+ },
+ "IUT.PaperIV.Theorem1_10.final_inequality_F": {
+  "binders": {
+   "h": {
+    "class": "conclusion_form",
+    "note": "the first line of the final inequality, so the theorem is monotonicity in D"
+   },
+   "hd": {
+    "class": "side",
+    "note": "d ≥ 0"
+   },
+   "hl": {
+    "class": "side",
+    "note": "l > 0"
+   },
+   "hstep_ii": {
+    "class": "claim",
+    "note": "D_tpd ≤ D_F, the first display of Step (ii) (Proposition 1.3 (i))"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The identification of the real variables with the arithmetic quantities of an elliptic curve, and the inputs that the paper derives elsewhere.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.final.frag.final_inequality_F, page 31) none."
+  ],
+  "paper_objects": "The real variables stand for quantities of IUT IV Theorem 1.10 (l, d_mod, log(𝔡)+log(𝔣), e*_mod·l+η_prm, log(𝔮), |log(q)|); no specialization to an elliptic curve over a number field exists in Lean.",
+  "summary": "The passage from the F_tpd quantities to the F quantities, given the first line and the inequality of Step (ii)."
+ },
+ "IUT.PaperIV.Theorem1_10.procession_average": {
+  "binders": {
+   "hn": {
+    "class": "page",
+    "note": "n ≥ 1"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None: an identity.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepV.frag.procession_average, pages 28 to 29) n ≥ 1"
+  ],
+  "paper_objects": "Real numbers.",
+  "summary": "The average over j of the Step (v) expression."
+ },
+ "IUT.PaperIV.Theorem1_10.procession_average_l": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None: an identity.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepV.frag.procession_average_l, pages 28 to 29) none."
+  ],
+  "paper_objects": "Real numbers.",
+  "summary": "The averaged expression with l = 2n + 1."
+ },
+ "IUT.PaperIV.Theorem1_10.procession_sum": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None: an identity.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepV.frag.procession_sum, pages 28 to 29) none."
+  ],
+  "paper_objects": "Real numbers.",
+  "summary": "The closed form of the sum over j."
+ },
+ "IUT.PaperIV.Theorem1_10.step_v_final": {
+  "binders": {
+   "hA": {
+    "class": "side",
+    "note": "A ≥ 0"
+   },
+   "hC": {
+    "class": "side",
+    "note": "C ≥ 0"
+   },
+   "hT": {
+    "class": "side",
+    "note": "T ≥ 0"
+   },
+   "hl": {
+    "class": "page",
+    "note": "l ≥ 5"
+   }
+  },
+  "flags": [
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The identification of the real variables with the arithmetic quantities of an elliptic curve, and the inputs that the paper derives elsewhere.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepV.frag.step_v_final, pages 28 to 29) l ≥ 5"
+  ],
+  "paper_objects": "The real variables stand for quantities of IUT IV Theorem 1.10 (l, d_mod, log(𝔡)+log(𝔣), e*_mod·l+η_prm, log(𝔮), |log(q)|); no specialization to an elliptic curve over a number field exists in Lean.",
+  "summary": "The final inequality of Step (v) for nonnegative A, C, T."
+ },
+ "IUT.PaperIV.Theorem1_10.step_v_weighted": {
+  "binders": {
+   "hl": {
+    "class": "regularity",
+    "note": "l ≠ 0, so 1/(2l) is defined"
+   },
+   "hlam": {
+    "class": "page",
+    "note": "positive weights"
+   }
+  },
+  "flags": [
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The local bound itself, from Proposition 1.4 (iii) and (R4).",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepV.frag.step_v_weighted, pages 28 to 29) positive weights"
+  ],
+  "paper_objects": "The real variables stand for quantities of IUT IV Theorem 1.10 (l, d_mod, log(𝔡)+log(𝔣), e*_mod·l+η_prm, log(𝔮), |log(q)|); no specialization to an elliptic curve over a number field exists in Lean.",
+  "summary": "Proposition 1.7 applied to the symmetrized local bound of Step (v)."
+ },
+ "IUT.PaperIV.Theorem1_10.step_vii_archimedean": {
+  "binders": {
+   "hl": {
+    "class": "page",
+    "note": "l ≥ 5"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepVII.frag.step_vii_archimedean, pages 29 to 30) l ≥ 5"
+  ],
+  "paper_objects": "A real number l.",
+  "summary": "(l+5)/4·log π ≤ (l+1)/4·4 for l ≥ 5."
+ },
+ "IUT.PaperIV.Theorem1_10.step_vii_average": {
+  "binders": {
+   "hn": {
+    "class": "page",
+    "note": "n ≥ 1"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None: an identity.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepVII.frag.step_vii_average, pages 29 to 30) n ≥ 1"
+  ],
+  "paper_objects": "Real numbers.",
+  "summary": "The average over j of (j+1)·log π."
+ },
+ "IUT.PaperIV.Theorem1_10.step_viii_absorb": {
+  "binders": {
+   "he": {
+    "class": "page",
+    "note": "e_mod ≥ 1"
+   },
+   "hl": {
+    "class": "page",
+    "note": "l ≥ 5"
+   },
+   "hη": {
+    "class": "side",
+    "note": "η_prm ≥ 0"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepVIII.frag.step_viii_absorb, pages 30 to 31) l ≥ 5; e_mod ≥ 1"
+  ],
+  "paper_objects": "Real numbers.",
+  "summary": "The absorption bound of Step (viii)."
+ },
+ "IUT.PaperIV.Theorem1_10.step_viii_estimate": {
+  "binders": {
+   "hl": {
+    "class": "side",
+    "note": "l > 0"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepVIII.frag.step_viii_estimate, pages 30 to 31) none."
+  ],
+  "paper_objects": "A real number l.",
+  "summary": "1/(2l) ≤ (l+1)/4·(1/6)·(12/l²) for l > 0."
+ },
+ "IUT.PaperIV.Theorem1_10.step_viii_substitute": {
+  "binders": {
+   "hE": {
+    "class": "side",
+    "note": "E ≥ 0"
+   },
+   "hL": {
+    "class": "claim",
+    "note": "L ≤ (4/3)E, from Proposition 1.6 as drawn in the proof"
+   },
+   "habs": {
+    "class": "page",
+    "note": "the absorption bound"
+   }
+  },
+  "flags": [
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The identification of the real variables with the arithmetic quantities of an elliptic curve, and the inputs that the paper derives elsewhere.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepVIII.frag.step_viii_substitute, pages 30 to 31) the absorption bound"
+  ],
+  "paper_objects": "The real variables stand for quantities of IUT IV Theorem 1.10 (l, d_mod, log(𝔡)+log(𝔣), e*_mod·l+η_prm, log(𝔮), |log(q)|); no specialization to an elliptic curve over a number field exists in Lean.",
+  "summary": "The estimate (20+1)/3·4/3 ≤ 10 of Step (viii)."
+ },
+ "IUT.PaperIV.Theorem1_10.stepsIVLabel_bijective": {
+  "binders": {
+   "hl": {
+    "class": "page",
+    "note": "l odd"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "None.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepIV.frag.label_bijective, pages 26 to 27) l odd"
+  ],
+  "paper_objects": "The prime l; this is the label set of the papers.",
+  "summary": "The labels 1, ..., l* are a system of representatives of 𝔽_l^⊛."
+ },
+ "IUT.PaperIV.Theorem1_10.stepsIVProcession_stepV": {
+  "binders": {
+   "hl": {
+    "class": "regularity",
+    "note": "l ≠ 0"
+   },
+   "hlam": {
+    "class": "side",
+    "note": "positive weights; [(F_mod)_v : ℚ_{v_Q}] in the paper"
+   },
+   "hn": {
+    "class": "page",
+    "note": "l* ≥ 1"
+   }
+  },
+  "flags": [
+   "model_test",
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The local bounds and the weights of the paper.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepIV.frag.procession_averaging, pages 26 to 29) l* ≥ 1"
+  ],
+  "paper_objects": "The real variables stand for quantities of IUT IV Theorem 1.10 (l, d_mod, log(𝔡)+log(𝔣), e*_mod·l+η_prm, log(𝔮), |log(q)|); no specialization to an elliptic curve over a number field exists in Lean.",
+  "summary": "The averaging of Step (iv) applied to the bound of Step (v). A model test per its record."
+ },
+ "IUT.PaperIV.Theorem1_10.stepsIV_tensor_components": {
+  "binders": {},
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The ℚ-spans of the log-shells of the paper in place of arbitrary modules.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepIV.frag.tensor_components, pages 26 to 27) none."
+  ],
+  "paper_objects": "Arbitrary modules.",
+  "summary": "A tensor power of a direct sum is the direct sum over collections of tensor products. A model test per its record."
+ },
+ "IUT.PaperIV.Theorem1_10.stepsVII_logVolume_container": {
+  "binders": {
+   "hB": {
+    "class": "side",
+    "note": "μ B ≠ ∞"
+   },
+   "hB0": {
+    "class": "side",
+    "note": "μ B ≠ 0"
+   },
+   "hd": {
+    "class": "regularity",
+    "note": "positive real dimension"
+   }
+  },
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The normalization by real dimension is chosen here; Proposition 3.9 (iii) is not formalized.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepVII.frag.container_logVolume, pages 29 to 30) none."
+  ],
+  "paper_objects": "Haar measures on real spaces; the containers of Step (vii) in coordinates.",
+  "summary": "The normalized log-volume of π^{j+1}·B is (j+1)·log π on a finite-dimensional real space. A model test per its record."
+ },
+ "IUT.PaperIV.Theorem1_10.stepsVII_procession": {
+  "binders": {
+   "hN": {
+    "class": "regularity",
+    "note": "each dimension N_j ≥ 1"
+   },
+   "hlam": {
+    "class": "side",
+    "note": "positive weights"
+   },
+   "hn": {
+    "class": "page",
+    "note": "l* ≥ 2"
+   }
+  },
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The possible images of a Θ-pilot object are not constructed; the components are model containers.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepVII.frag.procession, pages 29 to 30) l* ≥ 2"
+  ],
+  "paper_objects": "Unit balls in ℂ^N.",
+  "summary": "The procession-normalized value of the containers of Step (vii) is (l+5)/4·log π. A model test per its record."
+ },
+ "IUT.PaperIV.Theorem1_10.stepsVI_packet_container": {
+  "binders": {},
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "That the container contains the possible images of a Θ-pilot object; the tensor product over ℤ_p.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepVI.frag.packet_container, page 29) none."
+  ],
+  "paper_objects": "Finite extensions of ℚ_p, objects of the page; the packets are the papers' packets up to the identifications recorded elsewhere.",
+  "summary": "The normalized packet ring of integers has log-volume 0, and every subset of it has log-volume ≤ 0."
+ },
+ "IUT.PaperIV.Theorem1_10.stepsVI_procession_le_zero": {
+  "binders": {
+   "hlam": {
+    "class": "side",
+    "note": "positive weights"
+   },
+   "hx": {
+    "class": "claim",
+    "note": "every component is ≤ 0, standing for the log-volume bound of the possible images of Step (vi)"
+   }
+  },
+  "flags": [
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The identification of the components with log-volumes of the possible images.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepVI.frag.procession_zero, page 29) none."
+  ],
+  "paper_objects": "The real variables stand for quantities of IUT IV Theorem 1.10 (l, d_mod, log(𝔡)+log(𝔣), e*_mod·l+η_prm, log(𝔮), |log(q)|); no specialization to an elliptic curve over a number field exists in Lean.",
+  "summary": "Components ≤ 0 have procession-normalized value ≤ 0."
+ },
+ "IUT.PaperIV.Theorem1_10.stepsVI_two_factors": {
+  "binders": {
+   "he₁": {
+    "class": "side",
+    "note": "e_1 = 1"
+   },
+   "he₂": {
+    "class": "side",
+    "note": "e_2 = 1"
+   },
+   "hp2": {
+    "class": "side",
+    "note": "p > 2 (v_Q not distinguished, per the record)"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "j = 1 only; the identification of these automorphisms with the indeterminacies of the papers and of the packet with the tensor product of log-shells.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepVI.frag.two_factors, page 29) none."
+  ],
+  "paper_objects": "Finite extensions of ℚ_p, objects of the page.",
+  "summary": "For two unramified factors with p > 2, every automorphism preserving the log lattice maps the normalized packet into itself."
+ },
+ "IUT.PaperIV.Theorem1_10.sum_Istar_le": {
+  "binders": {
+   "hL": {
+    "class": "side",
+    "note": "L ≥ 0"
+   },
+   "hR4": {
+    "class": "claim",
+    "note": "(R4) of Step (iii) for i ∈ I*"
+   },
+   "hcard": {
+    "class": "page",
+    "note": "|I| = j + 1"
+   },
+   "hsub": {
+    "class": "page",
+    "note": "I* ⊆ I"
+   }
+  },
+  "flags": [
+   "free_reals"
+  ],
+  "inhabitation": {},
+  "missing_implication": "The identification of the real variables with the arithmetic quantities of an elliptic curve, and the inputs that the paper derives elsewhere.",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepV.frag.sum_Istar_le, pages 28 to 29) I* ⊆ I; |I| = j + 1"
+  ],
+  "paper_objects": "The real variables stand for quantities of IUT IV Theorem 1.10 (l, d_mod, log(𝔡)+log(𝔣), e*_mod·l+η_prm, log(𝔮), |log(q)|); no specialization to an elliptic curve over a number field exists in Lean.",
+  "summary": "(R4) for the factors in I*, assumed, bounds the sum of 3 + log e_i."
+ },
+ "IUT.PaperIV.Theorem1_10.weighted_average_normalized": {
+  "binders": {
+   "hlam": {
+    "class": "page",
+    "note": "positive weights"
+   },
+   "hκ": {
+    "class": "side",
+    "note": "κ > 0"
+   }
+  },
+  "flags": [],
+  "inhabitation": {},
+  "missing_implication": "That the local log-degrees have this form (Definition 1.9 (ii)).",
+  "page_hypotheses": [
+   "(per record IUT4.Thm1_10.StepV.frag.weighted_average_normalized, pages 28 to 29) positive weights"
+  ],
+  "paper_objects": "Real numbers.",
+  "summary": "Weighted averages of normalized local degrees."
+ }
+}

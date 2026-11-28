@@ -3820,7 +3820,9 @@
       "ZENGHULL.Thm5_1.frag.many_lemma3_1",
       "ZENGHULL.Thm5_1.frag.many_lemma4_1",
       "ZENGHULL.Thm5_1.frag.many_lemma4_2",
-      "ZENGHULL.Thm5_1.frag.many_phi"
+      "ZENGHULL.Thm5_1.frag.many_phi",
+      "ZENGHULL.Thm5_1.frag.mixed_index_two",
+      "ZENGHULL.Thm5_1.frag.mixed_index_many"
     ]
   },
   "ZENGHULL.Thm5_1.frag.identity_0_1": {
@@ -4431,5 +4433,415 @@
       "IUT.Audit.TensorOrderIndexMany.tOrdManyHom_injective",
       "IUT.Audit.TensorOrderIndexMany.tOrdMany_card_index"
     ]
+  },
+  "SS.Sec1_3": {
+    "kind": "external_statement",
+    "parent": null,
+    "source": {
+      "authors": "Peter Scholze, Jakob Stix",
+      "title": "Why abc is still a conjecture",
+      "server": "web page of P. Scholze, University of Bonn",
+      "identifier": "https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf",
+      "version": "manuscript dated July 16, 2018 (SHA-256 in data/dispute_map.json)",
+      "date": "July 16, 2018",
+      "statement": "Section 1.3: display (1.5), its substitution into (1.4) and the bound obtained by solving, and display (1.6)",
+      "pages_in_paper": "page 4",
+      "pages_read": "rendered and checked: page 4. Display (1.4) itself is printed on page 3, which was rendered but not checked for this record."
+    },
+    "content": "Page 4: the left side of (1.4) is -|log(q)| = -(1/(2l)) deg(q_E); the right side of (1.4) is 'in essential approximation' display (1.5), an average over j = 1, ..., l^> of j d(P)_v - j^2 (1/(2l [k : Q])) v(q_v) log N(v), which evaluates to ((l^> + 1)/2) d(P) - (1/6) deg(q_E); 'Substituting this back into (1.4) yields after solving for (1/6) deg(q_E)' the bound (1/6) deg(q_E) <~ (1 - 12/(l(l + 1)))^{-1} d(P), and 'The error in the <~ is taken care of with a linear term in l on the right side'. Display (1.6) is the same estimate 'with the factor j^2 missing', which evaluates to ((l^> + 1)/2) d(P) - (1/(2l)) deg(q_E).",
+    "explicit_hypotheses": [
+      "(1.4): -|log(q)| <= -|log(Theta)| (printed on page 3)",
+      "(1.5): the essential approximation of -|log(Theta)|"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "(1/6) deg(q_E) <~ (1 - 12/(l(l + 1)))^{-1} d(P), up to an error taken care of by a linear term in l.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": null,
+    "statement_status": "EXTRACTED",
+    "proof_status": "NOT_EXTRACTED",
+    "obligations": [
+      "Whether display (1.5) or display (1.6) describes the estimate of IUT III, Corollary 3.12 is the disputed point; no record here addresses it."
+    ],
+    "ambiguities": [
+      "The sign <~ and the 'linear term in l' are not made precise on page 4."
+    ],
+    "fragments": [
+      "SS.Sec1_3.frag.lb_pair_iff",
+      "SS.Sec1_3.frag.lb_bound",
+      "SS.Sec1_3.frag.lb_threshold",
+      "SS.Sec1_3.frag.lb_fraction",
+      "SS.Sec1_3.frag.lb_limits",
+      "SS.Sec1_3.frag.lb_error_limit",
+      "SS.Sec1_3.frag.lb_display_1_5"
+    ]
+  },
+  "SS.Sec2_2": {
+    "kind": "external_statement",
+    "parent": null,
+    "source": {
+      "authors": "Peter Scholze, Jakob Stix",
+      "title": "Why abc is still a conjecture",
+      "server": "web page of P. Scholze, University of Bonn",
+      "identifier": "https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf",
+      "version": "manuscript dated July 16, 2018 (SHA-256 in data/dispute_map.json)",
+      "date": "July 16, 2018",
+      "statement": "Section 2.2, the sentence on the blurring (end of the section)",
+      "pages_in_paper": "page 10",
+      "pages_read": "rendered and checked: page 10"
+    },
+    "content": "Page 10: Mochizuki 'claimed that up to the \"blurring\" given by certain indeterminacies the diagram does commute; it seems to us that this statement means that the blurring must be by a factor of at least O(l^2) rendering the inequality thus obtained useless.'",
+    "explicit_hypotheses": [
+      "the diagram of identifications of copies of the real numbers of Section 2.2"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "A blurring that makes the diagram commute is by a factor of at least O(l^2), and the inequality obtained with it is useless (the authors' reading of a claim made in the discussions).",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": null,
+    "statement_status": "EXTRACTED",
+    "proof_status": "NOT_EXTRACTED",
+    "obligations": [
+      "Which side of (1.4) a blurring scalar multiplies, and whether it acts on log-volumes, is not stated on page 10; no record here identifies the blurring with a loss of the comparison of IUT III, Corollary 3.12."
+    ],
+    "ambiguities": [
+      "'blurring' and 'a factor of at least O(l^2)' are not defined on page 10."
+    ],
+    "fragments": [
+      "SS.Sec2_2.frag.lb_blur"
+    ]
+  },
+  "SS.Sec1_3.frag.lb_pair_iff": {
+    "kind": "fragment",
+    "parent": "SS.Sec1_3",
+    "scope": "model_test",
+    "source": {
+      "pages_in_paper": "page 4",
+      "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+    },
+    "content": "Model test: for any reals A, B, l, Q, D, E, c, some real T satisfies -c Q/(2l) - E <= T <= A D - B Q/(2l) if and only if (B - c) Q/(2l) <= A D + E; specialized to A = (l+1)/4, B = l(l+1)/12.",
+    "explicit_hypotheses": [
+      "A, B, l, Q, D, E, c real (no sign condition)"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "(exists T, -c Q/(2l) - E <= T and T <= A D - B Q/(2l)) iff (B - c) Q/(2l) <= A D + E.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.Audit.ScholzeStix.lossBudgetPair_iff",
+    "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+    "covers": "Scholze and Stix page 4, the step 'Substituting this back into (1.4) yields after solving', for an upper estimate with free coefficients A, B and a lower estimate with a loss c and E. With A = (l+1)/4, B = l(l+1)/12 the q coefficient B/(2l) = (l+1)/24 is the one of the procession-normalized bound of IUT IV page 29, and Q/(2l) stands for |log(q)| = log(q-frak)/(2l) of IUT IV page 23.",
+    "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "lemmas": [
+      "IUT.Audit.ScholzeStix.lossBudget_iff",
+      "IUT.Audit.ScholzeStix.lossBudgetPair",
+      "IUT.Audit.ScholzeStix.lossBudgetA",
+      "IUT.Audit.ScholzeStix.lossBudgetB"
+    ]
+  },
+  "SS.Sec1_3.frag.lb_bound": {
+    "kind": "fragment",
+    "parent": "SS.Sec1_3",
+    "scope": "model_test",
+    "source": {
+      "pages_in_paper": "page 4",
+      "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+    },
+    "content": "Model test: for l > 0 and c < B = l(l+1)/12, the pair of estimates is satisfiable iff Q/6 <= B/(B - c) D + l/(3(B - c)) E.",
+    "explicit_hypotheses": [
+      "0 < l",
+      "c < l(l+1)/12"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "pair iff Q/6 <= B/(B-c) * D + l/(3(B-c)) * E.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_iff_bound",
+    "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+    "covers": "Scholze and Stix page 4: the bound on (1/6) deg(q_E) obtained by solving, for a loss c < B, with the coefficients of IUT IV page 29.",
+    "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "lemmas": [
+      "IUT.Audit.ScholzeStix.lossBudgetB_pos",
+      "IUT.Audit.ScholzeStix.lossBudget_two_mul_A"
+    ]
+  },
+  "SS.Sec1_3.frag.lb_threshold": {
+    "kind": "fragment",
+    "parent": "SS.Sec1_3",
+    "scope": "model_test",
+    "source": {
+      "pages_in_paper": "page 4",
+      "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+    },
+    "content": "Model test: at c = B the pair of estimates holds iff 0 <= A D + E (no condition on Q); for l > 0, c >= B, Q >= 0 and A D + E >= 0 it holds.",
+    "explicit_hypotheses": [
+      "(for the second theorem) 0 < l, B <= c, 0 <= Q, 0 <= A D + E"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "pair at c = B iff 0 <= A D + E; pair holds for c >= B under the side conditions.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_threshold",
+    "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+    "covers": "Scholze and Stix page 4, the solving step in the degenerate case: a loss c >= B leaves no bound on Q.",
+    "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "lemmas": [
+      "IUT.Audit.ScholzeStix.lossBudget_feasible_of_le"
+    ]
+  },
+  "SS.Sec1_3.frag.lb_fraction": {
+    "kind": "fragment",
+    "parent": "SS.Sec1_3",
+    "scope": "model_test",
+    "source": {
+      "pages_in_paper": "page 4",
+      "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+    },
+    "content": "Model test: for B != 0 and rho != 1, B/(B - rho B) = 1/(1 - rho).",
+    "explicit_hypotheses": [
+      "B != 0",
+      "rho != 1"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "B / (B - rho*B) = 1/(1 - rho).",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_coeff_frac",
+    "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+    "covers": "Scholze and Stix page 4, the solving step: the leading coefficient of the bound for a loss that is a fixed fraction of the coefficient B (IUT IV page 29).",
+    "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": []
+  },
+  "SS.Sec1_3.frag.lb_limits": {
+    "kind": "fragment",
+    "parent": "SS.Sec1_3",
+    "scope": "model_test",
+    "source": {
+      "pages_in_paper": "page 4",
+      "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+    },
+    "content": "Model test, limits along l -> infinity (l real): if c(l)/B(l) -> rho with rho != 1 then B/(B - c) -> (1 - rho)^(-1); c/l^2 -> kappa gives c/B -> 12 kappa; c/l^2 -> 0 gives B/(B - c) -> 1.",
+    "explicit_hypotheses": [
+      "rho != 1",
+      "Tendsto (c l / B l) atTop (nhds rho)"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "Tendsto (B l / (B l - c l)) atTop (nhds (1 - rho)^(-1)).",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_tendsto_coeff",
+    "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+    "covers": "Scholze and Stix page 4, the solving step: the dependence on l of the leading coefficient of the bound on (1/6) deg(q_E); for c = 1 the coefficient B/(B - 1) is the factor (1 - 12/(l(l + 1)))^{-1} of page 4.",
+    "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "lemmas": [
+      "IUT.Audit.ScholzeStix.lossBudget_coeff_eq_inv",
+      "IUT.Audit.ScholzeStix.lossBudget_tendsto_frac",
+      "IUT.Audit.ScholzeStix.lossBudget_ratio_of_div_sq",
+      "IUT.Audit.ScholzeStix.lossBudget_tendsto_coeff_of_div_sq"
+    ]
+  },
+  "SS.Sec1_3.frag.lb_error_limit": {
+    "kind": "fragment",
+    "parent": "SS.Sec1_3",
+    "scope": "model_test",
+    "source": {
+      "pages_in_paper": "page 4",
+      "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+    },
+    "content": "Model test: if c(l)/B(l) -> rho with rho != 1 (rho = 0 is the regime c = o(l^2)), the error term l/(3(B - c)) E(l) tends to 0 iff E(l)/l tends to 0.",
+    "explicit_hypotheses": [
+      "rho != 1",
+      "Tendsto (c l / B l) atTop (nhds rho)"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "Tendsto (l/(3(B l - c l)) * E l) atTop (nhds 0) iff Tendsto (E l / l) atTop (nhds 0).",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_error_tendsto_iff",
+    "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+    "covers": "Scholze and Stix page 4, the solving step with an additive loss E(l) in the lower estimate: the error term of the bound tends to 0 exactly when E(l)/l tends to 0. Not a sentence of page 4.",
+    "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation. The limit is absolute; it says nothing about the error relative to Q.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": []
+  },
+  "SS.Sec1_3.frag.lb_display_1_5": {
+    "kind": "fragment",
+    "parent": "SS.Sec1_3",
+    "scope": "model_test",
+    "source": {
+      "pages_in_paper": "page 4",
+      "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+    },
+    "content": "Model test: with l = 2 l* + 1, A D - B Q/(2l) equals thetaWithSquares l* l D Q (display (1.5) of Scholze and Stix), so the pair at c = 1, E = 0 is the hypothesis of consequence_with_squares; for B > 1 the bound of the budget at c = 1, E = 0 is its conclusion, and consequence_with_squares is rederived for l* >= 2.",
+    "explicit_hypotheses": [
+      "1 <= l*",
+      "l = 2 l* + 1"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "pair (A, B, c = 1, E = 0) iff -(Q/(2l)) <= thetaWithSquares l* l D Q.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_one_iff_display_1_4",
+    "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+    "covers": "Scholze and Stix page 4: display (1.5) substituted into (1.4), and the bound obtained by solving for (1/6) deg(q_E); IUT IV page 29 for the coefficient (l+1)/24 of the q term.",
+    "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation. Whether (1.5) describes IUT III is the disputed point and is not addressed.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "lemmas": [
+      "IUT.Audit.ScholzeStix.lossBudget_upper_eq_display_1_5",
+      "IUT.Audit.ScholzeStix.lossBudget_bound_one_iff",
+      "IUT.Audit.ScholzeStix.lossBudget_consequence_with_squares",
+      "IUT.Audit.ScholzeStix.display_1_5",
+      "IUT.Audit.ScholzeStix.consequence_with_squares"
+    ]
+  },
+  "SS.Sec2_2.frag.lb_blur": {
+    "kind": "fragment",
+    "parent": "SS.Sec2_2",
+    "scope": "model_test",
+    "source": {
+      "pages_in_paper": "page 10",
+      "pages_read": "rendered and checked: Scholze and Stix page 10; IUT IV page 29 (the coefficient B)"
+    },
+    "content": "Model test: avgSq l* = B, so taking c = avgSq l* (a choice made here) puts the pair at the threshold; a scalar s > 0 on the Theta side of the lower estimate is the pair at c = 1/s; under (Lin) and the tolerance model ConsistentUpTo B_t, with c = B_t taken as a hypothesis, c >= B and the pair holds for every Q >= 0 with A D + E >= 0.",
+    "explicit_hypotheses": [
+      "1 <= l*",
+      "l = 2 l* + 1"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "pair at c = avgSq l* iff 0 <= A D + E.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_threshold_avgSq",
+    "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+    "covers": "Scholze and Stix page 10, the sentence 'the blurring must be by a factor of at least O(l^2) rendering the inequality thus obtained useless', against the coefficient B of IUT IV page 29: the averaged scalar avgSq equals B, the threshold of the budget.",
+    "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation. Blurring.lean does not say which side of (1.4) a scalar multiplies, nor whether it acts on log-volumes; the identification of the blurring with c is a modeling choice, and (Lin) is a hypothesis; the module docstring of Blurring.lean records that Mochizuki's comments, item (C14), deny it at the level of log-volumes.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "lemmas": [
+      "IUT.Audit.ScholzeStix.lossBudget_theta_scaled",
+      "IUT.Audit.ScholzeStix.lossBudget_feasible_of_tolerance",
+      "IUT.Audit.ScholzeStix.avgSq_eq",
+      "IUT.Audit.ScholzeStix.consistentUpTo_avgSq_iff"
+    ]
+  },
+  "ZENGHULL.Thm5_1.frag.mixed_index_two": {
+    "kind": "fragment",
+    "parent": "ZENGHULL.Thm5_1",
+    "source": {
+      "sections_in_paper": "section 5",
+      "pages_read": "the parent's Theorem 5.1 (numbering of version 1) is cited, not reread for this record; IUT IV pages 9 and 13 rendered and checked"
+    },
+    "content": "Two factors, no Galois hypothesis: for finite extensions K_1, K_2 of Q_p of degrees d_1, d_2 with integral bases b, c, any decomposition e : K_1 ⊗ K_2 ≃ prod_alpha L_alpha into finite extensions and any integral bases c_alpha: 2 v_p([(R_E)^~ : R_E]) = d_2 v_p(disc b) + d_1 v_p(disc c) - sum_alpha v_p(disc c_alpha), with R_E = tensorIdxRing and (R_E)^~ = tensorIdxNormRing.",
+    "explicit_hypotheses": [
+      "p a prime",
+      "K_1, K_2 fields, finite-dimensional over Q_p",
+      "b, c integral Q_p-bases of K_1, K_2",
+      "J a finite type, A j fields finite-dimensional over Q_p",
+      "e : TensorProduct Q_p K_1 K_2 ≃ₐ[Q_p] (forall j, A j)",
+      "c_alpha integral bases of the A j"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "2 * (multiplicity p (relIndex R_E (R_E)^~) : Z) = card κ * v_p(disc b) + card ι * v_p(disc c) - sum_j v_p(disc (cA j)).",
+    "definitions_required": [],
+    "results_used": [
+      "IUT4.Prop1_4.frag.mixed_normalization_pi"
+    ],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_index_two",
+    "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+    "covers": "The discriminant form of the index of R_E in (R_E)^~ for two arbitrary finite extensions, with v_p(disc (R_E)^~) named as the sum over the factors of a decomposition. Not a display of IUT IV or of the parent paper.",
+    "not_covered": "The factors L_alpha are not computed (an arbitrary decomposition is used; one exists by tOrdMix_exists_decomp_two); R_E is the library's span of integral pure tensors over Q_p.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test",
+    "lemmas": [
+      "IUT.Audit.TensorOrderIndexMixed.tOrdMix_normBasis_two",
+      "IUT.Audit.TensorOrderIndexMixed.tOrdMix_valuation_prod",
+      "IUT.Audit.TensorOrderIndexMixed.tOrdMix_exists_decomp_two",
+      "IUT.PaperIV.LocalFields.locDisc_index_valuation"
+    ],
+    "cor3_12_dependency": "independent"
+  },
+  "ZENGHULL.Thm5_1.frag.mixed_index_many": {
+    "kind": "fragment",
+    "parent": "ZENGHULL.Thm5_1",
+    "source": {
+      "sections_in_paper": "section 5",
+      "pages_read": "the parent's Theorem 5.1 (numbering of version 1) is cited, not reread for this record; IUT IV pages 9 and 13 rendered and checked"
+    },
+    "content": "Unequal factors, any finite nonempty family, no Galois hypothesis: the tensor basis of integral bases b_i has discriminant prod_i disc(b_i)^(prod_{j != i} d_j); R_I = tdManyIntegers is its Z_p-span; for any decomposition e of the packet into finite extensions and integral bases c_alpha, 2 v_p([(R_I)^~ : R_I]) = sum_i (D/d_i) v_p(disc b_i) - sum_alpha v_p(disc c_alpha), D = prod_i d_i, and [(R_I)^~ : R_I]^2 = p^(v_p(disc tensor basis) - sum_alpha v_p(disc c_alpha)).",
+    "explicit_hypotheses": [
+      "p a prime",
+      "I a finite type with an element s",
+      "K i fields finite-dimensional over Q_p with integral bases b i",
+      "J a finite type, A j fields finite-dimensional over Q_p with integral bases c j",
+      "e : PiTensorProduct Q_p K ≃ₐ[Q_p] (forall j, A j)"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "2 * (multiplicity p (relIndex R_I (R_I)^~) : R) = sum_i (prod_k finrank K_k / finrank K_i) * v_p(disc b_i) - sum_j v_p(disc c_j).",
+    "definitions_required": [],
+    "results_used": [
+      "ZENGHULL.Thm5_1.frag.lemma4_2_two",
+      "ZENGHULL.Thm5_1.frag.identity_0_1"
+    ],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_index_many",
+    "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+    "covers": "The parent's Theorem 5.1 is stated for one Galois K; this fragment is the index of R_I in (R_I)^~ for distinct, not necessarily Galois, factors, in discriminant form. Not a display of the parent paper or of IUT IV.",
+    "not_covered": "The decomposition factors are not computed; R_I is the library's span of integral pure tensors over Q_p.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test",
+    "lemmas": [
+      "IUT.Audit.TensorOrderIndexMixed.tOrdMix_discr_tensor",
+      "IUT.Audit.TensorOrderIndexMixed.tOrdMix_integers_eq_lattice",
+      "IUT.Audit.TensorOrderIndexMixed.tOrdMix_lattices_many",
+      "IUT.Audit.TensorOrderIndexMixed.tOrdMix_relIndex_sq_many",
+      "IUT.Audit.TensorOrderIndexMixed.tOrdMix_valuation_tensor",
+      "IUT.Audit.TensorOrderIndexMixed.tOrdMix_relIndex_sq",
+      "IUT.Audit.TensorOrderIndexMixed.tOrdMix_two_mul_multiplicity",
+      "IUT.PaperIV.LocalFields.tdMany_splitMap_bijective",
+      "IUT.Audit.TensorOrderIndex.tOrdIdx_relIndex_eq"
+    ],
+    "cor3_12_dependency": "independent"
   }
 }

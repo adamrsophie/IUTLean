@@ -109,6 +109,7 @@ Columns: **Def** = do the two sides use equivalent definitions; **Kind** = disag
 * `Diagram.lean`: consistency of a cycle of positive scalars under (Lin), the `j²` case.
 * `Reduction.lean`: SS-5.
 * `Blurring.lean`: SS-14 averaged, SS-16 under (Lin) and a chosen tolerance model, and the exact relation between (1.5) and (1.6).
+* `LossBudget.lean`: the step of page 4 that solves (1.4) with (1.5) for `(1/6) deg(q_E)`, in a general form with a multiplicative loss `c` and an additive loss `E` on free real numbers; the threshold `c = B = l(l + 1)/12`, which the averaged scalar of `Blurring.lean` reaches exactly; and the hypothesis of the final step of IUT IV, Theorem 1.10, as the case `c = (l + 1)/l`. Its records are under `SS.Sec1_3`, `SS.Sec2_2` and `IUT4.Thm1_10` in `data/curated/`, all model tests. `docs/LOSS_LEDGER.md` lists the operations whose loss would enter `c` or `E`.
 
 None of these settles the dispute: every disputed step enters as a hypothesis or lies outside the files.
 

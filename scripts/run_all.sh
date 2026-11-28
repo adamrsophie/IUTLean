@@ -15,6 +15,12 @@
 # inventory is always regenerated; there is no switch to reuse an old one. After a failed
 # record check the remaining steps still run, so that the generated documents show the
 # errors, and the script then exits with status 1.
+#
+# The assumptions ledger: gen_ledger.py names selects the declarations from the records and
+# the inventory, AssumptionsLedger.lean prints their elaborated types, and gen_ledger.py
+# renders docs/ASSUMPTIONS_LEDGER.md from them and from the hand-written
+# data/ledger/entries.json. It fails when an entry is missing or does not match the exported
+# signature (a hypothesis without a class, a class for a hypothesis that no longer exists).
 set -u
 cd "$(dirname "$0")/.." || exit 2
 
@@ -29,9 +35,14 @@ lake build --no-build IUT Solution > /dev/null 2>&1 ||
   { echo "run_all: the library is not built or not up to date; run lake build first"; exit 1; }
 LEAN_DECLARATIONS_OUT=data/lean_declarations.json lake env lean scripts/LeanDeclarations.lean ||
   { echo "run_all: the Lean inventory failed"; exit 1; }
+python3 scripts/gen_ledger.py names ||
+  { echo "run_all: the ledger selection failed"; exit 1; }
+LEDGER_NAMES=data/ledger/names.txt LEDGER_TYPES_OUT=data/ledger/types.jsonl \
+  lake env lean scripts/AssumptionsLedger.lean ||
+  { echo "run_all: the ledger export failed"; exit 1; }
 
 failed=0
-for step in "extract_statements.py merge" build_graph.py dashboard.py gen_docs.py; do
+for step in "extract_statements.py merge" build_graph.py dashboard.py gen_docs.py gen_ledger.py; do
   # shellcheck disable=SC2086
   python3 scripts/$step || { echo "run_all: scripts/$step failed"; failed=1; }
 done

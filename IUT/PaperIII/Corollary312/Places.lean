@@ -88,6 +88,9 @@ soon as the global q-side log-volume is negative
 (`conclusion_globalPilotLogVolumes_of_not_almostAllZero`): that case is an artifact of the
 convention, not a comparison of regions. A use of these numbers that is meant to carry content
 needs the support condition for the hull family (part (b) of the finiteness obligation).
+`AdmissiblePlaces.lean` types families whose fields are both support conditions and the
+positivity and finiteness of the measures (`AdmissiblePlaceFamily`); for them the hypothesis of
+that theorem is false (`admArtifact_hypothesis_false`).
 
 ## Interpretation choices
 

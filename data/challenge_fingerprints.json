@@ -46,7 +46,7 @@
     "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
     "scripts/Controls/Fingerprints.lean": "de5ed635cdc1cfaf760a06aa3038ff8571214fc50d2a29b5731d960668d6fb99",
     "scripts/Controls/fingerprints.py": "53b92da0ba2fad080afa499bb15f573a1a64b4ac5154e9b66b5ba9750a527b29",
-    "scripts/Controls/source_scan.py": "1c42b9713e6a8d0fa8d8376a5ff94dd987fcd0bf0464663a2fd6b4d5974f2194",
+    "scripts/Controls/source_scan.py": "84f58ffbf087b6709ffcbbe884d9bc6c703676e7b3c28e52de302126c1f81be2",
     "scripts/gen_root.py": "3ca30634fc7ac645f9f8fa6b29b52b496da985d5217d2ce5b8b3b331d8eed27c"
   },
   "modules": {

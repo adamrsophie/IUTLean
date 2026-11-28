@@ -8157,6 +8157,15 @@
    "pdf_page": 35,
    "pdf_page_end": 41
   },
+  "fragments": [
+   "IUT2.Ex1_8.frag.ism_finite_level_group",
+   "IUT2.Ex1_8.frag.ism_level_restriction",
+   "IUT2.Ex1_8.frag.ism_log_units_mod_torsion",
+   "IUT2.Ex1_8.frag.ism_unramified_tower_lift",
+   "IUT2.Ex1_8.frag.ism_candidate_coordinates",
+   "IUT2.Ex1_8.frag.ism_candidate_splitting_hull",
+   "IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5"
+  ],
   "has_proof_marker": false,
   "id": "IUT2.Ex1_8",
   "implicit_hypotheses": [],
@@ -19935,7 +19944,13 @@
    "IUT4.Prop1_4.frag.tam_replace_index",
    "IUT4.Prop1_4.frag.tlsm_i",
    "IUT4.Prop1_4.frag.tlsm_iv",
-   "IUT4.Prop1_4.frag.tord_many_mulog"
+   "IUT4.Prop1_4.frag.tord_many_mulog",
+   "IUT4.Prop1_4.frag.padicPosFiniteSet",
+   "IUT4.Prop1_4.frag.muLog_degenerate_domain",
+   "IUT4.Prop1_4.frag.mixed_normalization_pi",
+   "IUT4.Prop1_4.frag.mixed_muLog",
+   "IUT4.Prop1_4.frag.mixed_muLog_bound",
+   "IUT4.Prop1_4.frag.mixed_cubic_sum"
   ],
   "has_proof_marker": true,
   "id": "IUT4.Prop1_4",
@@ -20393,7 +20408,10 @@
    "pdf_page_end": 31
   },
   "fragments": [
-   "IUT4.Thm1_10.frag.constant"
+   "IUT4.Thm1_10.frag.constant",
+   "IUT4.Thm1_10.frag.lb_constant",
+   "IUT4.Thm1_10.frag.lb_final",
+   "IUT4.Thm1_10.frag.lb_lower"
   ],
   "has_proof_marker": true,
   "id": "IUT4.Thm1_10",
@@ -23434,6 +23452,105 @@
   "statement_status": "EXTRACTED"
  },
  {
+  "ambiguities": [
+   "The sign <~ and the 'linear term in l' are not made precise on page 4."
+  ],
+  "conclusion": "(1/6) deg(q_E) <~ (1 - 12/(l(l + 1)))^{-1} d(P), up to an error taken care of by a linear term in l.",
+  "content": "Page 4: the left side of (1.4) is -|log(q)| = -(1/(2l)) deg(q_E); the right side of (1.4) is 'in essential approximation' display (1.5), an average over j = 1, ..., l^> of j d(P)_v - j^2 (1/(2l [k : Q])) v(q_v) log N(v), which evaluates to ((l^> + 1)/2) d(P) - (1/6) deg(q_E); 'Substituting this back into (1.4) yields after solving for (1/6) deg(q_E)' the bound (1/6) deg(q_E) <~ (1 - 12/(l(l + 1)))^{-1} d(P), and 'The error in the <~ is taken care of with a linear term in l on the right side'. Display (1.6) is the same estimate 'with the factor j^2 missing', which evaluates to ((l^> + 1)/2) d(P) - (1/(2l)) deg(q_E).",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "(1.4): -|log(q)| <= -|log(Theta)| (printed on page 3)",
+   "(1.5): the essential approximation of -|log(Theta)|"
+  ],
+  "external_dependencies": [],
+  "fragments": [
+   "SS.Sec1_3.frag.lb_pair_iff",
+   "SS.Sec1_3.frag.lb_bound",
+   "SS.Sec1_3.frag.lb_threshold",
+   "SS.Sec1_3.frag.lb_fraction",
+   "SS.Sec1_3.frag.lb_limits",
+   "SS.Sec1_3.frag.lb_error_limit",
+   "SS.Sec1_3.frag.lb_display_1_5"
+  ],
+  "id": "SS.Sec1_3",
+  "implicit_hypotheses": [],
+  "kind": "external_statement",
+  "lean_declaration": null,
+  "obligations": [
+   "Whether display (1.5) or display (1.6) describes the estimate of IUT III, Corollary 3.12 is the disputed point; no record here addresses it."
+  ],
+  "page_spans": [
+   [
+    null,
+    4,
+    4
+   ]
+  ],
+  "paper": null,
+  "parent": null,
+  "proof_status": "NOT_EXTRACTED",
+  "results_used": [],
+  "source": {
+   "authors": "Peter Scholze, Jakob Stix",
+   "date": "July 16, 2018",
+   "identifier": "https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf",
+   "pages_in_paper": "page 4",
+   "pages_read": "rendered and checked: page 4. Display (1.4) itself is printed on page 3, which was rendered but not checked for this record.",
+   "server": "web page of P. Scholze, University of Bonn",
+   "statement": "Section 1.3: display (1.5), its substitution into (1.4) and the bound obtained by solving, and display (1.6)",
+   "title": "Why abc is still a conjecture",
+   "version": "manuscript dated July 16, 2018 (SHA-256 in data/dispute_map.json)"
+  },
+  "statement_status": "EXTRACTED"
+ },
+ {
+  "ambiguities": [
+   "'blurring' and 'a factor of at least O(l^2)' are not defined on page 10."
+  ],
+  "conclusion": "A blurring that makes the diagram commute is by a factor of at least O(l^2), and the inequality obtained with it is useless (the authors' reading of a claim made in the discussions).",
+  "content": "Page 10: Mochizuki 'claimed that up to the \"blurring\" given by certain indeterminacies the diagram does commute; it seems to us that this statement means that the blurring must be by a factor of at least O(l^2) rendering the inequality thus obtained useless.'",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "the diagram of identifications of copies of the real numbers of Section 2.2"
+  ],
+  "external_dependencies": [],
+  "fragments": [
+   "SS.Sec2_2.frag.lb_blur"
+  ],
+  "id": "SS.Sec2_2",
+  "implicit_hypotheses": [],
+  "kind": "external_statement",
+  "lean_declaration": null,
+  "obligations": [
+   "Which side of (1.4) a blurring scalar multiplies, and whether it acts on log-volumes, is not stated on page 10; no record here identifies the blurring with a loss of the comparison of IUT III, Corollary 3.12."
+  ],
+  "page_spans": [
+   [
+    null,
+    10,
+    10
+   ]
+  ],
+  "paper": null,
+  "parent": null,
+  "proof_status": "NOT_EXTRACTED",
+  "results_used": [],
+  "source": {
+   "authors": "Peter Scholze, Jakob Stix",
+   "date": "July 16, 2018",
+   "identifier": "https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf",
+   "pages_in_paper": "page 10",
+   "pages_read": "rendered and checked: page 10",
+   "server": "web page of P. Scholze, University of Bonn",
+   "statement": "Section 2.2, the sentence on the blurring (end of the section)",
+   "title": "Why abc is still a conjecture",
+   "version": "manuscript dated July 16, 2018 (SHA-256 in data/dispute_map.json)"
+  },
+  "statement_status": "EXTRACTED"
+ },
+ {
   "ambiguities": [],
   "conclusion": "sum_{j=1}^{J} j 2^j = (J - 1) 2^{J+1} + 2.",
   "content": "Section 10.2 takes n = j + 1 factors for j = 1, ..., J and sums the exponent of Theorem 5.1 over j (layer (1)): with v = v_p(d_K), the averaged exponent is v-bar = (v / 2J) sum_{j <= J} j d^j. Equation (closed): sum_{j=1}^{J} j 2^j = (J - 1) 2^{J+1} + 2. The section then tabulates the growth against a target of size h^kappa, which the paper relates to IUT III, Corollary 3.12; that comparison is not extracted here.",
@@ -23502,7 +23619,9 @@
    "ZENGHULL.Thm5_1.frag.many_lemma3_1",
    "ZENGHULL.Thm5_1.frag.many_lemma4_1",
    "ZENGHULL.Thm5_1.frag.many_lemma4_2",
-   "ZENGHULL.Thm5_1.frag.many_phi"
+   "ZENGHULL.Thm5_1.frag.many_phi",
+   "ZENGHULL.Thm5_1.frag.mixed_index_two",
+   "ZENGHULL.Thm5_1.frag.mixed_index_many"
   ],
   "id": "ZENGHULL.Thm5_1",
   "implicit_hypotheses": [],
@@ -29816,7 +29935,9 @@
    "IUT3.Cor3_12.Statement.frag.IndeterminacyOrbit",
    "IUT3.Cor3_12.Statement.frag.logVolume_orbitImage_le",
    "IUT3.Cor3_12.Statement.frag.RegionComparison",
-   "IUT3.Cor3_12.Statement.frag.RegionComparison_conclusion_of_containment"
+   "IUT3.Cor3_12.Statement.frag.RegionComparison_conclusion_of_containment",
+   "IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment",
+   "IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails"
   ],
   "id": "IUT3.Cor3_12.Statement",
   "implicit_hypotheses": [
@@ -32737,7 +32858,11 @@
   "external_dependencies": [],
   "fragments": [
    "IUT3.Prop3_9.iii.frag.globalLogVolume",
-   "IUT3.Prop3_9.iii.frag.globalLogVolume_mono"
+   "IUT3.Prop3_9.iii.frag.globalLogVolume_mono",
+   "IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily",
+   "IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum",
+   "IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false",
+   "IUT3.Prop3_9.iii.frag.admExamples"
   ],
   "id": "IUT3.Prop3_9.iii",
   "implicit_hypotheses": [],
@@ -38514,6 +38639,349 @@
    "pages_read": "34, 52 (rendered images); page 4 of the comments on [SemiAnbd], item (12) (rendered image)",
    "paper": "Inter-universal Teichmuller Theory I",
    "pdf_pages": "52"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "candH '' candBox r = candBox r.",
+  "content": "The candidate h(a, b) = (a, 2b) on Q_p x Q_p (coordinates of Q_5(sqrt 2)): additive, Z_p-linear, fixes 1, commutes with conjugation, equals (3 - sigma)/2, and maps every coordinate box onto itself for p >= 5.",
+  "covers": "Coordinate model of the level K = Q_5(sqrt 2) of the finite-level test: a statement about Q_p x Q_p and its coordinate boxes, not about the field.",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_candidate_coordinates",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.candH_image_box",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.candH",
+   "IUT.PaperII.IsmFiniteLevel.candSigma",
+   "IUT.PaperII.IsmFiniteLevel.candBox",
+   "IUT.PaperII.IsmFiniteLevel.candH_add",
+   "IUT.PaperII.IsmFiniteLevel.candH_smul",
+   "IUT.PaperII.IsmFiniteLevel.candH_one",
+   "IUT.PaperII.IsmFiniteLevel.candH_comm",
+   "IUT.PaperII.IsmFiniteLevel.candH_groupRing",
+   "IUT.PaperII.IsmFiniteLevel.cand_norm_two",
+   "IUT.PaperII.IsmFiniteLevel.cand_norm_three",
+   "IUT.PaperII.IsmFiniteLevel.cand_norm_natCast"
+  ],
+  "not_covered": "O_K = Z_5[sqrt 2], log(O_K^x) = 5 O_K and the identification of boxes with spectral-norm balls (not checked in Lean).",
+  "obligations": [],
+  "page_spans": [
+   [
+    2,
+    36,
+    39
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 36,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Prod.fst '' (candMat '' (candBox 1 xs candBox r)) = candBox r and the same for Prod.snd.",
+  "content": "Under x (x) y -> (x y, x sigma(y)), 1 (x) h is the matrix [[3/2, -1/2], [-1/2, 3/2]] of determinant 2; for r >= 1 both coordinate projections of the image of O x rO under this matrix are the box of radius r.",
+  "covers": "Coordinate model: the effect of the candidate on a two-factor tensor packet through the splitting, and the coordinate hull of one image; not a statement about the field.",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_candidate_splitting_hull",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.candMat_hull",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.candSplit",
+   "IUT.PaperII.IsmFiniteLevel.candSplit_one_tensor_h",
+   "IUT.PaperII.IsmFiniteLevel.cand_matrix_det",
+   "IUT.PaperII.IsmFiniteLevel.candMat",
+   "IUT.PaperII.IsmFiniteLevel.cand_coord_le"
+  ],
+  "not_covered": "Whether the region is one the papers produce; the hull of the union over the whole indeterminacy orbit; any log-volume statement (not checked in Lean).",
+  "obligations": [
+   "whether the candidate is an action the papers allow (not addressed)",
+   "the region is one the papers produce (not addressed)",
+   "the hull is of the orbit union (not addressed)"
+  ],
+  "page_spans": [
+   [
+    2,
+    36,
+    39
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 36,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [
+   "'Preserve' the lattice is read as 'map onto'.",
+   "Continuity of an automorphism of the ind-topological module is replaced by Z_p-linearity.",
+   "The module and lattices are replaced by their images under the p-adic logarithm; the identification of O^{x mu}(G)^H with the fixed field is not checked in Lean.",
+   "Finite levels are the restriction of the definition to open subgroups H containing G_E, with transition maps given by restriction; no other compatibility is imposed because page 39 imposes none.",
+   "The base field of the level group is a parameter k; for the test candidate two readings are possible (base Q_5, or base K = Q_5(sqrt 2)); the coordinate models of IUT.PaperII.IsmFiniteLevel take the base Q_5 (equivariance under Gal(K/Q_5), and under Gal(Q_5(sqrt 2, sqrt 5)/Q_5) at the ramified level)."
+  ],
+  "conclusion": "A subgroup (definition); not a theorem.",
+  "content": "Definition of the finite level of Ism (IUT II Example 1.8 (iv), page 39) in the additive model: for a finite extension E of Q_p and a subfield k, the Z_p-linear automorphisms of E commuting with every k-automorphism of E and mapping log(O_F^x) onto itself for every intermediate field F. The general form ismLevelGroup is the subgroup of equivariant automorphisms preserving a family of subsets.",
+  "covers": "The lattice condition of page 39 for the open subgroups containing G_E, and G-equivariance, transported through log.",
+  "curated_in": "iut2.json",
+  "definitions_required": [
+   "IntermediateField",
+   "integralClosure Z_p E",
+   "spectralNorm",
+   "IUT.PaperIV.LocalFields.extLogUnit"
+  ],
+  "explicit_hypotheses": [
+   "G is isomorphic to the absolute Galois group of an MLF (page 37; II page 154)"
+  ],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_finite_level_group",
+  "implicit_hypotheses": [
+   "finite level E/k (added)"
+  ],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.ismFiniteLevel",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.ismLevelGroup",
+   "IUT.PaperII.IsmFiniteLevel.ismUnitsIn",
+   "IUT.PaperII.IsmFiniteLevel.ismLogLattice"
+  ],
+  "not_covered": "The definition of Ism(G) itself (inverse limit over all levels), the identification of O^{x mu}(G)^H with k-bar^H, continuity, compactness.",
+  "obligations": [],
+  "page_spans": [
+   [
+    2,
+    36,
+    39
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 36,
+  "pdf_page_end": 39,
+  "proof_status": "NOT_EXTRACTED",
+  "results_used": [],
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "phi '' fixedField H = fixedField H.",
+  "content": "Every element of the level group maps the fixed points of any set of group elements onto themselves; for ismFiniteLevel, every fixed field of a subgroup of Gal(E/k) is mapped onto itself, so restriction between levels is well defined.",
+  "covers": "In the additive model: every element of the finite level group maps the fixed field of each subgroup of Gal(E/k) onto itself, the first condition for restriction to a smaller level. Not a sentence printed on pages 36 to 39.",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_level_restriction",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.ismFiniteLevel_image_fixedField",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.ismLevelGroup_image_fixed"
+  ],
+  "not_covered": "That the restricted map lies in the level group of the smaller field (not checked in Lean); the inverse limit over the finite levels (not formalized). Counted as a model test: a statement about the additive model of the finite level (Z_p-linear automorphisms of E preserving the log lattices), chosen in IUT.PaperII.IsmFiniteLevel; the condition it proves is not printed on pages 36 to 39.",
+  "obligations": [],
+  "page_spans": [
+   [
+    2,
+    36,
+    39
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 36,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "extLogUnit u = extLogUnit v iff u * v^{-1} in CommGroup.torsion.",
+  "content": "For units u, v of O_E, log u = log v if and only if u v^{-1} is torsion: log identifies O_E^x / mu(E) with log(O_E^x), the additive form of the image of O^x(G)^H in O^{x mu}(G)^H at a finite level.",
+  "covers": "The kernel half of the identification of O^{x mu}(G)^H with the field k-bar^H at a finite level (pages 38 and 39).",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_log_units_mod_torsion",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.ismLogUnit_eq_iff",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.unitVol_extLogUnit_eq_zero_iff",
+   "IUT.PaperIV.LocalFields.unitVol_extLogUnit_mul",
+   "IUT.PaperIV.LocalFields.padicBridge_isUnit_iff"
+  ],
+  "not_covered": "Surjectivity of log onto k-bar from the units of an algebraic closure; the passage to H-invariants. Counted as a model test: the kernel of the logarithm on the units of O_E, which justifies the additive model; page 38 defines O^{x mu} as a quotient by the torsion subgroup and prints no statement about the logarithm.",
+  "obligations": [],
+  "page_spans": [
+   [
+    2,
+    36,
+    39
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 36,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Existence of an element of the coordinate level group restricting to candH.",
+  "content": "Coordinate model of the level E = Q_5(sqrt 2, sqrt 5) with basis 1, sqrt2, sqrt5, sqrt10, the Klein four action and the five lattices of the intermediate fields: diagonal automorphisms with unit entries lie in the level group, every diag(a, b) with unit entries extends, and diag(1, 2, 1, 2) restricts to the candidate.",
+  "covers": "Coordinate model of the smallest ramified level of the extension test: a statement about the coordinate lattices, not about the field Q_5(sqrt 2, sqrt 5).",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.ramDiag_extends_candH",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.ramChar",
+   "IUT.PaperII.IsmFiniteLevel.ramAct",
+   "IUT.PaperII.IsmFiniteLevel.ramRadius",
+   "IUT.PaperII.IsmFiniteLevel.ramSupport",
+   "IUT.PaperII.IsmFiniteLevel.ramLattice",
+   "IUT.PaperII.IsmFiniteLevel.ramDiag",
+   "IUT.PaperII.IsmFiniteLevel.ramDiag_mem",
+   "IUT.PaperII.IsmFiniteLevel.ramDiag_extends"
+  ],
+  "not_covered": "That the five coordinate lattices are log(O_F^x) of the intermediate fields, and that the level group is exactly the diagonal group (not checked in Lean).",
+  "obligations": [],
+  "page_spans": [
+   [
+    2,
+    36,
+    39
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 36,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Existence of a unit with the stated image.",
+  "content": "Group-ring part of the unramified tower test: for an odd prime p and every even n != 0, (3 - sigma)/2 in Z_p[Z/2] is the image of a unit of Z_p[Z/n] under the map induced by reduction Z/n -> Z/2; the unit is 1 + e with e = m^{-1} sum (-1)^j [j] carried in by j -> p^a j, n = p^a m, p not dividing m.",
+  "covers": "A statement about group rings: the element (3 - sigma)/2 of Z_p[Z/2], which is the test candidate a + b sqrt2 -> a + 2b sqrt2 written in the group ring, lifts to a unit of Z_p[Z/n] for every even n != 0. That the level group of an unramified level is the unit group of Z_p[C_n] is not checked in Lean, so this is not a statement about the levels of the field.",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_unramified_tower_lift",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.towerUnit_padic",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.towerIdem",
+   "IUT.PaperII.IsmFiniteLevel.towerIdem_mul",
+   "IUT.PaperII.IsmFiniteLevel.towerIdem_unit",
+   "IUT.PaperII.IsmFiniteLevel.towerIdem_image",
+   "IUT.PaperII.IsmFiniteLevel.towerIncl",
+   "IUT.PaperII.IsmFiniteLevel.towerSign_comp_incl",
+   "IUT.PaperII.IsmFiniteLevel.towerUnit_lift"
+  ],
+  "not_covered": "Normal integral basis; identification of the unramified level group with the unit group of Z_p[C_n] and of restriction with the induced map (not checked in Lean).",
+  "obligations": [],
+  "page_spans": [
+   [
+    2,
+    36,
+    39
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 36,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39"
   },
   "statement_status": "STATEMENT_FORMALIZED"
  },
@@ -47899,6 +48367,258 @@
   "statement_status": "STATEMENT_FORMALIZED"
  },
  {
+  "ambiguities": [],
+  "conclusion": "sum_j (Algebra.discr Q_3 (c j)).valuation = 16.",
+  "content": "The cubic check, non-Galois K = Q_3(pi), pi^3 = 3: for every decomposition e : K ⊗ K ≃ prod_alpha L_alpha into finite extensions of Q_3 and all integral bases c_alpha, sum_alpha v_3(disc c_alpha) = 16. With v_3(disc K) = 5 and [(R_E)^~ : R_E] = 3^7 the two-factor formula reads 2 * 7 = 3 * 5 + 3 * 5 - 16. A decomposition with integral bases exists (tOrdMix_cubic_exists), so the statement is not vacuous.",
+  "cor3_12_dependency": "independent",
+  "covers": "A numerical model test of the index formula for one non-Galois field; no display of IUT IV.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "K a field of degree 3 over Q_3",
+   "pi in K with pi^3 = 3",
+   "e : TensorProduct Q_3 K K ≃ₐ[Q_3] (forall j, A j), A j fields finite-dimensional over Q_3",
+   "c j integral bases of the A j"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Prop1_4.frag.mixed_cubic_sum",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_cubic_sum",
+  "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+  "lemmas": [
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_cubic_exists",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_exists_decomp_two",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_normBasis_two",
+   "IUT.PaperIV.LocalFields.volBridge_tensor_formallyUnramified",
+   "IUT.PaperIV.LocalFields.packet_equiv_pi_of_unramified"
+  ],
+  "not_covered": "The split 16 = 5 + 11 (factors K and a degree six field with v_3(disc) = 11): no explicit isomorphism K ⊗ K ≃ K × L with [L : Q_3] = 6 is formalized (the library has the idempotent identity locDiscCu_e_idem and a field with a sixth root of -3, locDiscCu_exists_sixth, of unproved degree).",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    9,
+    9
+   ],
+   [
+    4,
+    13,
+    13
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 9,
+  "pdf_page_end": 13,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [
+   "ZENGHULL.Thm5_1.frag.locdisccu_norm_discr",
+   "ZENGHULL.Thm5_1.frag.locdisccu_exact_index"
+  ],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "rendered and checked: pages 9, 13",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 13"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "padicPacketMuLog p (packet) mu (packetNormalizationSet) (tdManyIntegers) = -(1/2) * (sum_i v_p(disc b_i)/finrank K_i - (sum_j v_p(disc c_j)) / prod_k finrank K_k) * log p.",
+  "content": "Unequal, not necessarily Galois factors: with the normalization of Proposition 1.4 (i) on the library's packet (padicPacketMuLog normalized at (R_I)^~ and divided by the degree D = prod_i d_i), mu^log(R_I) = -(1/2) (sum_i delta_i - (sum_alpha v_p(disc L_alpha))/D) log p, delta_i = v_p(disc K_i)/d_i; equivalently -(1/2)(sum_i delta_i - sum_alpha (d_alpha/D) delta_alpha) log p.",
+  "cor3_12_dependency": "independent",
+  "covers": "Page 13, Proposition 1.4 (i): the normalization of mu^log by the degree, with mu^log((R_E)^~) = 0; page 9: the objects R_E and (R_E)^~. The value is not a display of IUT IV.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p a prime",
+   "I a finite type with an element s",
+   "K i fields finite-dimensional over Q_p with integral bases b i",
+   "e a decomposition of the packet into fields A j with integral bases c j",
+   "mu an additive Haar measure on the coordinate space"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Prop1_4.frag.mixed_muLog",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_muLog_many",
+  "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+  "lemmas": [
+   "IUT.Audit.TensorOrderIndexMany.tOrdMany_muLog_lattice",
+   "IUT.PaperIV.LocalFields.packet_finrank"
+  ],
+  "not_covered": "R_I is the library's span of integral pure tensors over Q_p; the delta_alpha of the factors are not computed.",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    9,
+    9
+   ],
+   [
+    4,
+    13,
+    13
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 9,
+  "pdf_page_end": 13,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "rendered and checked: pages 9, 13",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 13"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "0 <= -mu^log(R_I) and -mu^log(R_I) <= (1/2) * (sum_i v_p(disc b_i)/finrank K_i - v_p(disc b_{i_0})/finrank K_{i_0}) * log p.",
+  "content": "The bound for unequal, not necessarily Galois factors: for every i_0, 0 <= -mu^log(R_I) <= (1/2)(sum_i delta_i - delta_{i_0}) log p, hence <= (1/2)(sum_i delta_i - max_i delta_i) log p. The upper bound uses delta_alpha >= delta_{i_0} along each factor map K_{i_0} -> L_alpha (tOrdMix_discOrder_le, from the tower inequality of Proposition 1.3 (i)) and sum_alpha d_alpha = D. For n copies of one Galois field the bound is an equality (tOrdMix_bound_eq_galois). It is a volume bound: it does not give an inclusion p^c (R_I)^~ ⊆ R_I.",
+  "cor3_12_dependency": "independent",
+  "covers": "Page 13, Proposition 1.4 (i) normalization; page 9, the orders d_i of the differents (delta_i = d_i by locDisc_valuation_discr). The bound is the log-volume counterpart, halved, of the allowance d_{I*} = sum_{i != *} d_i of Proposition 1.1 (page 9) with * = i_0. Not a display of IUT IV.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p a prime",
+   "I a finite type, i_0 in I",
+   "K i fields finite-dimensional over Q_p with integral bases b i",
+   "e a decomposition of the packet into fields A j with integral bases c j",
+   "mu an additive Haar measure on the coordinate space"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Prop1_4.frag.mixed_muLog_bound",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_muLog_bound",
+  "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+  "lemmas": [
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_discOrder_le",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_muLog_bound_max",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_bound_eq_galois",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_muLog_bound_packet",
+   "IUT.PaperIV.LocalFields.towerRamificationIdx_eq_mul"
+  ],
+  "not_covered": "The inclusion p^{d_{I*}} (R_I)^~ ⊆ R_I of Proposition 1.1 (proved for any finite family of factors in IUT.PaperIV.LocalFields.TensorDifferentMany, not used here), and the scaling of Haar measure by the multiplication by a tensor of elements (the step from that inclusion to a volume bound).",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    9,
+    9
+   ],
+   [
+    4,
+    11,
+    11
+   ],
+   [
+    4,
+    12,
+    12
+   ],
+   [
+    4,
+    13,
+    13
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 9,
+  "pdf_page_end": 13,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [
+   "IUT4.Prop1_3.frag.tower_i_ge",
+   "IUT4.Prop1_1.frag.locdisc_disc_different",
+   "IUT4.Prop1_4.frag.tord_many_mulog",
+   "IUT4.Prop1_1.frag.pk_packet_decomposition"
+  ],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "rendered and checked: pages 9, 13; pages 11 and 12 not read here (used only through towerProp1_3i_ge)",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 11, 12, 13"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "packetNormalizationSet p W = tOrdIdxLattice (tOrdMixNormBasis A e c) and Algebra.discr Q_p (tOrdMixNormBasis A e c) = prod_j Algebra.discr Q_p (c j).",
+  "content": "For a commutative Q_p-algebra W, any Q_p-algebra isomorphism e : W -> prod_alpha L_alpha onto a finite product of fields of finite degree over Q_p, and integral bases c_alpha of the L_alpha: the elements of W integral over Z_p (packetNormalizationSet) are the Z_p-span of the basis tOrdMixNormBasis (the product basis of the c_alpha pulled back by e), whose discriminant is prod_alpha disc c_alpha. The trace of the product is the sum of the traces, its trace matrix is block diagonal, and the determinant of a block diagonal matrix with blocks of different sizes is the product of the block determinants.",
+  "cor3_12_dependency": "independent",
+  "covers": "Page 13, Proposition 1.4 (i): tensor packets \"decompose, naturally, as direct sums of finitely many finite extensions of Q_p\"; page 9: (-)^~ is the normalization. Covered: in any such decomposition the normalization is the product of the rings of integers of the factors, with the product discriminant.",
+  "curated_in": "iut4.json",
+  "definitions_required": [
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMixNormBasis"
+  ],
+  "explicit_hypotheses": [
+   "p a prime",
+   "W a commutative Q_p-algebra",
+   "J a finite type; A j a field, finite-dimensional over Q_p, for each j",
+   "e : W ≃ₐ[Q_p] (forall j, A j)",
+   "c j a Q_p-basis of A j that is an integral basis (tOrdIdxIntegralBasis), for each j"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Prop1_4.frag.mixed_normalization_pi",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_normalization_eq",
+  "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+  "lemmas": [
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_trace_pi",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_traceMatrix_pi",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_det_blockDiagonal'",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_discr_pi",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_normalization_pi",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_discr_normBasis",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMixNormBasis_repr",
+   "IUT.PaperIV.LocalFields.volBridge_padicVolIntegral_pi",
+   "IUT.Prerequisites.PadicVolume.padicVolIntegral_map"
+  ],
+  "not_covered": "The existence of a decomposition is a separate library result (packet_equiv_pi); the factors are not named.",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    9,
+    9
+   ],
+   [
+    4,
+    13,
+    13
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 9,
+  "pdf_page_end": 13,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "rendered and checked: pages 9, 13",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 13"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
   "ambiguities": [
    "The normalization by the two values mu^log(R_i) = 0 and mu^log(p . R_i) = -log(p) determines log(mu(-)/mu(R_i))/d among functions of the form alpha log mu + beta; that the paper's mu^log has this form is an interpretation."
   ],
@@ -47941,6 +48661,58 @@
   "section_title": "Log-volume Estimates",
   "source": {
    "pages_read": "rendered and checked: page 13",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "padicMuLogE p mu Lambda A = bot iff mu A = 0 or mu Lambda = top (positive dimension); not Monotone (padicMuLog p mu Z_p) on Q_p.",
+  "content": "Behavior off the domain: in positive dimension padicMuLogE Lambda A is -infinity exactly when mu A = 0 or mu Lambda = infinity, and +infinity exactly when (mu A != 0 and mu Lambda = 0) or (mu A = infinity and mu Lambda != infinity); in dimension 0 both padicMuLogE and padicMuLog are 0 on every set (the empty set of Fin 0 -> Q_p is null with padicMuLogE 0); on Q_p normalized at Z_p, the empty set lies in p Z_p with padicMuLog values 0 and -log p, so padicMuLog is not monotone on all sets.",
+  "covers": "Page 13, Proposition 1.4 (i): mu^log is defined on compact open subsets only; these theorems state what the library's total functions do outside that domain.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p a prime",
+   "V a normed Q_p-vector space with a measurable structure",
+   "0 < dim V (for the two iff statements)",
+   "mu a Haar measure on Q_p with the Borel structure (for the monotonicity failure)"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Prop1_4.frag.muLog_degenerate_domain",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Prerequisites.PadicVolume.padicMuLogE_eq_bot_iff",
+  "lean_module": "IUT.Prerequisites.PadicVolumeDomain",
+  "lemmas": [
+   "IUT.Prerequisites.PadicVolume.padicMuLogE_of_null",
+   "IUT.Prerequisites.PadicVolume.padicMuLogE_eq_top_iff",
+   "IUT.Prerequisites.PadicVolume.padicMuLogE_of_finrank_zero",
+   "IUT.Prerequisites.PadicVolume.padicMuLog_of_finrank_zero",
+   "IUT.Prerequisites.PadicVolume.padicMuLogE_empty_fin_zero",
+   "IUT.Prerequisites.PadicVolume.padicMuLog_not_monotone_padic"
+  ],
+  "not_covered": "Statements about the library's totalized functions, not about the paper's mu^log, which is not defined off the domain.",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    13,
+    13
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 13,
+  "pdf_page_end": 13,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "rendered and checked: IUT IV page 13; IUT III page 115",
    "paper": "Inter-universal Teichmuller Theory IV",
    "pdf_pages": "page 13"
   },
@@ -48051,6 +48823,59 @@
   "section_title": "Log-volume Estimates",
   "source": {
    "pages_read": "rendered and checked: pages 9, 13",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "padicPFMuLog p mu Lambda A <= padicPFMuLog p mu Lambda B; (padicPFMuLog p mu Lambda A : EReal) = padicMuLogE p mu Lambda A.",
+  "content": "On the type PadicPosFiniteSet mu of sets of positive finite measure, the restriction padicPFMuLog of padicMuLog (normalized at such a set) is monotone under inclusion, equals padicMuLogE, vanishes at the normalizing set, and satisfies mu^log(p^n . A) = mu^log(A) - n log p for a Haar measure in positive dimension; the type is stable under nonzero scalars and contains the closed unit ball of a finite extension.",
+  "covers": "Page 13, Proposition 1.4 (i): mu^log 'defined on compact open subsets', 'valued in R', normalized by mu^log(R_i) = 0, mu^log(p . R_i) = -log(p); the domain is read as positive finite measure.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p a prime",
+   "V a normed Q_p-vector space with a measurable structure",
+   "mu a measure on V (Haar, finite-dimensional and Borel for the scaling results)",
+   "Lambda, A, B of positive finite measure, A subset of B"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Prop1_4.frag.padicPosFiniteSet",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Prerequisites.PadicVolume.padicPFMuLog_mono",
+  "lean_module": "IUT.Prerequisites.PadicVolumeDomain",
+  "lemmas": [
+   "IUT.Prerequisites.PadicVolume.PadicPosFiniteSet",
+   "IUT.Prerequisites.PadicVolume.padicPFMuLog",
+   "IUT.Prerequisites.PadicVolume.padicPFMuLog_eq_muLogE",
+   "IUT.Prerequisites.PadicVolume.padicPFMuLog_self",
+   "IUT.Prerequisites.PadicVolume.padicPosFiniteSmul",
+   "IUT.Prerequisites.PadicVolume.padicPFMuLog_p_zpow_smul",
+   "IUT.Prerequisites.PadicVolume.padicUnitBallPF"
+  ],
+  "not_covered": "That a given compact open region is of the type is proved only for the unit ball; no consumer is changed.",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    13,
+    13
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 13,
+  "pdf_page_end": 13,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "rendered and checked: IUT IV page 13; IUT III page 115",
    "paper": "Inter-universal Teichmuller Theory IV",
    "pdf_pages": "page 13"
   },
@@ -50935,6 +51760,160 @@
  },
  {
   "ambiguities": [],
+  "conclusion": "pair (A, B, D_IV, E = 0, c = (l+1)/l) iff -1 <= constant l d D E Q (Q/(2l)).",
+  "content": "Model test: for l > 0, Q > 0 and q = Q/(2l), C_Theta q = A D_IV - (B - 1/l) Q/(2l) with D_IV = (1 + 12 d/l) D + 10 E, so -1 <= C_Theta iff the pair holds at c = (l+1)/l with D_IV and no additive loss (equivalently at c = 1 with upper coefficient B - 1/l); the pair at c = 1 with coefficient B implies -1 <= C_Theta.",
+  "covers": "Page 23: the displayed value of C_Theta and |log(q)| = log(q-frak)/(2l); page 30: the estimate (l+1)/4 * 1/6 * 12/l^2 >= 1/(2l) of Step (viii), whose slack is the difference 1/l.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "0 < l",
+   "0 < Q"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Thm1_10.frag.lb_constant",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_iff_constant",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossBudget_constant_mul_eq",
+   "IUT.Audit.ScholzeStix.lossBudget_one_iff_constant",
+   "IUT.Audit.ScholzeStix.lossBudget_constant_of_one"
+  ],
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    23,
+    23
+   ],
+   [
+    4,
+    30,
+    30
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Thm1_10",
+  "pdf_page": 23,
+  "pdf_page_end": 30,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [
+   "IUT4.Thm1_10.frag.constant"
+  ],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "rendered and checked: IUT IV pages 23, 30",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 23, 30"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "1/6 Q <= (1 + 20 d/l) D + 20 E.",
+  "content": "Model test: for l >= 7, d >= 1, D, E >= 0, Q > 0, the pair at c = (l+1)/l with D_IV = (1 + 12 d/l) D + 10 E and no additive loss gives (1/6) Q <= (1 + 20 d/l) D + 20 E.",
+  "covers": "Page 23, the first line of the final inequality of Theorem 1.10, reached through the budget and final_inequality.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "7 <= l",
+   "1 <= d",
+   "0 <= D",
+   "0 <= E",
+   "0 < Q",
+   "lossBudgetPair (A l) (B l) l Q D_IV 0 ((l+1)/l)"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Thm1_10.frag.lb_final",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_final_inequality",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+  "obligations": [
+   "Assumed claim of the paper (a hypothesis of the lemma, in budget form): IUT III Corollary 3.12 applied to the value of C_Theta of Theorem 1.10, which is the pair at c = (l+1)/l."
+  ],
+  "page_spans": [
+   [
+    4,
+    23,
+    23
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Thm1_10",
+  "pdf_page": 23,
+  "pdf_page_end": 23,
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "results_used": [
+   "IUT4.Thm1_10.final.frag.final_inequality"
+  ],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "rendered and checked: IUT IV page 23",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 23"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Conclusion <theta, Q/(2l)> iff -1 * Q/(2l) - 0 <= theta.",
+  "content": "Model test: for real theta, l > 0 and Q > 0, the conclusion of Corollary 3.12 for -|log(Theta)| = theta and |log(q)| = Q/(2l) is the lower estimate -1 Q/(2l) - 0 <= theta of the budget.",
+  "covers": "IUT III page 174 (the inequality -|log(Theta)| >= -|log(q)|) with IUT IV page 23 (|log(q)| = log(q-frak)/(2l)).",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "0 < l",
+   "0 < Q"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Thm1_10.frag.lb_lower",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_lower_iff_conclusion",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.pilotLogVolumes_conclusion_iff_real"
+  ],
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    173,
+    174
+   ],
+   [
+    4,
+    23,
+    23
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Thm1_10",
+  "pdf_page": 23,
+  "pdf_page_end": 23,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "rendered and checked: IUT IV page 23; IUT III pages 173 and 174 not reread for this record (the statement is taken from IUT.PaperIII.Corollary312.Conclusion, whose module docstring cites them)",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "IUT III pages 173 to 174; IUT IV page 23"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
   "conclusion": "VojtaLineMinusThreePointsDegreeAtMost 1 <-> Challenge.ABC; VojtaLineMinusThreePointsDegreeAtMost d -> Challenge.ABC for 1 <= d; VojtaLineMinusThreePointsBoundedDegree -> Challenge.ABC.",
   "content": "The degree one piece VojtaLineMinusThreePointsDegreeAtMost 1 is equivalent to VojtaLineMinusThreePointsRational, hence to Challenge.ABC; so VojtaLineMinusThreePointsBoundedDegree, and VojtaLineMinusThreePointsDegreeAtMost d for every d >= 1, imply Challenge.ABC (for d = 0 the statement is vacuous). The transport for fields of degree 1 uses the height of a rational number in any number field (heightNF_algebraMap_rat), invariance of the log-conductor and of the discriminant under ring isomorphisms, and the computation of the three functions at rational points (heightNF_rat, logDiffNF_rat, logCondNF_rat).",
   "covers": "Page 3, the sentence after Theorem A: 'the so-called Vojta Conjecture for hyperbolic curves, the ABC Conjecture, and the Szpiro Conjecture for elliptic curves all follow as special cases of Theorem A', for the ABC Conjecture through the bounded degree statement for P^1 minus {0, 1, infinity} at d = 1.",
@@ -51469,6 +52448,348 @@
   "source": {
    "pages_read": "TeX source at commit 293bdd8, sections 1.4, 4.7 to 4.10, 5, 6, 7.2, 8.1, 9, 10 and 11",
    "sections_in_paper": "section 9.2"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "pair iff Q/6 <= B/(B-c) * D + l/(3(B-c)) * E.",
+  "content": "Model test: for l > 0 and c < B = l(l+1)/12, the pair of estimates is satisfiable iff Q/6 <= B/(B - c) D + l/(3(B - c)) E.",
+  "covers": "Scholze and Stix page 4: the bound on (1/6) deg(q_E) obtained by solving, for a loss c < B, with the coefficients of IUT IV page 29.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "0 < l",
+   "c < l(l+1)/12"
+  ],
+  "external_dependencies": [],
+  "id": "SS.Sec1_3.frag.lb_bound",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_iff_bound",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossBudgetB_pos",
+   "IUT.Audit.ScholzeStix.lossBudget_two_mul_A"
+  ],
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+  "obligations": [],
+  "page_spans": [
+   [
+    null,
+    4,
+    4
+   ]
+  ],
+  "paper": null,
+  "parent": "SS.Sec1_3",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_in_paper": "page 4",
+   "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "pair (A, B, c = 1, E = 0) iff -(Q/(2l)) <= thetaWithSquares l* l D Q.",
+  "content": "Model test: with l = 2 l* + 1, A D - B Q/(2l) equals thetaWithSquares l* l D Q (display (1.5) of Scholze and Stix), so the pair at c = 1, E = 0 is the hypothesis of consequence_with_squares; for B > 1 the bound of the budget at c = 1, E = 0 is its conclusion, and consequence_with_squares is rederived for l* >= 2.",
+  "covers": "Scholze and Stix page 4: display (1.5) substituted into (1.4), and the bound obtained by solving for (1/6) deg(q_E); IUT IV page 29 for the coefficient (l+1)/24 of the q term.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "1 <= l*",
+   "l = 2 l* + 1"
+  ],
+  "external_dependencies": [],
+  "id": "SS.Sec1_3.frag.lb_display_1_5",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_one_iff_display_1_4",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossBudget_upper_eq_display_1_5",
+   "IUT.Audit.ScholzeStix.lossBudget_bound_one_iff",
+   "IUT.Audit.ScholzeStix.lossBudget_consequence_with_squares",
+   "IUT.Audit.ScholzeStix.display_1_5",
+   "IUT.Audit.ScholzeStix.consequence_with_squares"
+  ],
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation. Whether (1.5) describes IUT III is the disputed point and is not addressed.",
+  "obligations": [],
+  "page_spans": [
+   [
+    null,
+    4,
+    4
+   ]
+  ],
+  "paper": null,
+  "parent": "SS.Sec1_3",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_in_paper": "page 4",
+   "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Tendsto (l/(3(B l - c l)) * E l) atTop (nhds 0) iff Tendsto (E l / l) atTop (nhds 0).",
+  "content": "Model test: if c(l)/B(l) -> rho with rho != 1 (rho = 0 is the regime c = o(l^2)), the error term l/(3(B - c)) E(l) tends to 0 iff E(l)/l tends to 0.",
+  "covers": "Scholze and Stix page 4, the solving step with an additive loss E(l) in the lower estimate: the error term of the bound tends to 0 exactly when E(l)/l tends to 0. Not a sentence of page 4.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "rho != 1",
+   "Tendsto (c l / B l) atTop (nhds rho)"
+  ],
+  "external_dependencies": [],
+  "id": "SS.Sec1_3.frag.lb_error_limit",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_error_tendsto_iff",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation. The limit is absolute; it says nothing about the error relative to Q.",
+  "obligations": [],
+  "page_spans": [
+   [
+    null,
+    4,
+    4
+   ]
+  ],
+  "paper": null,
+  "parent": "SS.Sec1_3",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_in_paper": "page 4",
+   "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "B / (B - rho*B) = 1/(1 - rho).",
+  "content": "Model test: for B != 0 and rho != 1, B/(B - rho B) = 1/(1 - rho).",
+  "covers": "Scholze and Stix page 4, the solving step: the leading coefficient of the bound for a loss that is a fixed fraction of the coefficient B (IUT IV page 29).",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "B != 0",
+   "rho != 1"
+  ],
+  "external_dependencies": [],
+  "id": "SS.Sec1_3.frag.lb_fraction",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_coeff_frac",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+  "obligations": [],
+  "page_spans": [
+   [
+    null,
+    4,
+    4
+   ]
+  ],
+  "paper": null,
+  "parent": "SS.Sec1_3",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_in_paper": "page 4",
+   "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Tendsto (B l / (B l - c l)) atTop (nhds (1 - rho)^(-1)).",
+  "content": "Model test, limits along l -> infinity (l real): if c(l)/B(l) -> rho with rho != 1 then B/(B - c) -> (1 - rho)^(-1); c/l^2 -> kappa gives c/B -> 12 kappa; c/l^2 -> 0 gives B/(B - c) -> 1.",
+  "covers": "Scholze and Stix page 4, the solving step: the dependence on l of the leading coefficient of the bound on (1/6) deg(q_E); for c = 1 the coefficient B/(B - 1) is the factor (1 - 12/(l(l + 1)))^{-1} of page 4.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "rho != 1",
+   "Tendsto (c l / B l) atTop (nhds rho)"
+  ],
+  "external_dependencies": [],
+  "id": "SS.Sec1_3.frag.lb_limits",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_tendsto_coeff",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossBudget_coeff_eq_inv",
+   "IUT.Audit.ScholzeStix.lossBudget_tendsto_frac",
+   "IUT.Audit.ScholzeStix.lossBudget_ratio_of_div_sq",
+   "IUT.Audit.ScholzeStix.lossBudget_tendsto_coeff_of_div_sq"
+  ],
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+  "obligations": [],
+  "page_spans": [
+   [
+    null,
+    4,
+    4
+   ]
+  ],
+  "paper": null,
+  "parent": "SS.Sec1_3",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_in_paper": "page 4",
+   "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "(exists T, -c Q/(2l) - E <= T and T <= A D - B Q/(2l)) iff (B - c) Q/(2l) <= A D + E.",
+  "content": "Model test: for any reals A, B, l, Q, D, E, c, some real T satisfies -c Q/(2l) - E <= T <= A D - B Q/(2l) if and only if (B - c) Q/(2l) <= A D + E; specialized to A = (l+1)/4, B = l(l+1)/12.",
+  "covers": "Scholze and Stix page 4, the step 'Substituting this back into (1.4) yields after solving', for an upper estimate with free coefficients A, B and a lower estimate with a loss c and E. With A = (l+1)/4, B = l(l+1)/12 the q coefficient B/(2l) = (l+1)/24 is the one of the procession-normalized bound of IUT IV page 29, and Q/(2l) stands for |log(q)| = log(q-frak)/(2l) of IUT IV page 23.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "A, B, l, Q, D, E, c real (no sign condition)"
+  ],
+  "external_dependencies": [],
+  "id": "SS.Sec1_3.frag.lb_pair_iff",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudgetPair_iff",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossBudget_iff",
+   "IUT.Audit.ScholzeStix.lossBudgetPair",
+   "IUT.Audit.ScholzeStix.lossBudgetA",
+   "IUT.Audit.ScholzeStix.lossBudgetB"
+  ],
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+  "obligations": [],
+  "page_spans": [
+   [
+    null,
+    4,
+    4
+   ]
+  ],
+  "paper": null,
+  "parent": "SS.Sec1_3",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_in_paper": "page 4",
+   "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "pair at c = B iff 0 <= A D + E; pair holds for c >= B under the side conditions.",
+  "content": "Model test: at c = B the pair of estimates holds iff 0 <= A D + E (no condition on Q); for l > 0, c >= B, Q >= 0 and A D + E >= 0 it holds.",
+  "covers": "Scholze and Stix page 4, the solving step in the degenerate case: a loss c >= B leaves no bound on Q.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "(for the second theorem) 0 < l, B <= c, 0 <= Q, 0 <= A D + E"
+  ],
+  "external_dependencies": [],
+  "id": "SS.Sec1_3.frag.lb_threshold",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_threshold",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossBudget_feasible_of_le"
+  ],
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+  "obligations": [],
+  "page_spans": [
+   [
+    null,
+    4,
+    4
+   ]
+  ],
+  "paper": null,
+  "parent": "SS.Sec1_3",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_in_paper": "page 4",
+   "pages_read": "rendered and checked: Scholze and Stix page 4; IUT IV pages 23 and 29 (the coefficient (l+1)/24 of the q term and |log(q)| = log(q-frak)/(2l))"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "pair at c = avgSq l* iff 0 <= A D + E.",
+  "content": "Model test: avgSq l* = B, so taking c = avgSq l* (a choice made here) puts the pair at the threshold; a scalar s > 0 on the Theta side of the lower estimate is the pair at c = 1/s; under (Lin) and the tolerance model ConsistentUpTo B_t, with c = B_t taken as a hypothesis, c >= B and the pair holds for every Q >= 0 with A D + E >= 0.",
+  "covers": "Scholze and Stix page 10, the sentence 'the blurring must be by a factor of at least O(l^2) rendering the inequality thus obtained useless', against the coefficient B of IUT IV page 29: the averaged scalar avgSq equals B, the threshold of the budget.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "1 <= l*",
+   "l = 2 l* + 1"
+  ],
+  "external_dependencies": [],
+  "id": "SS.Sec2_2.frag.lb_blur",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_threshold_avgSq",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossBudget_theta_scaled",
+   "IUT.Audit.ScholzeStix.lossBudget_feasible_of_tolerance",
+   "IUT.Audit.ScholzeStix.avgSq_eq",
+   "IUT.Audit.ScholzeStix.consistentUpTo_avgSq_iff"
+  ],
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation. Blurring.lean does not say which side of (1.4) a scalar multiplies, nor whether it acts on log-volumes; the identification of the blurring with c is a modeling choice, and (Lin) is a hypothesis; the module docstring of Blurring.lean records that Mochizuki's comments, item (C14), deny it at the level of log-volumes.",
+  "obligations": [],
+  "page_spans": [
+   [
+    null,
+    10,
+    10
+   ]
+  ],
+  "paper": null,
+  "parent": "SS.Sec2_2",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_in_paper": "page 10",
+   "pages_read": "rendered and checked: Scholze and Stix page 10; IUT IV page 29 (the coefficient B)"
   },
   "statement_status": "STATEMENT_FORMALIZED"
  },
@@ -52179,6 +53500,101 @@
   "source": {
    "pages_read": "checked against the TeX source of version 1: sections 0, 2 to 5, 8 to 10, 14 and 16 and Appendix A; no page render exists. Section numbers here are those of version 1; version 2 inserts two sections, so that sections 9, 10, 14 and 16 of version 1 are sections 10, 12, 16 and 18 of version 2",
    "sections_in_paper": "section 2"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "2 * (multiplicity p (relIndex R_I (R_I)^~) : R) = sum_i (prod_k finrank K_k / finrank K_i) * v_p(disc b_i) - sum_j v_p(disc c_j).",
+  "content": "Unequal factors, any finite nonempty family, no Galois hypothesis: the tensor basis of integral bases b_i has discriminant prod_i disc(b_i)^(prod_{j != i} d_j); R_I = tdManyIntegers is its Z_p-span; for any decomposition e of the packet into finite extensions and integral bases c_alpha, 2 v_p([(R_I)^~ : R_I]) = sum_i (D/d_i) v_p(disc b_i) - sum_alpha v_p(disc c_alpha), D = prod_i d_i, and [(R_I)^~ : R_I]^2 = p^(v_p(disc tensor basis) - sum_alpha v_p(disc c_alpha)).",
+  "cor3_12_dependency": "independent",
+  "covers": "The parent's Theorem 5.1 is stated for one Galois K; this fragment is the index of R_I in (R_I)^~ for distinct, not necessarily Galois, factors, in discriminant form. Not a display of the parent paper or of IUT IV.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p a prime",
+   "I a finite type with an element s",
+   "K i fields finite-dimensional over Q_p with integral bases b i",
+   "J a finite type, A j fields finite-dimensional over Q_p with integral bases c j",
+   "e : PiTensorProduct Q_p K ≃ₐ[Q_p] (forall j, A j)"
+  ],
+  "external_dependencies": [],
+  "id": "ZENGHULL.Thm5_1.frag.mixed_index_many",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_index_many",
+  "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+  "lemmas": [
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_discr_tensor",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_integers_eq_lattice",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_lattices_many",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_relIndex_sq_many",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_valuation_tensor",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_relIndex_sq",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_two_mul_multiplicity",
+   "IUT.PaperIV.LocalFields.tdMany_splitMap_bijective",
+   "IUT.Audit.TensorOrderIndex.tOrdIdx_relIndex_eq"
+  ],
+  "not_covered": "The decomposition factors are not computed; R_I is the library's span of integral pure tensors over Q_p.",
+  "obligations": [],
+  "paper": null,
+  "parent": "ZENGHULL.Thm5_1",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [
+   "ZENGHULL.Thm5_1.frag.lemma4_2_two",
+   "ZENGHULL.Thm5_1.frag.identity_0_1"
+  ],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_read": "the parent's Theorem 5.1 (numbering of version 1) is cited, not reread for this record; IUT IV pages 9 and 13 rendered and checked",
+   "sections_in_paper": "section 5"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "2 * (multiplicity p (relIndex R_E (R_E)^~) : Z) = card κ * v_p(disc b) + card ι * v_p(disc c) - sum_j v_p(disc (cA j)).",
+  "content": "Two factors, no Galois hypothesis: for finite extensions K_1, K_2 of Q_p of degrees d_1, d_2 with integral bases b, c, any decomposition e : K_1 ⊗ K_2 ≃ prod_alpha L_alpha into finite extensions and any integral bases c_alpha: 2 v_p([(R_E)^~ : R_E]) = d_2 v_p(disc b) + d_1 v_p(disc c) - sum_alpha v_p(disc c_alpha), with R_E = tensorIdxRing and (R_E)^~ = tensorIdxNormRing.",
+  "cor3_12_dependency": "independent",
+  "covers": "The discriminant form of the index of R_E in (R_E)^~ for two arbitrary finite extensions, with v_p(disc (R_E)^~) named as the sum over the factors of a decomposition. Not a display of IUT IV or of the parent paper.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p a prime",
+   "K_1, K_2 fields, finite-dimensional over Q_p",
+   "b, c integral Q_p-bases of K_1, K_2",
+   "J a finite type, A j fields finite-dimensional over Q_p",
+   "e : TensorProduct Q_p K_1 K_2 ≃ₐ[Q_p] (forall j, A j)",
+   "c_alpha integral bases of the A j"
+  ],
+  "external_dependencies": [],
+  "id": "ZENGHULL.Thm5_1.frag.mixed_index_two",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_index_two",
+  "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+  "lemmas": [
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_normBasis_two",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_valuation_prod",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_exists_decomp_two",
+   "IUT.PaperIV.LocalFields.locDisc_index_valuation"
+  ],
+  "not_covered": "The factors L_alpha are not computed (an arbitrary decomposition is used; one exists by tOrdMix_exists_decomp_two); R_E is the library's span of integral pure tensors over Q_p.",
+  "obligations": [],
+  "paper": null,
+  "parent": "ZENGHULL.Thm5_1",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [
+   "IUT4.Prop1_4.frag.mixed_normalization_pi"
+  ],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_read": "the parent's Theorem 5.1 (numbering of version 1) is cited, not reread for this record; IUT IV pages 9 and 13 rendered and checked",
+   "sections_in_paper": "section 5"
   },
   "statement_status": "STATEMENT_FORMALIZED"
  },
@@ -54291,6 +55707,107 @@
  },
  {
   "ambiguities": [],
+  "conclusion": "Conclusion (A.admPilotLogVolumes hneg).",
+  "content": "For an admissible family, placewise containment of the q-pilot regions in the hulls of the unions gives the conclusion of Corollary 3.12 for the global numbers admPilotLogVolumes, for every sign argument hneg (global q-side log-volume < 0). Also: on an admissible family the conclusion is equivalent to the global comparison (admConclusion_iff).",
+  "covers": "Cor 3.12, page 174: the conclusion -|log(Theta)| in R and -|log(Theta)| >= -|log(q)|, for the global numbers of an admissible family; Prop 3.9 (iii), page 117, for the summation.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "A an AdmissiblePlaceFamily",
+   "hcont: PlacewiseContainment A.admSettings (open input)",
+   "hneg: globalQLogVolume A.admSettings A.admWeights < 0 (well-formedness argument of globalPilotLogVolumes; |log(q)| > 0, page 174)"
+  ],
+  "external_dependencies": [],
+  "id": "IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admPilotLogVolumes",
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_iff"
+  ],
+  "not_covered": "The containment is assumed, not proved; as recorded in Places.lean, the text asserts only the global numerical inequality (Step (xi-f)). Regions and measures are inputs, not those of the papers. Three of the five conditions of the typed family (positive measure of each q-pilot region and of each hull, finite measure of each hull) are a reading added here, not printed conditions; nothing shows that the regions of the papers form such a family.",
+  "obligations": [
+   "Placewise containment of the q-pilot regions in the hulls of the unions of the possible images (Theorem 3.11 and Steps (i) to (xi) of the proof of Corollary 3.12)"
+  ],
+  "page_spans": [
+   [
+    3,
+    115,
+    117
+   ],
+   [
+    3,
+    174,
+    174
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Cor3_12.Statement",
+  "pdf_page": 115,
+  "pdf_page_end": 174,
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "results_used": [],
+  "scope": "abstract interface, not the papers' objects",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 115, 116, 117, 174",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 115 to 117, 174"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Admissibility does not imply the conclusion of Corollary 3.12 for the global numbers.",
+  "content": "An admissible family on two places (q-pilot regions [0, 3/4], hull [0, 1/2], Lebesgue measure) for which the sign condition holds, the global comparison fails and the conclusion fails for every sign argument; and one (q-pilot regions [0, 1/2]) for which the bridge applies and the conclusion holds (admExTwoPlace_conclusion).",
+  "covers": "Model test: no field of AdmissiblePlaceFamily carries the comparison of page 174.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_fails",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_conclusion"
+  ],
+  "not_covered": "Model only; not the papers' regions.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    115,
+    117
+   ],
+   [
+    3,
+    174,
+    174
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Cor3_12.Statement",
+  "pdf_page": 115,
+  "pdf_page_end": 174,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 115, 116, 117, 174",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 115 to 117, 174"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
   "conclusion": "Conclusion (S.toPilotLogVolumes hq0 hq1 hΘ) ↔ S.μ S.hullOfUnion ≠ ⊤ ∧ S.LogVolumeComparison",
   "content": "For a setting with 0 < μ qPilot < 1 and μ hullOfUnion ≠ 0, the conclusion of Corollary 3.12 for the numbers toPilotLogVolumes (negLogTheta = thetaLogVolume, absLogQ = −qLogVolume) holds iff μ hullOfUnion ≠ ⊤ and LogVolumeComparison. Uses PilotLogVolumes.ofLogVolumes and PilotLogVolumes.conclusion_ofLogVolumes_iff.",
   "covers": "the statement on pages 173 and 174: the conclusion is finiteness together with the numerical comparison",
@@ -55806,6 +57323,180 @@
    "pages_read": "rendered and checked: pages 93 to 97, 115 to 117, 127",
    "paper": "Inter-universal Teichmuller Theory III",
    "pdf_pages": "page 116"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Defines the type of admissible families over the places.",
+  "content": "Structure: a ComparisonSetting and a positive weight at each place, with exactly five proofs: the support condition (log-volume zero at all but finitely many places) for the q-pilot family and for the family of hulls of unions, positive measure of each q-pilot region and each hull, finite measure of each hull. No field relates the q-pilot regions to the hulls.",
+  "covers": "Prop 3.9 (iii), page 117: the domain condition 'zero log-volume for all but finitely many v_Q' (support fields). Prop 3.9 (i), pages 115 and 116: the domain M(-) of nonempty compact open sets, values in R (read as positivity and finiteness of the measure; added conditions, since the measures are inputs).",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+  "not_covered": "No construction of the regions or measures of the papers; finiteness of the q-pilot measures is not a field; the sign condition |log(q)| > 0 is not a field.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    115,
+    117
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.iii",
+  "pdf_page": 115,
+  "pdf_page_end": 117,
+  "proof_status": "NOT_EXTRACTED",
+  "results_used": [],
+  "scope": "abstract interface, not the papers' objects",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 115, 116, 117, 174",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 115 to 117"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Not (not LogVolumeAlmostAllZero) for the hull family of A.",
+  "content": "For every admissible family, the hypothesis of conclusion_globalPilotLogVolumes_of_not_almostAllZero (the hull family violates the support condition) is false.",
+  "covers": "Prop 3.9 (iii), page 117: the global log-volume is defined only on families with finite support; the artifact of the value 0 of finsum on an infinite support is excluded on admissible families.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "A an AdmissiblePlaceFamily"
+  ],
+  "external_dependencies": [],
+  "id": "IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+  "not_covered": "A statement about the interface only.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    115,
+    117
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.iii",
+  "pdf_page": 115,
+  "pdf_page_end": 117,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 115, 116, 117, 174",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 115 to 117"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "The structure is inhabited and no field follows from the other four.",
+  "content": "Inhabitation and independence: admissible families on Bool (admExTwoPlace) and on N (admExNat); for each of the five fields, a family on N or Bool satisfying the other four and violating it (admExIndep_qSupport, admExIndep_hullSupport, admExIndep_qPos, admExIndep_hullPos, admExIndep_hullFinite).",
+  "covers": "Model test of the interface built for Prop 3.9 (iii), page 117; no step of the page.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT3.Prop3_9.iii.frag.admExamples",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullSupport",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExNat",
+   "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace",
+   "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_qSupport",
+   "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_qPos",
+   "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullPos",
+   "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullFinite"
+  ],
+  "not_covered": "Interval settings on R with Lebesgue, scaled Lebesgue, Dirac and infinite Dirac measures; not the papers' objects.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    115,
+    117
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.iii",
+  "pdf_page": 115,
+  "pdf_page_end": 117,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 115, 116, 117, 174",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 115 to 117"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "globalThetaLogVolume A.admSettings A.admWeights = (sum over the finite support of w_v * log mu_v(hull_v) : R).",
+  "content": "For an admissible family, the global log-volume of the hulls of unions (a finsum) equals the Finset.sum over the finite support of the weighted local log-volumes, and equals the coercion to EReal of the real finite sum of w_v * Real.log (mu_v(hull_v)).toReal.",
+  "covers": "Prop 3.9 (iii), page 117: 'by adding the log-volumes of (i) [all but finitely many of which are zero!] ... one obtains a global log-volume ... -> R', on the model data.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "A an AdmissiblePlaceFamily"
+  ],
+  "external_dependencies": [],
+  "id": "IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_finset_sum",
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQLogVolume_eq_finset_sum",
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_ne_bot_ne_top",
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQLogVolume_ne_bot"
+  ],
+  "not_covered": "Local log-volumes are log of an input measure, not the packet-normalized log-volumes of Prop 3.9 (i); no invariance under (M_MOD)_alpha, no arithmetic degree. Three of the five conditions of the typed family (positive measure of each q-pilot region and of each hull, finite measure of each hull) are a reading added here, not printed conditions; nothing shows that the regions of the papers form such a family.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    115,
+    117
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.iii",
+  "pdf_page": 115,
+  "pdf_page_end": 117,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "abstract interface, not the papers' objects",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 115, 116, 117, 174",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 115 to 117"
   },
   "statement_status": "STATEMENT_FORMALIZED"
  },

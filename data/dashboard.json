@@ -12,7 +12,7 @@
   "ambiguous": 315,
   "extracted_by_reading": 562,
   "formalized_in_full": 5,
-  "fragments_checked": 254,
+  "fragments_checked": 256,
   "proved_in_full_conditional": 0,
   "proved_in_full_unconditional": 5,
   "statement_records": 562
@@ -40,7 +40,7 @@
    "ambiguous": 130,
    "extracted_by_reading": 189,
    "formalized_in_full": 0,
-   "fragments_checked": 35,
+   "fragments_checked": 37,
    "proved_in_full_conditional": 0,
    "proved_in_full_unconditional": 0,
    "statement_records": 189
@@ -56,8 +56,8 @@
   }
  },
  "curated_parts_and_steps": 242,
- "curated_records": 1062,
- "definitions_typed_in_lean": 84,
+ "curated_records": 1084,
+ "definitions_typed_in_lean": 86,
  "external": {
   "by_paper": {
    "DH": 26,
@@ -65,22 +65,23 @@
    "EXPL": 26,
    "GENELL": 26,
    "LANA": 12,
-   "ZENGHULL": 21,
+   "SS": 10,
+   "ZENGHULL": 23,
    "ZHOU1": 17,
    "ZHOU2": 1
   },
   "fragments_checked_conditional": 13,
   "fragments_checked_unconditional": 30,
   "stated_in_lean": 4,
-  "statements": 39
+  "statements": 41
  },
  "external_keys_on_critical_path": 51,
  "extracted_by_reading": 629,
  "extracted_statement_with_proof_status_not_extracted": 172,
  "formalized_in_full": 12,
- "fragments": 433,
- "fragments_checked_conditional": 53,
- "fragments_checked_unconditional": 201,
+ "fragments": 455,
+ "fragments_checked_conditional": 54,
+ "fragments_checked_unconditional": 202,
  "lean_declarations_claimed_but_missing": [],
  "lean_modules_checked": [
   "Challenge.Defs",
@@ -109,11 +110,13 @@
   "IUT.Audit.MochizukiResponses.ToyModels",
   "IUT.Audit.ScholzeStix.Blurring",
   "IUT.Audit.ScholzeStix.Diagram",
+  "IUT.Audit.ScholzeStix.LossBudget",
   "IUT.Audit.ScholzeStix.Reduction",
   "IUT.Audit.ScholzeStix.Section1_3",
   "IUT.Audit.TensorOrderIndex",
   "IUT.Audit.TensorOrderIndexAllowance",
   "IUT.Audit.TensorOrderIndexMany",
+  "IUT.Audit.TensorOrderIndexMixed",
   "IUT.Countermodels.Basic",
   "IUT.Countermodels.CombinedIndeterminacies",
   "IUT.Countermodels.HaarNormalization",
@@ -127,7 +130,9 @@
   "IUT.PaperI.InitialThetaData",
   "IUT.PaperI.PolyMorphism",
   "IUT.PaperI.Temperoid",
+  "IUT.PaperII.IsmFiniteLevel",
   "IUT.PaperII.Labels",
+  "IUT.PaperIII.Corollary312.AdmissiblePlaces",
   "IUT.PaperIII.Corollary312.Comparison",
   "IUT.PaperIII.Corollary312.Indeterminacy",
   "IUT.PaperIII.Corollary312.LabelAverage",
@@ -191,6 +196,7 @@
   "IUT.Prerequisites.Frobenioid",
   "IUT.Prerequisites.PadicLog",
   "IUT.Prerequisites.PadicVolume",
+  "IUT.Prerequisites.PadicVolumeDomain",
   "IUT.Prerequisites.PositiveRationalsZhatUnits",
   "IUT.Prerequisites.ProductFormula",
   "IUT.Prerequisites.SemiGraph",
@@ -201,7 +207,14 @@
  "model_test_records": [
   "IUT1.Ex3_5.frag.frd_partial_frobenioid_example",
   "IUT1.Prop2_2.frag.semi_graph_examples",
+  "IUT2.Ex1_8.frag.ism_candidate_coordinates",
+  "IUT2.Ex1_8.frag.ism_candidate_splitting_hull",
+  "IUT2.Ex1_8.frag.ism_level_restriction",
+  "IUT2.Ex1_8.frag.ism_log_units_mod_torsion",
+  "IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5",
+  "IUT2.Ex1_8.frag.ism_unramified_tower_lift",
   "IUT2.Rem2_5_1.frag.theta_series_padic_instance",
+  "IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails",
   "IUT3.Cor3_12.Statement.frag.example_bridge_hypotheses",
   "IUT3.Cor3_12.Statement.frag.example_comparison_fails",
   "IUT3.Cor3_12.Statement.frag.example_union_matters",
@@ -213,6 +226,8 @@
   "IUT3.Prop3_9.i.frag.wpkt_haar_comparison",
   "IUT3.Prop3_9.i.frag.wpkt_procession",
   "IUT3.Prop3_9.ii.frag.wpkt_proc_average_layer",
+  "IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false",
+  "IUT3.Prop3_9.iii.frag.admExamples",
   "IUT3.Rem3_1_1.frag.wpkt_warning_model",
   "IUT3.Rem3_1_1.frag.wpkt_weight_dim_sum",
   "IUT3.Rem3_9_5.i.frag.hull_deg_automorphisms",
@@ -282,6 +297,12 @@
   "IUT4.Prop1_4.frag.locdisc_mulog_galois",
   "IUT4.Prop1_4.frag.many_muLog_average",
   "IUT4.Prop1_4.frag.many_muLog_different",
+  "IUT4.Prop1_4.frag.mixed_cubic_sum",
+  "IUT4.Prop1_4.frag.mixed_muLog",
+  "IUT4.Prop1_4.frag.mixed_muLog_bound",
+  "IUT4.Prop1_4.frag.mixed_normalization_pi",
+  "IUT4.Prop1_4.frag.muLog_degenerate_domain",
+  "IUT4.Prop1_4.frag.padicPosFiniteSet",
   "IUT4.Prop1_4.frag.pk_pi_region",
   "IUT4.Prop1_4.frag.tam_A_lattices",
   "IUT4.Prop1_4.frag.tam_ii_n",
@@ -303,11 +324,14 @@
   "IUT4.Thm1_10.StepVII.frag.container_B_I",
   "IUT4.Thm1_10.StepVII.frag.container_logVolume",
   "IUT4.Thm1_10.StepVII.frag.procession",
+  "IUT4.Thm1_10.frag.lb_constant",
+  "IUT4.Thm1_10.frag.lb_final",
+  "IUT4.Thm1_10.frag.lb_lower",
   "IUT4.ThmA.frag.cb_degree_one_iff_ratio_bounded",
   "IUT4.ThmA.frag.compactly_bounded_degree_one_abc"
  ],
- "model_tests": 101,
- "obligation_entries": 965,
+ "model_tests": 119,
+ "obligation_entries": 970,
  "parents_with_checked_fragments": [
   "IUT1.Ex3_3",
   "IUT2.Prop4_1",
@@ -359,9 +383,9 @@
  "placeholders": [],
  "proof_status": {
   "fragments": {
-   "CONDITIONALLY_VERIFIED": 55,
-   "KERNEL_VERIFIED": 300,
-   "NOT_EXTRACTED": 78
+   "CONDITIONALLY_VERIFIED": 57,
+   "KERNEL_VERIFIED": 318,
+   "NOT_EXTRACTED": 80
   },
   "full_statements": {
    "BLOCKED_BY_EXTERNAL_THEOREM": 52,
@@ -382,10 +406,10 @@
  },
  "proved_in_full_conditional": 0,
  "proved_in_full_unconditional": 5,
- "records_with_obligations": 661,
+ "records_with_obligations": 664,
  "statement_status": {
   "fragments": {
-   "STATEMENT_FORMALIZED": 433
+   "STATEMENT_FORMALIZED": 455
   },
   "full_statements": {
    "BLOCKED_BY_MATHLIB": 30,

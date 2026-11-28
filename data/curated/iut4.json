@@ -4224,7 +4224,13 @@
    "IUT4.Prop1_4.frag.tam_replace_index",
    "IUT4.Prop1_4.frag.tlsm_i",
    "IUT4.Prop1_4.frag.tlsm_iv",
-   "IUT4.Prop1_4.frag.tord_many_mulog"
+   "IUT4.Prop1_4.frag.tord_many_mulog",
+   "IUT4.Prop1_4.frag.padicPosFiniteSet",
+   "IUT4.Prop1_4.frag.muLog_degenerate_domain",
+   "IUT4.Prop1_4.frag.mixed_normalization_pi",
+   "IUT4.Prop1_4.frag.mixed_muLog",
+   "IUT4.Prop1_4.frag.mixed_muLog_bound",
+   "IUT4.Prop1_4.frag.mixed_cubic_sum"
   ]
  },
  "IUT4.Prop1_4.frag.ii_identity": {
@@ -7397,7 +7403,10 @@
   ],
   "cor3_12_dependency": "conditional",
   "fragments": [
-   "IUT4.Thm1_10.frag.constant"
+   "IUT4.Thm1_10.frag.constant",
+   "IUT4.Thm1_10.frag.lb_constant",
+   "IUT4.Thm1_10.frag.lb_final",
+   "IUT4.Thm1_10.frag.lb_lower"
   ]
  },
  "IUT4.Thm1_10.frag.constant": {
@@ -14057,5 +14066,350 @@
    "Page 83: 'the only natural correspondence' is not given a precise meaning; whether it is a uniqueness theorem or an informal assessment is not specified. This concerns the much-discussed identifications across Theta-links in IUT III."
   ],
   "cor3_12_dependency": "independent"
+ },
+ "IUT4.Prop1_4.frag.padicPosFiniteSet": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13",
+   "pages_read": "rendered and checked: IUT IV page 13; IUT III page 115"
+  },
+  "content": "On the type PadicPosFiniteSet mu of sets of positive finite measure, the restriction padicPFMuLog of padicMuLog (normalized at such a set) is monotone under inclusion, equals padicMuLogE, vanishes at the normalizing set, and satisfies mu^log(p^n . A) = mu^log(A) - n log p for a Haar measure in positive dimension; the type is stable under nonzero scalars and contains the closed unit ball of a finite extension.",
+  "explicit_hypotheses": [
+   "p a prime",
+   "V a normed Q_p-vector space with a measurable structure",
+   "mu a measure on V (Haar, finite-dimensional and Borel for the scaling results)",
+   "Lambda, A, B of positive finite measure, A subset of B"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "padicPFMuLog p mu Lambda A <= padicPFMuLog p mu Lambda B; (padicPFMuLog p mu Lambda A : EReal) = padicMuLogE p mu Lambda A.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Prerequisites.PadicVolume.padicPFMuLog_mono",
+  "lean_module": "IUT.Prerequisites.PadicVolumeDomain",
+  "covers": "Page 13, Proposition 1.4 (i): mu^log 'defined on compact open subsets', 'valued in R', normalized by mu^log(R_i) = 0, mu^log(p . R_i) = -log(p); the domain is read as positive finite measure.",
+  "not_covered": "That a given compact open region is of the type is proved only for the unit ball; no consumer is changed.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.Prerequisites.PadicVolume.PadicPosFiniteSet",
+   "IUT.Prerequisites.PadicVolume.padicPFMuLog",
+   "IUT.Prerequisites.PadicVolume.padicPFMuLog_eq_muLogE",
+   "IUT.Prerequisites.PadicVolume.padicPFMuLog_self",
+   "IUT.Prerequisites.PadicVolume.padicPosFiniteSmul",
+   "IUT.Prerequisites.PadicVolume.padicPFMuLog_p_zpow_smul",
+   "IUT.Prerequisites.PadicVolume.padicUnitBallPF"
+  ],
+  "scope": "model_test"
+ },
+ "IUT4.Prop1_4.frag.muLog_degenerate_domain": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13",
+   "pages_read": "rendered and checked: IUT IV page 13; IUT III page 115"
+  },
+  "content": "Behavior off the domain: in positive dimension padicMuLogE Lambda A is -infinity exactly when mu A = 0 or mu Lambda = infinity, and +infinity exactly when (mu A != 0 and mu Lambda = 0) or (mu A = infinity and mu Lambda != infinity); in dimension 0 both padicMuLogE and padicMuLog are 0 on every set (the empty set of Fin 0 -> Q_p is null with padicMuLogE 0); on Q_p normalized at Z_p, the empty set lies in p Z_p with padicMuLog values 0 and -log p, so padicMuLog is not monotone on all sets.",
+  "explicit_hypotheses": [
+   "p a prime",
+   "V a normed Q_p-vector space with a measurable structure",
+   "0 < dim V (for the two iff statements)",
+   "mu a Haar measure on Q_p with the Borel structure (for the monotonicity failure)"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "padicMuLogE p mu Lambda A = bot iff mu A = 0 or mu Lambda = top (positive dimension); not Monotone (padicMuLog p mu Z_p) on Q_p.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Prerequisites.PadicVolume.padicMuLogE_eq_bot_iff",
+  "lean_module": "IUT.Prerequisites.PadicVolumeDomain",
+  "covers": "Page 13, Proposition 1.4 (i): mu^log is defined on compact open subsets only; these theorems state what the library's total functions do outside that domain.",
+  "not_covered": "Statements about the library's totalized functions, not about the paper's mu^log, which is not defined off the domain.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.Prerequisites.PadicVolume.padicMuLogE_of_null",
+   "IUT.Prerequisites.PadicVolume.padicMuLogE_eq_top_iff",
+   "IUT.Prerequisites.PadicVolume.padicMuLogE_of_finrank_zero",
+   "IUT.Prerequisites.PadicVolume.padicMuLog_of_finrank_zero",
+   "IUT.Prerequisites.PadicVolume.padicMuLogE_empty_fin_zero",
+   "IUT.Prerequisites.PadicVolume.padicMuLog_not_monotone_padic"
+  ]
+ },
+ "IUT4.Thm1_10.frag.lb_constant": {
+  "kind": "fragment",
+  "parent": "IUT4.Thm1_10",
+  "scope": "model_test",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 23, 30",
+   "pages_read": "rendered and checked: IUT IV pages 23, 30"
+  },
+  "content": "Model test: for l > 0, Q > 0 and q = Q/(2l), C_Theta q = A D_IV - (B - 1/l) Q/(2l) with D_IV = (1 + 12 d/l) D + 10 E, so -1 <= C_Theta iff the pair holds at c = (l+1)/l with D_IV and no additive loss (equivalently at c = 1 with upper coefficient B - 1/l); the pair at c = 1 with coefficient B implies -1 <= C_Theta.",
+  "explicit_hypotheses": [
+   "0 < l",
+   "0 < Q"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "pair (A, B, D_IV, E = 0, c = (l+1)/l) iff -1 <= constant l d D E Q (Q/(2l)).",
+  "definitions_required": [],
+  "results_used": [
+   "IUT4.Thm1_10.frag.constant"
+  ],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_iff_constant",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "covers": "Page 23: the displayed value of C_Theta and |log(q)| = log(q-frak)/(2l); page 30: the estimate (l+1)/4 * 1/6 * 12/l^2 >= 1/(2l) of Step (viii), whose slack is the difference 1/l.",
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossBudget_constant_mul_eq",
+   "IUT.Audit.ScholzeStix.lossBudget_one_iff_constant",
+   "IUT.Audit.ScholzeStix.lossBudget_constant_of_one"
+  ]
+ },
+ "IUT4.Thm1_10.frag.lb_final": {
+  "kind": "fragment",
+  "parent": "IUT4.Thm1_10",
+  "scope": "model_test",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 23",
+   "pages_read": "rendered and checked: IUT IV page 23"
+  },
+  "content": "Model test: for l >= 7, d >= 1, D, E >= 0, Q > 0, the pair at c = (l+1)/l with D_IV = (1 + 12 d/l) D + 10 E and no additive loss gives (1/6) Q <= (1 + 20 d/l) D + 20 E.",
+  "explicit_hypotheses": [
+   "7 <= l",
+   "1 <= d",
+   "0 <= D",
+   "0 <= E",
+   "0 < Q",
+   "lossBudgetPair (A l) (B l) l Q D_IV 0 ((l+1)/l)"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "1/6 Q <= (1 + 20 d/l) D + 20 E.",
+  "definitions_required": [],
+  "results_used": [
+   "IUT4.Thm1_10.final.frag.final_inequality"
+  ],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_final_inequality",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "covers": "Page 23, the first line of the final inequality of Theorem 1.10, reached through the budget and final_inequality.",
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "obligations": [
+   "Assumed claim of the paper (a hypothesis of the lemma, in budget form): IUT III Corollary 3.12 applied to the value of C_Theta of Theorem 1.10, which is the pair at c = (l+1)/l."
+  ],
+  "ambiguities": []
+ },
+ "IUT4.Thm1_10.frag.lb_lower": {
+  "kind": "fragment",
+  "parent": "IUT4.Thm1_10",
+  "scope": "model_test",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "IUT III pages 173 to 174; IUT IV page 23",
+   "pages_read": "rendered and checked: IUT IV page 23; IUT III pages 173 and 174 not reread for this record (the statement is taken from IUT.PaperIII.Corollary312.Conclusion, whose module docstring cites them)"
+  },
+  "content": "Model test: for real theta, l > 0 and Q > 0, the conclusion of Corollary 3.12 for -|log(Theta)| = theta and |log(q)| = Q/(2l) is the lower estimate -1 Q/(2l) - 0 <= theta of the budget.",
+  "explicit_hypotheses": [
+   "0 < l",
+   "0 < Q"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "Conclusion <theta, Q/(2l)> iff -1 * Q/(2l) - 0 <= theta.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossBudget_lower_iff_conclusion",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudget",
+  "covers": "IUT III page 174 (the inequality -|log(Theta)| >= -|log(q)|) with IUT IV page 23 (|log(q)| = log(q-frak)/(2l)).",
+  "not_covered": "Every object of the papers: T, Q, D, E and c are free real numbers; no loss of the comparison of IUT III Corollary 3.12 is identified with c, which is an open obligation.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.pilotLogVolumes_conclusion_iff_real"
+  ]
+ },
+ "IUT4.Prop1_4.frag.mixed_normalization_pi": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 13",
+   "pages_read": "rendered and checked: pages 9, 13"
+  },
+  "content": "For a commutative Q_p-algebra W, any Q_p-algebra isomorphism e : W -> prod_alpha L_alpha onto a finite product of fields of finite degree over Q_p, and integral bases c_alpha of the L_alpha: the elements of W integral over Z_p (packetNormalizationSet) are the Z_p-span of the basis tOrdMixNormBasis (the product basis of the c_alpha pulled back by e), whose discriminant is prod_alpha disc c_alpha. The trace of the product is the sum of the traces, its trace matrix is block diagonal, and the determinant of a block diagonal matrix with blocks of different sizes is the product of the block determinants.",
+  "explicit_hypotheses": [
+   "p a prime",
+   "W a commutative Q_p-algebra",
+   "J a finite type; A j a field, finite-dimensional over Q_p, for each j",
+   "e : W ≃ₐ[Q_p] (forall j, A j)",
+   "c j a Q_p-basis of A j that is an integral basis (tOrdIdxIntegralBasis), for each j"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "packetNormalizationSet p W = tOrdIdxLattice (tOrdMixNormBasis A e c) and Algebra.discr Q_p (tOrdMixNormBasis A e c) = prod_j Algebra.discr Q_p (c j).",
+  "definitions_required": [
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMixNormBasis"
+  ],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_normalization_eq",
+  "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+  "covers": "Page 13, Proposition 1.4 (i): tensor packets \"decompose, naturally, as direct sums of finitely many finite extensions of Q_p\"; page 9: (-)^~ is the normalization. Covered: in any such decomposition the normalization is the product of the rings of integers of the factors, with the product discriminant.",
+  "not_covered": "The existence of a decomposition is a separate library result (packet_equiv_pi); the factors are not named.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_trace_pi",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_traceMatrix_pi",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_det_blockDiagonal'",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_discr_pi",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_normalization_pi",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_discr_normBasis",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMixNormBasis_repr",
+   "IUT.PaperIV.LocalFields.volBridge_padicVolIntegral_pi",
+   "IUT.Prerequisites.PadicVolume.padicVolIntegral_map"
+  ],
+  "cor3_12_dependency": "independent"
+ },
+ "IUT4.Prop1_4.frag.mixed_muLog": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 13",
+   "pages_read": "rendered and checked: pages 9, 13"
+  },
+  "content": "Unequal, not necessarily Galois factors: with the normalization of Proposition 1.4 (i) on the library's packet (padicPacketMuLog normalized at (R_I)^~ and divided by the degree D = prod_i d_i), mu^log(R_I) = -(1/2) (sum_i delta_i - (sum_alpha v_p(disc L_alpha))/D) log p, delta_i = v_p(disc K_i)/d_i; equivalently -(1/2)(sum_i delta_i - sum_alpha (d_alpha/D) delta_alpha) log p.",
+  "explicit_hypotheses": [
+   "p a prime",
+   "I a finite type with an element s",
+   "K i fields finite-dimensional over Q_p with integral bases b i",
+   "e a decomposition of the packet into fields A j with integral bases c j",
+   "mu an additive Haar measure on the coordinate space"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "padicPacketMuLog p (packet) mu (packetNormalizationSet) (tdManyIntegers) = -(1/2) * (sum_i v_p(disc b_i)/finrank K_i - (sum_j v_p(disc c_j)) / prod_k finrank K_k) * log p.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_muLog_many",
+  "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+  "covers": "Page 13, Proposition 1.4 (i): the normalization of mu^log by the degree, with mu^log((R_E)^~) = 0; page 9: the objects R_E and (R_E)^~. The value is not a display of IUT IV.",
+  "not_covered": "R_I is the library's span of integral pure tensors over Q_p; the delta_alpha of the factors are not computed.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "cor3_12_dependency": "independent",
+  "lemmas": [
+   "IUT.Audit.TensorOrderIndexMany.tOrdMany_muLog_lattice",
+   "IUT.PaperIV.LocalFields.packet_finrank"
+  ]
+ },
+ "IUT4.Prop1_4.frag.mixed_muLog_bound": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 11, 12, 13",
+   "pages_read": "rendered and checked: pages 9, 13; pages 11 and 12 not read here (used only through towerProp1_3i_ge)"
+  },
+  "content": "The bound for unequal, not necessarily Galois factors: for every i_0, 0 <= -mu^log(R_I) <= (1/2)(sum_i delta_i - delta_{i_0}) log p, hence <= (1/2)(sum_i delta_i - max_i delta_i) log p. The upper bound uses delta_alpha >= delta_{i_0} along each factor map K_{i_0} -> L_alpha (tOrdMix_discOrder_le, from the tower inequality of Proposition 1.3 (i)) and sum_alpha d_alpha = D. For n copies of one Galois field the bound is an equality (tOrdMix_bound_eq_galois). It is a volume bound: it does not give an inclusion p^c (R_I)^~ ⊆ R_I.",
+  "explicit_hypotheses": [
+   "p a prime",
+   "I a finite type, i_0 in I",
+   "K i fields finite-dimensional over Q_p with integral bases b i",
+   "e a decomposition of the packet into fields A j with integral bases c j",
+   "mu an additive Haar measure on the coordinate space"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "0 <= -mu^log(R_I) and -mu^log(R_I) <= (1/2) * (sum_i v_p(disc b_i)/finrank K_i - v_p(disc b_{i_0})/finrank K_{i_0}) * log p.",
+  "definitions_required": [],
+  "results_used": [
+   "IUT4.Prop1_3.frag.tower_i_ge",
+   "IUT4.Prop1_1.frag.locdisc_disc_different",
+   "IUT4.Prop1_4.frag.tord_many_mulog",
+   "IUT4.Prop1_1.frag.pk_packet_decomposition"
+  ],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_muLog_bound",
+  "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+  "covers": "Page 13, Proposition 1.4 (i) normalization; page 9, the orders d_i of the differents (delta_i = d_i by locDisc_valuation_discr). The bound is the log-volume counterpart, halved, of the allowance d_{I*} = sum_{i != *} d_i of Proposition 1.1 (page 9) with * = i_0. Not a display of IUT IV.",
+  "not_covered": "The inclusion p^{d_{I*}} (R_I)^~ ⊆ R_I of Proposition 1.1 (proved for any finite family of factors in IUT.PaperIV.LocalFields.TensorDifferentMany, not used here), and the scaling of Haar measure by the multiplication by a tensor of elements (the step from that inclusion to a volume bound).",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_discOrder_le",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_muLog_bound_max",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_bound_eq_galois",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_muLog_bound_packet",
+   "IUT.PaperIV.LocalFields.towerRamificationIdx_eq_mul"
+  ],
+  "cor3_12_dependency": "independent"
+ },
+ "IUT4.Prop1_4.frag.mixed_cubic_sum": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 13",
+   "pages_read": "rendered and checked: pages 9, 13"
+  },
+  "content": "The cubic check, non-Galois K = Q_3(pi), pi^3 = 3: for every decomposition e : K ⊗ K ≃ prod_alpha L_alpha into finite extensions of Q_3 and all integral bases c_alpha, sum_alpha v_3(disc c_alpha) = 16. With v_3(disc K) = 5 and [(R_E)^~ : R_E] = 3^7 the two-factor formula reads 2 * 7 = 3 * 5 + 3 * 5 - 16. A decomposition with integral bases exists (tOrdMix_cubic_exists), so the statement is not vacuous.",
+  "explicit_hypotheses": [
+   "K a field of degree 3 over Q_3",
+   "pi in K with pi^3 = 3",
+   "e : TensorProduct Q_3 K K ≃ₐ[Q_3] (forall j, A j), A j fields finite-dimensional over Q_3",
+   "c j integral bases of the A j"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "sum_j (Algebra.discr Q_3 (c j)).valuation = 16.",
+  "definitions_required": [],
+  "results_used": [
+   "ZENGHULL.Thm5_1.frag.locdisccu_norm_discr",
+   "ZENGHULL.Thm5_1.frag.locdisccu_exact_index"
+  ],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_cubic_sum",
+  "lean_module": "IUT.Audit.TensorOrderIndexMixed",
+  "covers": "A numerical model test of the index formula for one non-Galois field; no display of IUT IV.",
+  "not_covered": "The split 16 = 5 + 11 (factors K and a degree six field with v_3(disc) = 11): no explicit isomorphism K ⊗ K ≃ K × L with [L : Q_3] = 6 is formalized (the library has the idempotent identity locDiscCu_e_idem and a field with a sixth root of -3, locDiscCu_exists_sixth, of unproved degree).",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "cor3_12_dependency": "independent",
+  "lemmas": [
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_cubic_exists",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_exists_decomp_two",
+   "IUT.Audit.TensorOrderIndexMixed.tOrdMix_normBasis_two",
+   "IUT.PaperIV.LocalFields.volBridge_tensor_formallyUnramified",
+   "IUT.PaperIV.LocalFields.packet_equiv_pi_of_unramified"
+  ]
  }
 }

@@ -27,6 +27,9 @@ record is invalid. It always regenerates the Lean inventory. The same steps by h
     python3 scripts/build_graph.py
     python3 scripts/dashboard.py
     python3 scripts/gen_docs.py
+    python3 scripts/gen_ledger.py names
+    LEDGER_NAMES=data/ledger/names.txt LEDGER_TYPES_OUT=data/ledger/types.jsonl lake env lean scripts/AssumptionsLedger.lean
+    python3 scripts/gen_ledger.py
 
 `<pdf-dir>` is a folder holding the four manuscripts with the SHA-256 values of
 `data/source_manifest.json` (see below).
@@ -149,6 +152,15 @@ the regeneration.
 
 `gen_docs.py` writes `docs/SOURCE_MANIFEST.md`, `docs/STATEMENT_CATALOG.md` and
 `docs/REFERENCE_INVENTORY.md`, and exits nonzero on an invalid record.
+
+`gen_ledger.py` writes the assumptions ledger. `gen_ledger.py names` selects, from the records
+and `data/lean_declarations.json`, the declarations to export and writes
+`data/ledger/names.txt`; the Lean helper `AssumptionsLedger.lean` prints their elaborated types
+to `data/ledger/types.jsonl`; `gen_ledger.py` then renders `docs/ASSUMPTIONS_LEDGER.md` from
+these and from the hand-written `data/ledger/entries.json`. `gen_ledger.py --check` writes
+nothing and exits nonzero if `names.txt` or the document differ from what would be generated,
+or if an entry is missing, names a declaration that the selection no longer picks, or does not
+classify exactly the propositional hypotheses of the exported type.
 
 ## Controls of the trust boundary (`Controls/`)
 

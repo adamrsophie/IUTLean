@@ -4447,7 +4447,11 @@
     ],
     "fragments": [
       "IUT3.Prop3_9.iii.frag.globalLogVolume",
-      "IUT3.Prop3_9.iii.frag.globalLogVolume_mono"
+      "IUT3.Prop3_9.iii.frag.globalLogVolume_mono",
+      "IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily",
+      "IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum",
+      "IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false",
+      "IUT3.Prop3_9.iii.frag.admExamples"
     ]
   },
   "IUT3.Prop3_9.iii.frag.globalLogVolume": {
@@ -6854,7 +6858,9 @@
       "IUT3.Cor3_12.Statement.frag.IndeterminacyOrbit",
       "IUT3.Cor3_12.Statement.frag.logVolume_orbitImage_le",
       "IUT3.Cor3_12.Statement.frag.RegionComparison",
-      "IUT3.Cor3_12.Statement.frag.RegionComparison_conclusion_of_containment"
+      "IUT3.Cor3_12.Statement.frag.RegionComparison_conclusion_of_containment",
+      "IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment",
+      "IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails"
     ]
   },
   "IUT3.Cor3_12.Reduction": {
@@ -8846,5 +8852,186 @@
     ],
     "ambiguities": [],
     "scope": "abstract interface, not the papers' objects"
+  },
+  "IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.iii",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 115 to 117",
+      "pages_read": "rendered and checked: pages 115, 116, 117, 174"
+    },
+    "content": "Structure: a ComparisonSetting and a positive weight at each place, with exactly five proofs: the support condition (log-volume zero at all but finitely many places) for the q-pilot family and for the family of hulls of unions, positive measure of each q-pilot region and each hull, finite measure of each hull. No field relates the q-pilot regions to the hulls.",
+    "explicit_hypotheses": [],
+    "implicit_hypotheses": [],
+    "conclusion": "Defines the type of admissible families over the places.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+    "covers": "Prop 3.9 (iii), page 117: the domain condition 'zero log-volume for all but finitely many v_Q' (support fields). Prop 3.9 (i), pages 115 and 116: the domain M(-) of nonempty compact open sets, values in R (read as positivity and finiteness of the measure; added conditions, since the measures are inputs).",
+    "not_covered": "No construction of the regions or measures of the papers; finiteness of the q-pilot measures is not a field; the sign condition |log(q)| > 0 is not a field.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "NOT_EXTRACTED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "abstract interface, not the papers' objects"
+  },
+  "IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.iii",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 115 to 117",
+      "pages_read": "rendered and checked: pages 115, 116, 117, 174"
+    },
+    "content": "For an admissible family, the global log-volume of the hulls of unions (a finsum) equals the Finset.sum over the finite support of the weighted local log-volumes, and equals the coercion to EReal of the real finite sum of w_v * Real.log (mu_v(hull_v)).toReal.",
+    "explicit_hypotheses": [
+      "A an AdmissiblePlaceFamily"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "globalThetaLogVolume A.admSettings A.admWeights = (sum over the finite support of w_v * log mu_v(hull_v) : R).",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+    "covers": "Prop 3.9 (iii), page 117: 'by adding the log-volumes of (i) [all but finitely many of which are zero!] ... one obtains a global log-volume ... -> R', on the model data.",
+    "not_covered": "Local log-volumes are log of an input measure, not the packet-normalized log-volumes of Prop 3.9 (i); no invariance under (M_MOD)_alpha, no arithmetic degree. Three of the five conditions of the typed family (positive measure of each q-pilot region and of each hull, finite measure of each hull) are a reading added here, not printed conditions; nothing shows that the regions of the papers form such a family.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "abstract interface, not the papers' objects",
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_finset_sum",
+      "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQLogVolume_eq_finset_sum",
+      "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_ne_bot_ne_top",
+      "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQLogVolume_ne_bot"
+    ]
+  },
+  "IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.iii",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 115 to 117",
+      "pages_read": "rendered and checked: pages 115, 116, 117, 174"
+    },
+    "content": "For every admissible family, the hypothesis of conclusion_globalPilotLogVolumes_of_not_almostAllZero (the hull family violates the support condition) is false.",
+    "explicit_hypotheses": [
+      "A an AdmissiblePlaceFamily"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "Not (not LogVolumeAlmostAllZero) for the hull family of A.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+    "covers": "Prop 3.9 (iii), page 117: the global log-volume is defined only on families with finite support; the artifact of the value 0 of finsum on an infinite support is excluded on admissible families.",
+    "not_covered": "A statement about the interface only.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test"
+  },
+  "IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment": {
+    "kind": "fragment",
+    "parent": "IUT3.Cor3_12.Statement",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 115 to 117, 174",
+      "pages_read": "rendered and checked: pages 115, 116, 117, 174"
+    },
+    "content": "For an admissible family, placewise containment of the q-pilot regions in the hulls of the unions gives the conclusion of Corollary 3.12 for the global numbers admPilotLogVolumes, for every sign argument hneg (global q-side log-volume < 0). Also: on an admissible family the conclusion is equivalent to the global comparison (admConclusion_iff).",
+    "explicit_hypotheses": [
+      "A an AdmissiblePlaceFamily",
+      "hcont: PlacewiseContainment A.admSettings (open input)",
+      "hneg: globalQLogVolume A.admSettings A.admWeights < 0 (well-formedness argument of globalPilotLogVolumes; |log(q)| > 0, page 174)"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "Conclusion (A.admPilotLogVolumes hneg).",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+    "covers": "Cor 3.12, page 174: the conclusion -|log(Theta)| in R and -|log(Theta)| >= -|log(q)|, for the global numbers of an admissible family; Prop 3.9 (iii), page 117, for the summation.",
+    "not_covered": "The containment is assumed, not proved; as recorded in Places.lean, the text asserts only the global numerical inequality (Step (xi-f)). Regions and measures are inputs, not those of the papers. Three of the five conditions of the typed family (positive measure of each q-pilot region and of each hull, finite measure of each hull) are a reading added here, not printed conditions; nothing shows that the regions of the papers form such a family.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "CONDITIONALLY_VERIFIED",
+    "obligations": [
+      "Placewise containment of the q-pilot regions in the hulls of the unions of the possible images (Theorem 3.11 and Steps (i) to (xi) of the proof of Corollary 3.12)"
+    ],
+    "ambiguities": [],
+    "scope": "abstract interface, not the papers' objects",
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admPilotLogVolumes",
+      "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_iff"
+    ]
+  },
+  "IUT3.Prop3_9.iii.frag.admExamples": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.iii",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 115 to 117",
+      "pages_read": "rendered and checked: pages 115, 116, 117, 174"
+    },
+    "content": "Inhabitation and independence: admissible families on Bool (admExTwoPlace) and on N (admExNat); for each of the five fields, a family on N or Bool satisfying the other four and violating it (admExIndep_qSupport, admExIndep_hullSupport, admExIndep_qPos, admExIndep_hullPos, admExIndep_hullFinite).",
+    "explicit_hypotheses": [],
+    "implicit_hypotheses": [],
+    "conclusion": "The structure is inhabited and no field follows from the other four.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullSupport",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+    "covers": "Model test of the interface built for Prop 3.9 (iii), page 117; no step of the page.",
+    "not_covered": "Interval settings on R with Lebesgue, scaled Lebesgue, Dirac and infinite Dirac measures; not the papers' objects.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test",
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExNat",
+      "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace",
+      "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_qSupport",
+      "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_qPos",
+      "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullPos",
+      "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullFinite"
+    ]
+  },
+  "IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails": {
+    "kind": "fragment",
+    "parent": "IUT3.Cor3_12.Statement",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 115 to 117, 174",
+      "pages_read": "rendered and checked: pages 115, 116, 117, 174"
+    },
+    "content": "An admissible family on two places (q-pilot regions [0, 3/4], hull [0, 1/2], Lebesgue measure) for which the sign condition holds, the global comparison fails and the conclusion fails for every sign argument; and one (q-pilot regions [0, 1/2]) for which the bridge applies and the conclusion holds (admExTwoPlace_conclusion).",
+    "explicit_hypotheses": [],
+    "implicit_hypotheses": [],
+    "conclusion": "Admissibility does not imply the conclusion of Corollary 3.12 for the global numbers.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_fails",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlaces",
+    "covers": "Model test: no field of AdmissiblePlaceFamily carries the comparison of page 174.",
+    "not_covered": "Model only; not the papers' regions.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test",
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_conclusion"
+    ]
   }
 }

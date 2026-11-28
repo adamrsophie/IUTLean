@@ -1368,6 +1368,15 @@
   ],
   "ambiguities": [
    "The decorations (hats, double underlines, bold mu) were read from the rendered pages 35 to 41 and are written in plain text here."
+  ],
+  "fragments": [
+   "IUT2.Ex1_8.frag.ism_finite_level_group",
+   "IUT2.Ex1_8.frag.ism_level_restriction",
+   "IUT2.Ex1_8.frag.ism_log_units_mod_torsion",
+   "IUT2.Ex1_8.frag.ism_unramified_tower_lift",
+   "IUT2.Ex1_8.frag.ism_candidate_coordinates",
+   "IUT2.Ex1_8.frag.ism_candidate_splitting_hull",
+   "IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5"
   ]
  },
  "IUT2.Rem1_10_2": {
@@ -6789,5 +6798,250 @@
    "The index gives pages 172 to 173; page 173 is the bibliography, so the remark ends on page 172.",
    "Page 172: g and r (presumably the genus and number of cusps of the curve of [CanLift]) are not defined on this page."
   ]
+ },
+ "IUT2.Ex1_8.frag.ism_finite_level_group": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39",
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154"
+  },
+  "content": "Definition of the finite level of Ism (IUT II Example 1.8 (iv), page 39) in the additive model: for a finite extension E of Q_p and a subfield k, the Z_p-linear automorphisms of E commuting with every k-automorphism of E and mapping log(O_F^x) onto itself for every intermediate field F. The general form ismLevelGroup is the subgroup of equivariant automorphisms preserving a family of subsets.",
+  "explicit_hypotheses": [
+   "G is isomorphic to the absolute Galois group of an MLF (page 37; II page 154)"
+  ],
+  "implicit_hypotheses": [
+   "finite level E/k (added)"
+  ],
+  "conclusion": "A subgroup (definition); not a theorem.",
+  "definitions_required": [
+   "IntermediateField",
+   "integralClosure Z_p E",
+   "spectralNorm",
+   "IUT.PaperIV.LocalFields.extLogUnit"
+  ],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.ismFiniteLevel",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.ismLevelGroup",
+   "IUT.PaperII.IsmFiniteLevel.ismUnitsIn",
+   "IUT.PaperII.IsmFiniteLevel.ismLogLattice"
+  ],
+  "covers": "The lattice condition of page 39 for the open subgroups containing G_E, and G-equivariance, transported through log.",
+  "not_covered": "The definition of Ism(G) itself (inverse limit over all levels), the identification of O^{x mu}(G)^H with k-bar^H, continuity, compactness.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "NOT_EXTRACTED",
+  "obligations": [],
+  "ambiguities": [
+   "'Preserve' the lattice is read as 'map onto'.",
+   "Continuity of an automorphism of the ind-topological module is replaced by Z_p-linearity.",
+   "The module and lattices are replaced by their images under the p-adic logarithm; the identification of O^{x mu}(G)^H with the fixed field is not checked in Lean.",
+   "Finite levels are the restriction of the definition to open subgroups H containing G_E, with transition maps given by restriction; no other compatibility is imposed because page 39 imposes none.",
+   "The base field of the level group is a parameter k; for the test candidate two readings are possible (base Q_5, or base K = Q_5(sqrt 2)); the coordinate models of IUT.PaperII.IsmFiniteLevel take the base Q_5 (equivariance under Gal(K/Q_5), and under Gal(Q_5(sqrt 2, sqrt 5)/Q_5) at the ramified level)."
+  ]
+ },
+ "IUT2.Ex1_8.frag.ism_level_restriction": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39",
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154"
+  },
+  "content": "Every element of the level group maps the fixed points of any set of group elements onto themselves; for ismFiniteLevel, every fixed field of a subgroup of Gal(E/k) is mapped onto itself, so restriction between levels is well defined.",
+  "explicit_hypotheses": [],
+  "implicit_hypotheses": [],
+  "conclusion": "phi '' fixedField H = fixedField H.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.ismFiniteLevel_image_fixedField",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.ismLevelGroup_image_fixed"
+  ],
+  "covers": "In the additive model: every element of the finite level group maps the fixed field of each subgroup of Gal(E/k) onto itself, the first condition for restriction to a smaller level. Not a sentence printed on pages 36 to 39.",
+  "not_covered": "That the restricted map lies in the level group of the smaller field (not checked in Lean); the inverse limit over the finite levels (not formalized). Counted as a model test: a statement about the additive model of the finite level (Z_p-linear automorphisms of E preserving the log lattices), chosen in IUT.PaperII.IsmFiniteLevel; the condition it proves is not printed on pages 36 to 39.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_log_units_mod_torsion": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39",
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154"
+  },
+  "content": "For units u, v of O_E, log u = log v if and only if u v^{-1} is torsion: log identifies O_E^x / mu(E) with log(O_E^x), the additive form of the image of O^x(G)^H in O^{x mu}(G)^H at a finite level.",
+  "explicit_hypotheses": [],
+  "implicit_hypotheses": [],
+  "conclusion": "extLogUnit u = extLogUnit v iff u * v^{-1} in CommGroup.torsion.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.ismLogUnit_eq_iff",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.unitVol_extLogUnit_eq_zero_iff",
+   "IUT.PaperIV.LocalFields.unitVol_extLogUnit_mul",
+   "IUT.PaperIV.LocalFields.padicBridge_isUnit_iff"
+  ],
+  "covers": "The kernel half of the identification of O^{x mu}(G)^H with the field k-bar^H at a finite level (pages 38 and 39).",
+  "not_covered": "Surjectivity of log onto k-bar from the units of an algebraic closure; the passage to H-invariants. Counted as a model test: the kernel of the logarithm on the units of O_E, which justifies the additive model; page 38 defines O^{x mu} as a quotient by the torsion subgroup and prints no statement about the logarithm.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_unramified_tower_lift": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39",
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154"
+  },
+  "content": "Group-ring part of the unramified tower test: for an odd prime p and every even n != 0, (3 - sigma)/2 in Z_p[Z/2] is the image of a unit of Z_p[Z/n] under the map induced by reduction Z/n -> Z/2; the unit is 1 + e with e = m^{-1} sum (-1)^j [j] carried in by j -> p^a j, n = p^a m, p not dividing m.",
+  "explicit_hypotheses": [],
+  "implicit_hypotheses": [],
+  "conclusion": "Existence of a unit with the stated image.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.towerUnit_padic",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.towerIdem",
+   "IUT.PaperII.IsmFiniteLevel.towerIdem_mul",
+   "IUT.PaperII.IsmFiniteLevel.towerIdem_unit",
+   "IUT.PaperII.IsmFiniteLevel.towerIdem_image",
+   "IUT.PaperII.IsmFiniteLevel.towerIncl",
+   "IUT.PaperII.IsmFiniteLevel.towerSign_comp_incl",
+   "IUT.PaperII.IsmFiniteLevel.towerUnit_lift"
+  ],
+  "covers": "A statement about group rings: the element (3 - sigma)/2 of Z_p[Z/2], which is the test candidate a + b sqrt2 -> a + 2b sqrt2 written in the group ring, lifts to a unit of Z_p[Z/n] for every even n != 0. That the level group of an unramified level is the unit group of Z_p[C_n] is not checked in Lean, so this is not a statement about the levels of the field.",
+  "not_covered": "Normal integral basis; identification of the unramified level group with the unit group of Z_p[C_n] and of restriction with the induced map (not checked in Lean).",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_candidate_coordinates": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39",
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154"
+  },
+  "content": "The candidate h(a, b) = (a, 2b) on Q_p x Q_p (coordinates of Q_5(sqrt 2)): additive, Z_p-linear, fixes 1, commutes with conjugation, equals (3 - sigma)/2, and maps every coordinate box onto itself for p >= 5.",
+  "explicit_hypotheses": [],
+  "implicit_hypotheses": [],
+  "conclusion": "candH '' candBox r = candBox r.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.candH_image_box",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.candH",
+   "IUT.PaperII.IsmFiniteLevel.candSigma",
+   "IUT.PaperII.IsmFiniteLevel.candBox",
+   "IUT.PaperII.IsmFiniteLevel.candH_add",
+   "IUT.PaperII.IsmFiniteLevel.candH_smul",
+   "IUT.PaperII.IsmFiniteLevel.candH_one",
+   "IUT.PaperII.IsmFiniteLevel.candH_comm",
+   "IUT.PaperII.IsmFiniteLevel.candH_groupRing",
+   "IUT.PaperII.IsmFiniteLevel.cand_norm_two",
+   "IUT.PaperII.IsmFiniteLevel.cand_norm_three",
+   "IUT.PaperII.IsmFiniteLevel.cand_norm_natCast"
+  ],
+  "covers": "Coordinate model of the level K = Q_5(sqrt 2) of the finite-level test: a statement about Q_p x Q_p and its coordinate boxes, not about the field.",
+  "not_covered": "O_K = Z_5[sqrt 2], log(O_K^x) = 5 O_K and the identification of boxes with spectral-norm balls (not checked in Lean).",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_candidate_splitting_hull": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39",
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154"
+  },
+  "content": "Under x (x) y -> (x y, x sigma(y)), 1 (x) h is the matrix [[3/2, -1/2], [-1/2, 3/2]] of determinant 2; for r >= 1 both coordinate projections of the image of O x rO under this matrix are the box of radius r.",
+  "explicit_hypotheses": [],
+  "implicit_hypotheses": [],
+  "conclusion": "Prod.fst '' (candMat '' (candBox 1 xs candBox r)) = candBox r and the same for Prod.snd.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.candMat_hull",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.candSplit",
+   "IUT.PaperII.IsmFiniteLevel.candSplit_one_tensor_h",
+   "IUT.PaperII.IsmFiniteLevel.cand_matrix_det",
+   "IUT.PaperII.IsmFiniteLevel.candMat",
+   "IUT.PaperII.IsmFiniteLevel.cand_coord_le"
+  ],
+  "covers": "Coordinate model: the effect of the candidate on a two-factor tensor packet through the splitting, and the coordinate hull of one image; not a statement about the field.",
+  "not_covered": "Whether the region is one the papers produce; the hull of the union over the whole indeterminacy orbit; any log-volume statement (not checked in Lean).",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [
+   "whether the candidate is an action the papers allow (not addressed)",
+   "the region is one the papers produce (not addressed)",
+   "the hull is of the orbit union (not addressed)"
+  ],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "pages 36 to 39",
+   "pages_read": "rendered IUT II pages 36 to 40, 153, 154, 158; IUT III pages 32, 154"
+  },
+  "content": "Coordinate model of the level E = Q_5(sqrt 2, sqrt 5) with basis 1, sqrt2, sqrt5, sqrt10, the Klein four action and the five lattices of the intermediate fields: diagonal automorphisms with unit entries lie in the level group, every diag(a, b) with unit entries extends, and diag(1, 2, 1, 2) restricts to the candidate.",
+  "explicit_hypotheses": [],
+  "implicit_hypotheses": [],
+  "conclusion": "Existence of an element of the coordinate level group restricting to candH.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmFiniteLevel.ramDiag_extends_candH",
+  "lean_module": "IUT.PaperII.IsmFiniteLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmFiniteLevel.ramChar",
+   "IUT.PaperII.IsmFiniteLevel.ramAct",
+   "IUT.PaperII.IsmFiniteLevel.ramRadius",
+   "IUT.PaperII.IsmFiniteLevel.ramSupport",
+   "IUT.PaperII.IsmFiniteLevel.ramLattice",
+   "IUT.PaperII.IsmFiniteLevel.ramDiag",
+   "IUT.PaperII.IsmFiniteLevel.ramDiag_mem",
+   "IUT.PaperII.IsmFiniteLevel.ramDiag_extends"
+  ],
+  "covers": "Coordinate model of the smallest ramified level of the extension test: a statement about the coordinate lattices, not about the field Q_5(sqrt 2, sqrt 5).",
+  "not_covered": "That the five coordinate lattices are log(O_F^x) of the intermediate fields, and that the level group is exactly the diagonal group (not checked in Lean).",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test"
  }
 }

@@ -98,7 +98,9 @@ Pages checked against rendered images: the same.
   for every `Λ` (`padicMuLog_of_degenerate_set`). So `μ^log(Λ) = 0` alone does not show that
   `Λ` is a normalizing set; that needs `0 < μ Λ < ∞` (for the unit ball,
   `padicVol_unitBall_ne_zero`, `padicVol_unitBall_ne_top`). The same holds for
-  `padicPacketMuLog_self`.
+  `padicPacketMuLog_self`. A type of sets of positive finite measure, with `padicMuLog`
+  restricted to it, is in `IUT.Prerequisites.PadicVolumeDomain` (`PadicPosFiniteSet`,
+  `padicPFMuLog`).
 * *Tensor packets.* Page 13 obtains the log-volume on `⊗ k_i` from the decomposition into a
   direct sum of fields without saying how the summands are weighted. Here the packet log-volume
   is `log (μ A / μ Λ) / D` for one Haar measure `μ` on the `D`-dimensional space `⊗ k_i`, which

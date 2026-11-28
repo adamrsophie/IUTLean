@@ -75,6 +75,8 @@ EXTERNAL_PAPERS = {
             "1601.03572", ("1601.03572",)),
     "ZENGHULL": ("C. Zeng, \"An Integral-Structure Inflation in the Hull Operation of IUT "
                  "Corollary 3.12\", hexagon 2610.00646, version 1, October 2026", ()),
+    "SS": ("P. Scholze, J. Stix, \"Why abc is still a conjecture\", manuscript dated July 16, 2018",
+           ()),
 }
 EXTERNAL_STATEMENT = "external_statement"
 EXTERNAL_SOURCE_FIELDS = ("authors", "title", "statement")

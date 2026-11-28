@@ -163,7 +163,8 @@ TOOLING = {
     'GateControls/Shadowing.lean', 'GateControls/Sorry.lean', 'GateControls/SourceScan.lean',
     'GateControls/TrustedNames.lean', 'GateControls/VojtaRestated.lean',
     'GateControls/WalkFuel.lean',
-    'scripts/Controls/Fingerprints.lean', 'scripts/LeanDeclarations.lean',
+    'scripts/AssumptionsLedger.lean', 'scripts/Controls/Fingerprints.lean',
+    'scripts/LeanDeclarations.lean',
 }
 
 
