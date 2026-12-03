@@ -13,8 +13,8 @@
 # Passes only if the clean control exits 0 with the summary line, and each rejecting control
 # exits with status 1 (a normal Lean error exit), reports the expected number of problems, and
 # prints its intended diagnostic line (and, for NamedConditional, no resolution line). The
-# clean controls ResolutionModel and DeepConclusionsClean must also print their resolution
-# line and the length of their binder walk. Any other status (a crash or a signal), a panic, or a
+# clean controls ResolutionModel, DeepConclusionsClean and NestedConclusionsClean must also
+# print their resolution line or the maxima of their walk. Any other status (a crash or a signal), a panic, or a
 # missing diagnostic fails the runner. Also runs the gate on the library with a tracked file
 # list that names a file the root does not import (must fail and name it), the source scan
 # on its controls GateControls/SourceScan.lean, GateControls/SourceScanLakefile.toml and
@@ -169,8 +169,17 @@ check DeepConclusionsClean 0 - \
 check ResolutionModel 0 - \
   '!!! RESOLUTION: GateControls.abcConjecture proves GateControls.ABCIntModel; axioms: []'
 check WalkFuel 1 2 \
-  'GateControls.fiveBinders: inspection by check 3 incomplete: the binder walk ran out of fuel after 4 binders' \
-  'GateControls.nestedFive: inspection by check 3 incomplete: the split of ∧ and ↔ after 0 binders ran out of fuel'
+  'GateControls.fiveBinders: inspection by check 3 incomplete: the walk of binders, ∧ and ↔ ran out of fuel after 4 parts, at a part behind 4 binders and 0 splits' \
+  'GateControls.nestedFive: inspection by check 3 incomplete: the walk of binders, ∧ and ↔ ran out of fuel after 4 parts, at a part behind 0 binders and 2 splits'
+check NestedConclusions 1 4 \
+  'GateControls.forallInConjunct: concludes Challenge.ABC (registered form) without a hypothesis that mentions a registered statement' \
+  'GateControls.bareForall: concludes GateControls.ABCIntModel (registered form) without a hypothesis that mentions a registered statement' \
+  'GateControls.siblingHypothesis: concludes Challenge.ABC (registered form) without a hypothesis that mentions a registered statement' \
+  'GateControls.deepAlternation: concludes Challenge.ABC (registered form) without a hypothesis that mentions a registered statement'
+check NestedConclusionsClean 0 - \
+  '0 matches, 0 undecided, 0 incomplete; longest binder walk 4 binders, deepest split of ∧ and ↔ 3'
+check AlternatingFuel 1 1 \
+  'GateControls.alternating: inspection by check 3 incomplete: the walk of binders, ∧ and ↔ ran out of fuel after 8 parts, at a part behind 3 binders and 3 splits'
 PROBE=1 check ExperimentalImport 1 1 \
   'module IUT.Experimental.GateProbe is experimental and must not be in the import closure'
 

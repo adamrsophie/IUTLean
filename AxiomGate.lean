@@ -14,7 +14,7 @@ The command ends with one summary line and fails (nonzero exit status) if any ch
 This file is metaprogramming that runs only at elaboration time. It is not part of the
 mathematical trust base: it adds no declarations that any theorem of the project uses, and
 it only reads the environment produced by the kernel. All definitions here are total; the
-graph traversal is a worklist loop and the walks of check 3 are recursions, each bounded by
+graph traversal is a worklist loop and the walk of check 3 is a recursion, each bounded by
 explicit fuel whose exhaustion is an error, so no `partial` or `unsafe` is used.
 
 Checked constants: every constant whose defining module is `IUT`, `IUT.*` (except
@@ -44,45 +44,49 @@ included. Checks:
    (`CI=true`), where it is an error, as is an entry that is missing although its module is
    imported. Check 3 is a syntactic heuristic, bounded by a heartbeat budget per statement,
    not a semantic detector. For every checked theorem, definition, opaque constant or axiom
-   of type a proposition, the gate compares the statement and then, stripping the leading `∀`
-   binders one at a time (each time after reducible unfolding) until the statement is no
-   longer a `∀`, each conclusion; of each it compares the whole and, splitting to any depth,
-   the two conjuncts of an `∧` and each side of an `↔` whose other side mentions no registered
-   constant. A part matches an entry `c` when, after both are expanded (every
+   of type a proposition, the gate walks the statement and compares every part it reaches
+   whole: the statement itself and, after reducible unfolding of a part, the two conjuncts of
+   an `∧`, each side of an `↔` whose other side mentions no registered constant, and the body
+   of a `∀` with one binder opened, alternating binders and connectives to any depth until a
+   part that is none of these. A part matches an entry `c` when, after both are expanded (every
    definition of the project and of the file, instances excepted, and `Not` unfolded,
    whatever their reducibility: `expandProject`), it is equal to `c ?x₁ … ?xₙ` for fresh
    metavariables, or, for closed forms and author statements, to its negation, by
    `Meta.isDefEq` at the transparency of instances (Mathlib definitions stay folded). So a
    local `def Y : Prop := Challenge.ABC` and `theorem t : Y` match, also when `Y` is
-   irreducible, and a near miss on `ℝ` fails at once instead of unfolding the reals. A match is an error unless a stripped hypothesis mentions a registered
-   constant (by name, without unfolding), in which case the declaration is a conditional
-   statement and accepted (`abc_of_abcLog : ABCLog → ABC`, `abcWithExponent_mono`). A match of
-   the whole statement (no binder stripped, no connective split) with a closed form or its
-   negation is reported as "states ... but is not named abcConjecture"; a declaration named
-   `abcConjecture` whose whole statement is such a match, with no hypothesis, is printed
-   prominently as a resolution with its axioms instead of being an error. The name is
-   reserved for that case and never suffices: a declaration named `abcConjecture` with any
-   other statement (hypotheses or other parts around a registered statement, a family
-   instance or an author statement, or no match) is an error. An axiom is also rejected by
-   check 2. Comparisons are skipped when the reducible weak head normal forms differ in shape
-   (`∀` or head constant), and each statement has its own heartbeat budget; running out of it
-   is an error, never a pass. The binder walk and the split of `∧` and `↔` have no small
-   bound of their own: their fuel equals the budget counted in heartbeats, and should it run
-   out the inspection is reported as incomplete, which is an error. So each
-   statement ends in a match, a complete inspection without a match (the only outcome that
-   passes, together with a conditional statement), or an error. Negated instances of
-   a family are not reported (`not_abcWithExponent_of_le_one` is proved). Not detected:
-   statements only propositionally equivalent to a registered one (an extra hypothesis
-   `True → Challenge.ABC`, an equivalence with a true statement whose side mentions a
-   registered constant, a new formulation that is not registered), a hypothesis that mentions
-   a registered constant without assuming it (`(h : Challenge.ABC → True)` exempts the
-   declaration), a statement equal to a registered one only after unfolding a Mathlib
-   definition, an alias that hides the binders or connectives around a registered statement
-   (they are read up to reducible unfolding), a `∀` inside a conjunct or a side of an `↔`
-   (`True ∧ ∀ n : ℕ, Challenge.ABC`: the binders of a part are not stripped), an alias of a registered statement used as
-   a hypothesis (it is not recognized as assumed, which fails closed), and a structure field
-   that assumes a form. Consequences of the conjecture other than the registered statements
-   are a matter for reading the statements.
+   irreducible, and a near miss on `ℝ` fails at once instead of unfolding the reals. A match
+   is an error unless a hypothesis on the path from the statement to the part (a binder opened
+   on the way) mentions a registered constant (by name, without unfolding): the parts below
+   such a hypothesis are a conditional statement and are not compared (`abc_of_abcLog : ABCLog
+   → ABC`, `abcWithExponent_mono`), while a hypothesis inside one conjunct exempts nothing
+   in the other. A match of the whole statement (no binder stripped, no connective split)
+   with a closed form or its negation is reported as "states ... but is not named
+   abcConjecture"; a declaration named `abcConjecture` whose whole statement is such a match,
+   with no hypothesis, is printed prominently as a resolution with its axioms instead of being
+   an error. The name is reserved for that case and never suffices: a declaration named
+   `abcConjecture` with any other statement (hypotheses or other parts around a registered
+   statement, a family instance or an author statement, or no match) is an error. An axiom is
+   also rejected by check 2. Comparisons are skipped when the reducible weak head normal forms
+   differ in shape (`∀` or head constant), and each statement has its own heartbeat budget;
+   running out of it is an error, never a pass. The walk has no small bound of its own: one
+   fuel serves the whole statement, one unit per part on any path, equal to the budget counted
+   in heartbeats, and should it run out the inspection is reported as incomplete, which is an
+   error. So each statement ends in a match, a complete inspection without a match (the only
+   outcome that passes, together with a conditional statement), or an error. Negated instances
+   of a family are not reported (`not_abcWithExponent_of_le_one` is proved). Not detected:
+   statements only propositionally equivalent to a registered one (an extra hypothesis `True →
+   Challenge.ABC`, an equivalence with a true statement whose side mentions a registered
+   constant, a new formulation that is not registered), a side of an `↔` whose other side
+   mentions a registered constant (it is not walked, so `(Challenge.ABC → True) ↔ ∀ n : ℕ,
+   Challenge.ABC` passes), a hypothesis that mentions a registered
+   constant without assuming it (`(h : Challenge.ABC → True)` exempts the declaration), a
+   statement equal to a registered one only after unfolding a Mathlib definition, an alias that
+   hides the binders or connectives around a registered statement (they are read up to
+   reducible unfolding), a registered statement under another connective or binder than `∀`,
+   `∧` and `↔` (`∃ n : ℕ, Challenge.ABC`, `Challenge.ABC ∨ False`), an alias of a registered
+   statement used as a hypothesis (it is not recognized as assumed, which fails closed), and a
+   structure field that assumes a form. Consequences of the conjecture other than the
+   registered statements are a matter for reading the statements.
 4. Coverage of the library. Every constant stored in a module `IUT` or `IUT.*` of the import
    closure was checked (cross-checked against the environment's own map from constants to
    modules), and every such module other than the umbrella `IUT` stores at least one constant.
@@ -166,10 +170,10 @@ def isExperimental (m : Name) : Bool := (`IUT.Experimental).isPrefixOf m
 /-- Heartbeat budget (in thousands) of one comparison of check 3. -/
 def settlesBudget : Nat := 20000
 
-/-- Fuel of the two walks of check 3, the binder walk of `openConclusion` and the split of `∧`
-and `↔` in `conclusionParts`: the heartbeat budget of one statement, counted in heartbeats, so
-that the walks have no bound of their own far below that budget. Whichever runs out first, the
-result is an error: an exhausted budget is reported as such, an exhausted fuel as an
+/-- Fuel of the walk of check 3 over binders, `∧` and `↔` (`openConclusion`), shared by the
+whole statement, one unit per part inspected: the heartbeat budget of one statement, counted in
+heartbeats, so that the walk has no bound of its own far below that budget. Whichever runs out
+first, the result is an error: an exhausted budget is reported as such, an exhausted fuel as an
 incomplete inspection. -/
 def defaultWalkFuel : Nat := settlesBudget * 1000
 
@@ -192,8 +196,8 @@ structure Config where
   /-- Check 3: entries added to the registries for this run (used by the controls); same
   shape as `registered`. -/
   extraRegistered : List (Name × Name × Bool × String) := []
-  /-- Check 3: fuel of the binder walk and of the split of `∧` and `↔` (a control lowers it
-  to see that running out is reported as an incomplete inspection). -/
+  /-- Check 3: fuel of the walk over binders, `∧` and `↔`, shared by the whole statement (a
+  control lowers it to see that running out is reported as an incomplete inspection). -/
   walkFuel : Nat := defaultWalkFuel
 
 /-- Configuration for the controls: check only the declarations of the current file. -/
@@ -372,64 +376,64 @@ def registeredMatch (reg : List (Name × Name × Bool × String)) (e : Expr) :
 def mentionsRegistered (reg : List (Name × Name × Bool × String)) (e : Expr) : Bool :=
   e.getUsedConstants.any fun n => reg.any (·.1 == n)
 
-/-- The parts of a conclusion that check 3 compares: the conclusion itself, the conjuncts of
-an `∧`, and each side of an `↔` whose other side mentions no registered constant (after
-reducible unfolding of the connective), at any depth. Also returns the depth of the split
-(`0` when nothing is split). `none` when `fuel` runs out before every part was split: the
-inspection is incomplete. -/
-def conclusionParts (reg : List (Name × Name × Bool × String)) :
-    Nat → Expr → MetaM (Option (Array Expr × Nat))
-  | 0, _ => return none
-  | fuel + 1, e => do
-    let w ← Meta.whnfR e
-    if w.isAppOfArity ``And 2 then
-      let some (pa, da) ← conclusionParts reg fuel w.appFn!.appArg! | return none
-      let some (pb, db) ← conclusionParts reg fuel w.appArg! | return none
-      return some (#[e] ++ pa ++ pb, max da db + 1)
-    if w.isAppOfArity ``Iff 2 then
-      let a := w.appFn!.appArg!
-      let b := w.appArg!
-      let mut out := #[e]
-      let mut depth := 0
-      unless mentionsRegistered reg b do
-        let some (pa, da) ← conclusionParts reg fuel a | return none
-        out := out ++ pa
-        depth := max depth (da + 1)
-      unless mentionsRegistered reg a do
-        let some (pb, db) ← conclusionParts reg fuel b | return none
-        out := out ++ pb
-        depth := max depth (db + 1)
-      return some (out, depth)
-    return some (#[e], 0)
+/-- Counters of the walk of check 3 over one statement: the fuel left, shared by the whole walk;
+the most binders and the most splits of `∧` and `↔` on one path from the statement to a part;
+and the number of parts inspected. -/
+structure WalkState where
+  fuel : Nat
+  binders : Nat := 0
+  splits : Nat := 0
+  parts : Nat := 0
 
-/-- Check 3 for one statement: the first registered statement that a part of a conclusion
-states, found by stripping the leading `∀` binders one at a time (after reducible unfolding)
-until the statement is no longer a `∀`, with `true` when no binder was stripped (the statement
-itself). `.ok none` when the statement was inspected completely and nothing was found, or as
-soon as a stripped hypothesis mentions a registered constant (a conditional statement);
-`.error` when the inspection is incomplete because `fuel` ran out. `k` counts the binders
-stripped so far and `d` is the deepest split of `∧` and `↔` so far; the final values are
-returned with the result. -/
-def openConclusion (reg : List (Name × Name × Bool × String)) (partsFuel : Nat) :
+/-- Check 3 for one statement. The walk alternates to any depth: it compares the part `e` whole
+with the registered statements; then, after reducible unfolding, it descends into the two
+conjuncts of an `∧`, into each side of an `↔` whose other side mentions no registered constant,
+or through one `∀` binder into its body, and repeats on the new part, until a part that is
+none of these. `k` and `d` count the binders and the splits of `∧` and `↔` on the path from the
+statement to `e`. A binder whose type mentions a registered constant ends the path: the parts
+below it are a conditional statement and are not compared, while the parts on other paths still
+are. The result is the first registered statement found, with `true` when the part is the
+statement itself (`k = 0` and `d = 0`); `.ok none` when the walk ended on every path without a
+match; `.error` when the inspection is incomplete. Every part costs one unit of the fuel in the
+state, shared by all paths; a part reached with no fuel left makes the inspection incomplete.
+The first argument only makes the recursion structural: it starts at the same value as the fuel
+and decreases by one along each path, so it is never below the shared fuel and never runs out
+first. -/
+def openConclusion (reg : List (Name × Name × Bool × String)) :
     Nat → Nat → Nat → Expr →
-      MetaM (Except String (Option (Name × Bool × String × Bool)) × Nat × Nat)
-  | 0, k, d, _ =>
-    return (.error s!"the binder walk ran out of fuel after {k} binders", k, d)
-  | fuel + 1, k, d, e => do
-    let some (parts, pd) ← conclusionParts reg partsFuel e
-      | return (.error s!"the split of ∧ and ↔ after {k} binders ran out of fuel", k, d)
-    let d := max d pd
-    for part in parts do
-      if let some (c, neg, kind) ← registeredMatch reg part then
-        return (.ok (some (c, neg, kind, k == 0 && part == e)), k, d)
-    let w ← Meta.whnfR e
-    unless w.isForall do return (.ok none, k, d)
-    Meta.forallBoundedTelescope w (some 1) fun xs body => do
-      if xs.isEmpty then
-        return (.error s!"binder {k + 1} could not be opened", k, d)
-      for x in xs do
-        if mentionsRegistered reg (← x.fvarId!.getType) then return (.ok none, k + 1, d)
-      openConclusion reg partsFuel fuel (k + 1) d body
+      StateT WalkState MetaM (Except String (Option (Name × Bool × String × Bool)))
+  | bound, k, d, e => do
+    let s ← get
+    let exhausted := s!"the walk of binders, ∧ and ↔ ran out of fuel after {s.parts} parts, \
+      at a part behind {k} binders and {d} splits"
+    match bound with
+    | 0 => return .error exhausted
+    | bound + 1 =>
+      if s.fuel == 0 then return .error exhausted
+      set { s with fuel := s.fuel - 1, parts := s.parts + 1, binders := max s.binders k,
+                   splits := max s.splits d }
+      if let some (c, neg, kind) ← registeredMatch reg e then
+        return .ok (some (c, neg, kind, k == 0 && d == 0))
+      let w ← Meta.whnfR e
+      if w.isAppOfArity ``And 2 then
+        let r ← openConclusion reg bound k (d + 1) w.appFn!.appArg!
+        unless r matches .ok none do return r
+        return ← openConclusion reg bound k (d + 1) w.appArg!
+      if w.isAppOfArity ``Iff 2 then
+        let a := w.appFn!.appArg!
+        let b := w.appArg!
+        unless mentionsRegistered reg b do
+          let r ← openConclusion reg bound k (d + 1) a
+          unless r matches .ok none do return r
+        unless mentionsRegistered reg a do
+          return ← openConclusion reg bound k (d + 1) b
+        return .ok none
+      unless w.isForall do return .ok none
+      Meta.forallBoundedTelescope w (some 1) fun xs body => do
+        if xs.isEmpty then return .error s!"binder {k + 1} could not be opened"
+        for x in xs do
+          if mentionsRegistered reg (← x.fvarId!.getType) then return .ok none
+        openConclusion reg bound (k + 1) d body
 
 /-- Names that check 6 accepts, by exact full name. Each entry was read.
 
@@ -823,33 +827,36 @@ def run (cfg : Config := {}) : CommandElabM Unit := do
     ci matches .thmInfo _ || ci matches .defnInfo _ || ci matches .opaqueInfo _ ||
       ci matches .axiomInfo _
   let commandEnv ← getEnv
-  let (found, undecided, incomplete, maxBinders, maxDepth) ← liftCoreM do
+  let (found, undecided, incomplete, maxBinders, maxDepth, maxParts) ← liftCoreM do
     setEnv env
     let mut found : Array (ConstantInfo × Name × Bool × String × Bool) := #[]
     let mut undecided : Array (Name × String) := #[]
     let mut incomplete : Array (Name × String) := #[]
     let mut maxBinders : Nat := 0
     let mut maxDepth : Nat := 0
+    let mut maxParts : Nat := 0
     for ci in candidates do
       let r ← tryCatchRuntimeEx
         (withCurrHeartbeats <|
           withTheReader Core.Context (fun c => { c with maxHeartbeats := settlesBudget * 1000 })
-            (Except.ok <$> (openConclusion reg cfg.walkFuel cfg.walkFuel 0 0 ci.type).run'))
+            (Except.ok <$> ((openConclusion reg cfg.walkFuel 0 0 ci.type).run
+              { fuel := cfg.walkFuel }).run'))
         (fun ex => do
           let why ← if ex.isMaxHeartbeat then pure "ran out of its heartbeat budget"
             else if ex.isMaxRecDepth then pure "reached the maximum recursion depth"
             else pure s!"failed: {← ex.toMessageData.toString}"
           pure (Except.error why))
       match r with
-      | .ok (res, k, d) =>
-        maxBinders := max maxBinders k
-        maxDepth := max maxDepth d
+      | .ok (res, st) =>
+        maxBinders := max maxBinders st.binders
+        maxDepth := max maxDepth st.splits
+        maxParts := max maxParts st.parts
         match res with
         | .ok (some cb) => found := found.push (ci, cb)
         | .ok none => pure ()
         | .error why => incomplete := incomplete.push (ci.name, why)
       | .error why => undecided := undecided.push (ci.name, why)
-    return (found, undecided, incomplete, maxBinders, maxDepth)
+    return (found, undecided, incomplete, maxBinders, maxDepth, maxParts)
   setEnv commandEnv
   for (n, why) in undecided do
     errors := errors.push m!"{n}: comparison with the registered statements {why}"
@@ -858,7 +865,8 @@ def run (cfg : Config := {}) : CommandElabM Unit := do
   notes := notes.push m!"conjecture check: {candidates.size} statements compared up to \
     unfolding with {reg.length - missing.size} registered statements, {found.size} \
     matches, {undecided.size} undecided, {incomplete.size} incomplete; longest binder walk \
-    {maxBinders} binders, deepest split of ∧ and ↔ {maxDepth}; {(← IO.monoMsNow) - t30} ms"
+    {maxBinders} binders, deepest split of ∧ and ↔ {maxDepth}, most parts of one statement \
+    {maxParts}; {(← IO.monoMsNow) - t30} ms"
   -- The name `abcConjecture` is reserved for a resolution: a declaration whose whole statement,
   -- with no hypothesis, is a registered closed form or its negation.
   let isReserved (n : Name) : Bool := n matches .str _ "abcConjecture"

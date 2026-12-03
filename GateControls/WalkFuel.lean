@@ -7,17 +7,18 @@ A control for the axiom gate, not part of the library: nothing imports it and th
 build never compiles it. Run it only through `GateControls/run.sh`, which compiles the gate
 as the module `AxiomGateLib`.
 
-The binder walk and the split of `∧` and `↔` of check 3 have a fuel equal to the heartbeat
-budget of a statement, which the budget exhausts first. This control lowers the fuel to 4
-(through `walkFuel` of the configuration) to see that running out of it is reported as an
-incomplete inspection, an error, and not read as "nothing found". Both statements are honest
+The walk of check 3 over binders, `∧` and `↔` has one fuel for the whole statement, equal to
+the heartbeat budget of a statement, which the budget exhausts first. This control lowers the
+fuel to 4 (through `walkFuel` of the configuration) to see that running out of it is reported
+as an incomplete inspection, an error, and not read as "nothing found". Both statements are honest
 and pass with the default fuel (`GateControls/DeepConclusionsClean.lean` has the same shapes):
 `fiveBinders` has five leading binders and `nestedFive` nests five `∧`.
 
 Expected result: the gate rejects this file with 2 problems:
-`GateControls.fiveBinders: inspection by check 3 incomplete: the binder walk ran out of fuel
-after 4 binders` and `GateControls.nestedFive: inspection by check 3 incomplete: the split of
-∧ and ↔ after 0 binders ran out of fuel`.
+`GateControls.fiveBinders: inspection by check 3 incomplete: the walk of binders, ∧ and ↔ ran
+out of fuel after 4 parts, at a part behind 4 binders and 0 splits` and
+`GateControls.nestedFive: inspection by check 3 incomplete: the walk of binders, ∧ and ↔ ran
+out of fuel after 4 parts, at a part behind 0 binders and 2 splits`.
 -/
 
 namespace GateControls
