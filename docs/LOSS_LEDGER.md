@@ -55,8 +55,8 @@ identification of any loss with `c` is an obligation that the library does not m
 |---|---|---|---|
 | Change of realization | either sign (a Haar normalization moves by `−log|a|`) | none quoted | open |
 | Normalization `R_I ⊆ (R_I)^∼` | `≥ 0` on the Θ side | Prop. 1.1 (page 9), Prop. 1.4 (iii) (page 13) | exact value and a bound by half the allowance for any factors, attained for equal Galois factors; the normalization of the hull step open |
-| Hull | `≥ 0` on the Θ side | Step (v) bounds the hull by a container (pages 27, 28) | open |
-| Union over an orbit | `≥ 0` on the Θ side | Step (v) (page 27), Step (vi) (page 29), Step (vii) (page 30) | open; one candidate automorphism tested at two finite levels, in coordinate models only |
+| Hull | `≥ 0` on the Θ side | Step (v) bounds the hull by a container (pages 27, 28) | open; in a coordinate model the hull of a whole base-level orbit is computed for two groups (inflation `N log p / 2` and `0`) |
+| Union over an orbit | `≥ 0` on the Θ side | Step (v) (page 27), Step (vi) (page 29), Step (vii) (page 30) | open; one candidate automorphism passes two finite levels in coordinate models, and under one reading of page 39 a paper argument, not checked in Lean, gives a level of degree 50 over `ℚ_5` at which it is not a restriction; the hull of a whole orbit computed for two groups in a coordinate model |
 | Procession average | exact (an average) | (E1), (E2) (page 23), page 29 | arithmetic proved; normalization of the `q` side open |
 | Sum over places with weights | exact on finite support | Step (viii) (page 30) | open |
 
@@ -111,7 +111,12 @@ identification of any loss with `c` is an obligation that the library does not m
   with `max_i δ_i` (`tOrdMix_muLog_bound_max`, and with no decomposition supplied
   `tOrdMix_muLog_bound_packet`); equality in that bound for `n` copies of one Galois field
   (`tOrdMix_bound_eq_galois`). For `K = ℚ_3(∛3)` and two factors, `Σ_α v_3(disc L_α) = 16`
-  for every decomposition (`tOrdMix_cubic_sum`). The inclusions of Proposition 1.1 hold for any
+  for every decomposition (`tOrdMix_cubic_sum`); for the decomposition `K ⊗ K ≅ K × L`, `L` of
+  degree 6 over `ℚ_3` with `ϖ^6 = −3` (`IUT.PaperIV.LocalFields.locDiscCsEquiv`, with `K` and
+  `L` in one universe), the two terms are `5` and `11` (`locDiscCs_split`), and
+  `v_3(disc L) = 11` is computed a second way from the power basis of `L`
+  (`locDiscCs_cross_check`). These are model tests for one field. The inclusions of
+  Proposition 1.1 hold for any
   finite family of factors (`IUT.PaperIV.LocalFields.tdMany_proposition1_1`).
 * **Allowance in IUT IV.** Proposition 1.1, page 9: `p^{𝔡_{I*}}·(R_I)^∼ ⊆ R_I ⊆ (R_I)^∼`.
   Proposition 1.4 (iii), page 13: the term `𝔡_I` in the bound
@@ -142,7 +147,11 @@ identification of any loss with `c` is an obligation that the library does not m
 * **What the library proves.** The statements above; the hull of a union can be strictly
   larger than the union of the hulls (`pktHull_union_strict_padic`); equivariance under units
   (`pktHull_smul`); in the interval model of `Comparison.lean`, the hull of the union is what
-  contains the `q`-pilot region (`IntervalExample.example_union_matters`).
+  contains the `q`-pilot region (`IntervalExample.example_union_matters`). In a coordinate
+  model of `K × K`, `K = ℚ_p(√2)`, the hull of the union over a whole base-level orbit of the
+  region `R_N` (the model of `O_K × p^{−N} O_K`) is computed for two groups
+  (`IUT.PaperIII.Corollary312.IsmOrbitHull`, details in row 4): inflation `N log p / 2`
+  (`orbHull_muLog`) or `0` (`orbScalar_muLog`).
 * **Allowance in IUT IV.** Step (v), pages 27 and 28: an upper bound for the log-volume of the
   holomorphic hull is obtained from the log-volume of the right-hand side of the inclusion of
   Proposition 1.4 (iii), the module `p^{⌊λ−𝔡_I−a_I⌋−b_I}·(R_I)^∼`. No separate term is
@@ -172,8 +181,53 @@ identification of any loss with `c` is an obligation that the library does not m
   the level `ℚ_5(√2, √5)` (`ramDiag_extends_candH`); its extension to the unramified levels
   holds in the group ring (`towerUnit_padic`); and on a two-factor packet in coordinates the
   hull of one image is computed (`candMat_hull`). These are statements about coordinate models
-  and group rings, not about the fields, and none of them says whether the candidate is an
-  action the papers allow.
+  and group rings, not about the fields.
+
+  The trace test of `IUT.PaperII.IsmWildLevel`, checked in Lean: an element of a level group
+  maps the image of each lattice under a sum over a finite set of group elements into itself
+  (`ismWild_trace_image`, `ismWild_finiteLevel_trace_image`); a linear endomorphism of `R^d`
+  that maps the preimage of each ideal of a family with intersection zero under every
+  surjective linear form into itself is a scalar (`ismWild_scalar_of_preimage`); `candH` does
+  not map the coordinate model of an index `p` sublattice of `p O_K` into itself
+  (`ismWild_candH_not_preserve`), and a diagonal map that does has `a ≡ b mod p`
+  (`ismWild_diag_preserve_congr`). Not checked in Lean: by the existence theorem of local class
+  field theory, that sublattice (for `p = 5`) is the logarithm of the unit norm group
+  `N_{L/K}(O_L^×)` of an abelian extension `L/K` of degree 5, and the coordinate sets are these
+  logarithms. From these a paper argument, not checked in Lean, gives: under the readings of
+  `IsmFiniteLevel.lean` with base `ℚ_5`, at the abelian extension of `K` with norm group
+  `5^ℤ × μ_24 × (1 + 25 O_K)`, Galois of degree 50 over `ℚ_5`, `candH` is not the restriction
+  of an element of the level group; so under this reading the statement that `candH` extends
+  to every finite level does not hold. This concerns one reading of one definition and rests on
+  a paper argument; it says nothing about the region or the hull.
+
+  The hull of a whole base-level orbit, side by side for two groups
+  (`IUT.PaperIII.Corollary312.IsmOrbitHull`): in the coordinate model of `K × K` (the splitting
+  of `K ⊗ K`), `p > 3`, with (Ind1) trivial, independent copies of the group on the two
+  factors, and the base region `R_N`, the model of `O_K × p^{−N} O_K`:
+  * all transported `diag(a, b) ⊗ diag(c, d)`, `a, b, c, d ∈ ℤ_p^×` (`orbGen`): the least
+    product of boxes containing the union is the model of `p^{−N} O_K × p^{−N} O_K`
+    (`orbHull_isLeast`, `orbHull_proj`), of normalized log-volume `N log p` against
+    `N log p / 2` for `R_N`, an inflation of `N log p / 2` (`orbHull_muLog`); the
+    `ℤ_p`-span of the union is the same box (`orbSpan_eq`);
+  * the scalars `a ⊗ c`, `a, c ∈ ℤ_p^×` (`orbScalarGen`): the union and its hull are `R_N`
+    (`orbScalar_orbitUnion`, `orbScalar_hull_isLeast`), an inflation of `0`
+    (`orbScalar_muLog`).
+
+  Log-volumes are normalized at the model of `O_K × O_K` and divided by the dimension `4`, for
+  every additive Haar measure. These are model statements: the boxes stand for `O_K` and
+  `p^{−N} O_K` (not checked in Lean), neither group is shown to be the action the papers allow
+  (the first contains the image of `candH`), and `R_N` is not known to be a region the papers
+  produce.
+
+  Not checked in Lean: a paper argument. Under the readings of `IsmFiniteLevel.lean` with base
+  `ℚ_p`, the trace test above and the existence theorem of local class field theory, applied at
+  every finite level, give that an element of the group `Ism` of IUT II, page 39 acts on the lattice
+  of every finite level by one and the same scalar of `ℤ_p^×`. The same argument is stated, for the
+  standard realization through the logarithm, as Proposition 3.3 of the public draft *Template
+  Bounds and Recovery Obligations for IUT III, Corollary 3.12* by manchichi (pseudonym),
+  version 1.0, self-dated 17 November 2026; the draft leaves open whether that realization is the
+  one used in IUT III, Theorem 3.11. Page 39 names the image of the profinite integers in `ℤ_p^×` as
+  a second example of a closed subgroup of `Ism`, and does not say whether `Ism` is larger.
 * **Allowance in IUT IV.** Step (v), page 27: (Ind1) and (Ind2) "are taken into account by the
   arbitrary nature of the automorphism φ" of Proposition 1.4 (iii), and (Ind3) by considering
   upper bounds together with a nonpositive power of `p_{v_ℚ}`. Step (vi), page 29: the
@@ -182,9 +236,10 @@ identification of any loss with `c` is an obligation that the library does not m
   bound `(j + 1)·log(π)`. Proposition 1.2, to which page 27 refers, was not read for this
   ledger.
 * **Open.** That the automorphisms the papers allow are among those for which the library's
-  containers are stable; whether `candH` extends to every finite level of the fields, and so
-  whether it lies in the image of `Ism`; the change of log-volume it causes, if it does; the
-  size of the enlargement, uniformly in the family.
+  containers are stable; whether `candH` lies in the image of `Ism` (the paper argument above
+  concerns one reading and is not checked in Lean; other readings are not examined); which
+  group of the two orbit computations, if either, is the action the papers allow; the size of
+  the enlargement, uniformly in the family.
 
 ### 5. Procession average
 

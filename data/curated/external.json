@@ -3785,7 +3785,7 @@
       "sections_in_paper": "sections 0, 2 to 5 and 14",
       "pages_read": "checked against the TeX source of version 1: sections 0, 2 to 5, 8 to 10, 14 and 16 and Appendix A; no page render exists. Section numbers here are those of version 1; version 2 inserts two sections, so that sections 9, 10, 14 and 16 of version 1 are sections 10, 12, 16 and 18 of version 2"
     },
-    "content": "For K/Q_p Galois of degree d with discriminant d_K, and n >= 1: Phi identifies the n-fold tensor power of K over Q_p with a product of d^{n-1} copies of K (Lemma 2.1: Phi is an isomorphism of Q_p-algebras); P_n is the product of the rings of integers and O_n the image of the n-fold tensor power of O_K. Lemma 2.2: Phi(O_n) is contained in P_n. Lemma 3.1: for a pure tensor z, the trace of Phi(z) in the product equals the product of the traces of its factors, which is the trace of z in the tensor power. Lemma 4.1: disc(P_n) = d_K^{d^{n-1}}. Lemma 4.2: disc(O_n) = d_K^{n d^{n-1}}. Theorem 5.1: the index rho_n = [P_n : Phi(O_n)] equals |d_K|^{(n-1) d^{n-1}/2}, as an identity of positive integers. Identity (0.1): for Z_p-lattices Lambda' <= Lambda of the same rank, disc(Lambda') = [Lambda : Lambda']^2 disc(Lambda).",
+    "content": "For K/Q_p Galois of degree d with discriminant d_K, and n >= 1: Phi identifies the n-fold tensor power of K over Q_p with a product of d^{n-1} copies of K (Lemma 2.1: Phi is an isomorphism of Q_p-algebras); P_n is the product of the rings of integers and O_n the image of the n-fold tensor power of O_K. Lemma 2.2 (number of the TeX label; printed as Lemma 2.3 in version 2): Phi(O_n) is contained in P_n. Lemma 3.1: for a pure tensor z, the trace of Phi(z) in the product equals the product of the traces of its factors, which is the trace of z in the tensor power. Lemma 4.1: disc(P_n) = d_K^{d^{n-1}}. Lemma 4.2: disc(O_n) = d_K^{n d^{n-1}}. Theorem 5.1: the index rho_n = [P_n : Phi(O_n)] equals |d_K|^{(n-1) d^{n-1}/2}, as an identity of positive integers. Identity (0.1): for Z_p-lattices Lambda' <= Lambda of the same rank, disc(Lambda') = [Lambda : Lambda']^2 disc(Lambda).",
     "explicit_hypotheses": [
       "K/Q_p a finite Galois extension of degree d",
       "n >= 1"
@@ -3822,7 +3822,10 @@
       "ZENGHULL.Thm5_1.frag.many_lemma4_2",
       "ZENGHULL.Thm5_1.frag.many_phi",
       "ZENGHULL.Thm5_1.frag.mixed_index_two",
-      "ZENGHULL.Thm5_1.frag.mixed_index_many"
+      "ZENGHULL.Thm5_1.frag.mixed_index_many",
+      "ZENGHULL.Thm5_1.frag.locdisccs_splitting",
+      "ZENGHULL.Thm5_1.frag.locdisccs_split",
+      "ZENGHULL.Thm5_1.frag.locdisccs_cross_check"
     ]
   },
   "ZENGHULL.Thm5_1.frag.identity_0_1": {
@@ -4080,7 +4083,7 @@
     ],
     "lean_declaration": "IUT.PaperIV.LocalFields.locDiscCu_index",
     "covers": "Section 14 (TeX source) treats the non-Galois case, with the example Q_2(2^{1/3}). The field Q_3(3^{1/3}) is not an example of version 1 and is chosen here; version 2 of the paper lists Q(3^{1/3}) at p = 3 in its table of non-Galois samples, with 3-adic valuation 7 of the index. Covered: the exact index [(R_E)^~ : R_E] = 3^7 of the two-factor normalization for K tensor K.",
-    "not_covered": "Nothing about the general statement of Theorem 5.1 or its use for Corollary 3.12; the splitting K tensor K = K x K(sqrt(-3)) is not formalized (not needed).",
+    "not_covered": "Nothing about the general statement of Theorem 5.1 or its use for Corollary 3.12; the splitting K tensor K = K x K(sqrt(-3)) is not used here; it is proved in IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit (locDiscCsEquiv, for a field L of degree 6 over Q_3 with w^6 = -3, K and L in one universe; locDiscCs_split; records ZENGHULL.Thm5_1.frag.locdisccs_splitting and ZENGHULL.Thm5_1.frag.locdisccs_split).",
     "lemmas": [
       "IUT.PaperIV.LocalFields.locDiscCu_normRing_eq",
       "IUT.PaperIV.LocalFields.locDiscCu_bound_aux",
@@ -4126,7 +4129,7 @@
     "results_used": [],
     "lean_declaration": "IUT.PaperIV.LocalFields.locDiscCu_normDiscr_valuation",
     "covers": "Section 14 (TeX source) treats the non-Galois case, with the example Q_2(2^{1/3}). The field Q_3(3^{1/3}) is not an example of version 1 and is chosen here; version 2 of the paper lists Q(3^{1/3}) at p = 3 in its table of non-Galois samples, with 3-adic valuation 7 of the index. Covered: the discriminant exponent 16 of the normalization, against d v_3(disc O_K) = 15 in the Galois formula.",
-    "not_covered": "The decomposition 16 = 5 + 11 into the two field factors (splitting K tensor K = K x K(sqrt(-3)), v_3(disc O_{K(sqrt(-3))}) = 11) is not formalized.",
+    "not_covered": "The decomposition 16 = 5 + 11 into the two field factors (splitting K tensor K = K x K(sqrt(-3)), v_3(disc O_{K(sqrt(-3))}) = 11) is not proved here; it is proved in IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit (locDiscCsEquiv, for a field L of degree 6 over Q_3 with w^6 = -3, K and L in one universe; locDiscCs_split; records ZENGHULL.Thm5_1.frag.locdisccs_splitting and ZENGHULL.Thm5_1.frag.locdisccs_split).",
     "lemmas": [
       "IUT.PaperIV.LocalFields.locDiscCu_index",
       "IUT.PaperIV.LocalFields.locDiscCu_exists_normDiscr",
@@ -4266,7 +4269,7 @@
       "sections_in_paper": "section 2",
       "pages_read": "checked against the TeX source of version 1: sections 0, 2 to 5, 8 to 10, 14 and 16 and Appendix A; no page render exists. Section numbers here are those of version 1; version 2 inserts two sections, so that sections 9, 10, 14 and 16 of version 1 are sections 10, 12, 16 and 18 of version 2"
     },
-    "content": "Lemma 2.2: for z in R_I (tdManyIntegers), every component Phi(z)_g is integral over Z_p, that is, Phi(R_I) lies in the product of the O_K.",
+    "content": "Lemma 2.2 (number of the TeX label; printed as Lemma 2.3 in version 2): for z in R_I (tdManyIntegers), every component Phi(z)_g is integral over Z_p, that is, Phi(R_I) lies in the product of the O_K.",
     "explicit_hypotheses": [
       "p a prime",
       "K a field, finite-dimensional and Galois over Q_p",
@@ -4283,7 +4286,7 @@
     "external_dependencies": [],
     "lean_declaration": "IUT.Audit.TensorOrderIndexMany.tOrdMany_phi_integers",
     "lean_module": "IUT.Audit.TensorOrderIndexMany",
-    "covers": "Section 2, Lemma 2.2 (TeX source): \"Phi(O_n) subset P_n.\"",
+    "covers": "Section 2, Lemma 2.2 (TeX source of version 1; printed as Lemma 2.3 in version 2): \"Phi(O_n) subset P_n.\"",
     "not_covered": "None for the inclusion; the converse description of (R_I)^~ is the lemma tOrdMany_normalization_iff.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
@@ -4843,5 +4846,118 @@
       "IUT.Audit.TensorOrderIndex.tOrdIdx_relIndex_eq"
     ],
     "cor3_12_dependency": "independent"
+  },
+  "ZENGHULL.Thm5_1.frag.locdisccs_splitting": {
+    "kind": "fragment",
+    "parent": "ZENGHULL.Thm5_1",
+    "source": {
+      "sections_in_paper": "section 14",
+      "pages_read": "checked against the TeX source of version 1: sections 0, 2 to 5, 8 to 10, 14 and 16 and Appendix A; no page render exists. Section numbers here are those of version 1; version 2 inserts two sections, so that sections 9, 10, 14 and 16 of version 1 are sections 10, 12, 16 and 18 of version 2. No source was reread for these records: the field and the computation are chosen here."
+    },
+    "implicit_hypotheses": [],
+    "definitions_required": [],
+    "external_dependencies": [],
+    "lean_module": "IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test",
+    "cor3_12_dependency": "independent",
+    "content": "For K = Q_3(pi), pi^3 = 3, and a field L of degree 6 over Q_3 with w^6 = -3 (K and L in one universe), the map u tensor v to (u v, phi_1(u) phi_2(v)), phi_1(pi) = -w^2, phi_2(pi) = w^2 (w^3 + 1)/2, is a Q_3-algebra isomorphism K tensor_{Q_3} K = K x L. Such an L exists (Q_3[X]/(g), g an irreducible factor of X^6 + 3, has degree exactly 6), and X^6 + 3 is irreducible over Q_3.",
+    "explicit_hypotheses": [
+      "K a field, finite-dimensional over Q_3, finrank Q_3 K = 3",
+      "pi in K with pi^3 = 3",
+      "L a field, finite-dimensional over Q_3, finrank Q_3 L = 6",
+      "w in L with w^6 = -3"
+    ],
+    "conclusion": "locDiscCsMap_bijective: the Q_3-algebra map u ⊗ v ↦ (u v, phi_1(u) phi_2(v)) from TensorProduct Q_3 K K to K × L is bijective; locDiscCsEquiv is the resulting isomorphism (locDiscCsEquiv_apply on pure tensors); locDiscCs_exists; Irreducible (X^6 + C 3).",
+    "results_used": [],
+    "lean_declaration": "IUT.PaperIV.LocalFields.locDiscCsMap_bijective",
+    "covers": "The splitting of the non-Galois sample K tensor K into K and a field of degree 6, on which the split 16 = 5 + 11 of locdisccs_split rests. A model test for one field chosen here; no statement of the paper.",
+    "not_covered": "Nothing about Theorem 5.1 in general or its use for Corollary 3.12. The isomorphism requires K and L in one universe.",
+    "lemmas": [
+      "IUT.PaperIV.LocalFields.locDiscCsEquiv",
+      "IUT.PaperIV.LocalFields.locDiscCsEquiv_apply",
+      "IUT.PaperIV.LocalFields.locDiscCsMap_surjective",
+      "IUT.PaperIV.LocalFields.locDiscCsMap_tmul",
+      "IUT.PaperIV.LocalFields.locDiscCs_exists",
+      "IUT.PaperIV.LocalFields.locDiscCs_irreducible",
+      "IUT.PaperIV.LocalFields.locDiscCs_minpoly",
+      "IUT.PaperIV.LocalFields.locDiscCs_linearIndependent",
+      "IUT.PaperIV.LocalFields.locDiscCsPowerBasis"
+    ]
+  },
+  "ZENGHULL.Thm5_1.frag.locdisccs_split": {
+    "kind": "fragment",
+    "parent": "ZENGHULL.Thm5_1",
+    "source": {
+      "sections_in_paper": "section 14",
+      "pages_read": "checked against the TeX source of version 1: sections 0, 2 to 5, 8 to 10, 14 and 16 and Appendix A; no page render exists. Section numbers here are those of version 1; version 2 inserts two sections, so that sections 9, 10, 14 and 16 of version 1 are sections 10, 12, 16 and 18 of version 2. No source was reread for these records: the field and the computation are chosen here."
+    },
+    "implicit_hypotheses": [],
+    "definitions_required": [],
+    "external_dependencies": [],
+    "lean_module": "IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test",
+    "cor3_12_dependency": "independent",
+    "content": "For K = Q_3(pi), pi^3 = 3, and L of degree 6 with w^6 = -3: v_3(disc c) = 11 for every integral basis c of L, and with the integral basis 1, pi, pi^2 of K (valuation 5) the two terms of the sum 16 of tOrdMix_cubic_sum for the decomposition K tensor K = K x L are 5 and 11. The valuation 11 also holds with no K supplied, for L in any universe.",
+    "explicit_hypotheses": [
+      "K a field, finrank Q_3 K = 3, pi in K with pi^3 = 3 (for locDiscCs_split)",
+      "L a field, finrank Q_3 L = 6, w in L with w^6 = -3",
+      "c an integral basis of L (tOrdIdxIntegralBasis 3 c), any finite index type"
+    ],
+    "conclusion": "(Algebra.discr Q_3 (locDiscExBasis ...)).valuation = 5 ∧ (Algebra.discr Q_3 c).valuation = 11 ∧ their sum = 16.",
+    "results_used": [
+      "IUT4.Prop1_4.frag.mixed_cubic_sum"
+    ],
+    "lean_declaration": "IUT.PaperIV.LocalFields.locDiscCs_split",
+    "covers": "The split 16 = 5 + 11 of the discriminant exponent of the normalization (R_E)^~ for the non-Galois sample with index 3^7. A model test for one field chosen here.",
+    "not_covered": "Nothing about Theorem 5.1 in general or its use for Corollary 3.12.",
+    "lemmas": [
+      "IUT.PaperIV.LocalFields.locDiscCs_discr_eleven",
+      "IUT.PaperIV.LocalFields.locDiscCs_discr_valuation",
+      "IUT.PaperIV.LocalFields.locDiscCs_sum_two",
+      "IUT.PaperIV.LocalFields.locDiscCs_integral_reindex"
+    ]
+  },
+  "ZENGHULL.Thm5_1.frag.locdisccs_cross_check": {
+    "kind": "fragment",
+    "parent": "ZENGHULL.Thm5_1",
+    "source": {
+      "sections_in_paper": "section 14",
+      "pages_read": "checked against the TeX source of version 1: sections 0, 2 to 5, 8 to 10, 14 and 16 and Appendix A; no page render exists. Section numbers here are those of version 1; version 2 inserts two sections, so that sections 9, 10, 14 and 16 of version 1 are sections 10, 12, 16 and 18 of version 2. No source was reread for these records: the field and the computation are chosen here."
+    },
+    "implicit_hypotheses": [],
+    "definitions_required": [],
+    "external_dependencies": [],
+    "lean_module": "IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test",
+    "cor3_12_dependency": "independent",
+    "content": "For L of degree 6 over Q_3 with w^6 = -3, the power basis 1, w, ..., w^5 is an integral basis (the ring of integers is Z_3[w]) and its discriminant is (-1)^15 N(6 w^5) = -6^6 * 3^5, of 3-adic valuation 11. Computed without tOrdMix_cubic_sum, so it checks the value 11 of locdisccs_split independently.",
+    "explicit_hypotheses": [
+      "L a field, finrank Q_3 L = 6",
+      "w in L with w^6 = -3"
+    ],
+    "conclusion": "tOrdIdxIntegralBasis 3 (locDiscCsPowerBasis hL hw).basis ∧ Algebra.discr Q_3 (that basis) = -(6^6 * 3^5) ∧ its valuation = 11.",
+    "results_used": [],
+    "lean_declaration": "IUT.PaperIV.LocalFields.locDiscCs_cross_check",
+    "covers": "An independent computation of v_3(disc L) = 11 for the second factor of the non-Galois sample. A model test for one field chosen here.",
+    "not_covered": "Nothing about Theorem 5.1 in general or its use for Corollary 3.12.",
+    "lemmas": [
+      "IUT.PaperIV.LocalFields.locDiscCs_powerBasis_integral",
+      "IUT.PaperIV.LocalFields.locDiscCs_discr_powerBasis",
+      "IUT.PaperIV.LocalFields.locDiscCs_discr_powerBasis_valuation",
+      "IUT.PaperIV.LocalFields.locDiscCs_powerBasis_apply",
+      "IUT.PaperIV.LocalFields.locDiscCs_coeff_all"
+    ]
   }
 }

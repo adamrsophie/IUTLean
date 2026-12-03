@@ -14,8 +14,8 @@ rendered images. Displays relied on:
 * page 13, Proposition 1.4 (i): log-volumes normalized "by dividing by the degree of the finite
   extension", with `μ^log((R_E)^∼) = 0` and `μ^log(p · (R_E)^∼) = −log(p)`.
 Also: C. Zeng, "An Integral-Structure Inflation in the Hull Operation of IUT Corollary 3.12",
-hexagon 2610.00646, version 1, Theorem 5.1 and section 14 (the non-Galois case), read from its
-TeX source; there is no page render of it.
+hexagon 2610.00646, version 1, Theorem 5.1 and section 14 (the non-Galois case; section 16 in
+version 2), read from its TeX source; there is no page render of it.
 
 This file is not a formalization of Proposition 1.1 or 1.4. It proves the relation between the
 discriminant and the different of a finite extension of `ℚ_p`, uses it to express the index of
@@ -65,18 +65,25 @@ integral basis is a `ℚ_p`-basis `b` of `K` that is a `ℤ_p`-basis of `R`
 
 ## Not proved
 
-* The value of `v_p(disc n)` in the non-Galois case. Section 14 of the paper decomposes
-  `K ⊗ K` into composita `K_j` and uses `v_p(disc n) = Σ_j v_p(disc K_j)`; this needs the
-  splitting of `K ⊗ K` into fields for a non-Galois `K` and the rings of integers of the
-  composita, which are not formalized here. So the paper's comparison `ρ_NG² = ρ_G² / p^Δ`,
-  `Δ ≥ 0`, is not proved.
-* An explicit non-Galois example, here; the index `3^7` below is proved in
-  `IUT.PaperIV.LocalFields.LocalDiscriminantCubic` (`locDiscCu_index`). For `K = ℚ_3(∛3)` with
-  itself a hand computation (not in Lean)
+* The value of `v_p(disc n)` in the non-Galois case. Section 14 of version 1 of the paper
+  (section 16 in version 2) decomposes `K ⊗ K` into composita `K_j` and uses
+  `v_p(disc n) = Σ_j v_p(disc K_j)`; this needs the splitting of `K ⊗ K` into fields for a
+  non-Galois `K` and the rings of integers of the composita, which are not formalized here. So
+  the paper's comparison `ρ_NG² = ρ_G² / p^Δ`, `Δ ≥ 0`, is not proved.
+* An explicit non-Galois example, here. For `K = ℚ_3(∛3)` with itself, a hand computation
   gives `v_3(disc K) = 5`, `K ⊗ K ≅ K × K(ω)` with `v_3(disc K(ω)) = 11`, hence
   `2 v_3(index) = 15 + 15 − 16 = 14`, index `3^7`, while the Galois formula would give
-  `index² = 3^15`. Formalizing it needs the field `ℚ_3(∛3)`, its ring of integers, the
-  decomposition of `K ⊗ K` and the different of the degree 6 field `K(ω)`.
+  `index² = 3^15`. Two later modules prove parts of it: `v_3(disc K) = 5` is
+  `locDiscEx_three_valuation` in `IUT.PaperIV.LocalFields.LocalDiscriminantExample`, and the
+  index `3^7` and `v_3(disc n) = 16` are `locDiscCu_index` and `locDiscCu_normDiscr_valuation`
+  in `IUT.PaperIV.LocalFields.LocalDiscriminantCubic`. The decomposition `K ⊗ K ≅ K × K(ω)`
+  and `v_3(disc K(ω)) = 11` are proved in
+  `IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit`, for a field `L` of degree 6 over `ℚ_3`
+  with `ϖ ^ 6 = −3` in place of `K(ω)`:
+  `locDiscCsEquiv` (with `K` and `L` in one universe), `locDiscCs_split` and
+  `locDiscCs_cross_check`. Version 1 of the paper treats the
+  non-Galois case in section 14 with the example `ℚ_2(2^{1/3})`; the field `ℚ_3(∛3)` is chosen
+  here, and version 2 lists it at `p = 3` in the table of section 16.2.
 * More than two factors, here; in the Galois case the index for `n` factors is
   `IUT.Audit.TensorOrderIndexMany.tOrdMany_index_sq`.
 -/

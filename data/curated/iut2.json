@@ -1376,7 +1376,15 @@
    "IUT2.Ex1_8.frag.ism_unramified_tower_lift",
    "IUT2.Ex1_8.frag.ism_candidate_coordinates",
    "IUT2.Ex1_8.frag.ism_candidate_splitting_hull",
-   "IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5"
+   "IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5",
+   "IUT2.Ex1_8.frag.ism_trace_test",
+   "IUT2.Ex1_8.frag.ism_scalar_from_preimages",
+   "IUT2.Ex1_8.frag.ism_candidate_diag_lattice",
+   "IUT2.Ex1_8.frag.ism_orbit_transport",
+   "IUT2.Ex1_8.frag.ism_orbit_hull_box",
+   "IUT2.Ex1_8.frag.ism_orbit_hull_logvolume",
+   "IUT2.Ex1_8.frag.ism_orbit_additive_hull",
+   "IUT2.Ex1_8.frag.ism_orbit_scalar"
   ]
  },
  "IUT2.Rem1_10_2": {
@@ -6928,7 +6936,7 @@
    "IUT.PaperII.IsmFiniteLevel.towerUnit_lift"
   ],
   "covers": "A statement about group rings: the element (3 - sigma)/2 of Z_p[Z/2], which is the test candidate a + b sqrt2 -> a + 2b sqrt2 written in the group ring, lifts to a unit of Z_p[Z/n] for every even n != 0. That the level group of an unramified level is the unit group of Z_p[C_n] is not checked in Lean, so this is not a statement about the levels of the field.",
-  "not_covered": "Normal integral basis; identification of the unramified level group with the unit group of Z_p[C_n] and of restriction with the induced map (not checked in Lean).",
+  "not_covered": "Normal integral basis; identification of the unramified level group with the unit group of Z_p[C_n] and of restriction with the induced map (not checked in Lean). These levels do not exclude the candidate; under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group (IUT2.Ex1_8.frag.ism_candidate_diag_lattice).",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -7002,7 +7010,7 @@
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [
-   "whether the candidate is an action the papers allow (not addressed)",
+   "whether the candidate is an action the papers allow (not checked in Lean; under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group: IUT2.Ex1_8.frag.ism_candidate_diag_lattice)",
    "the region is one the papers produce (not addressed)",
    "the hull is of the orbit union (not addressed)"
   ],
@@ -7037,10 +7045,308 @@
    "IUT.PaperII.IsmFiniteLevel.ramDiag_extends"
   ],
   "covers": "Coordinate model of the smallest ramified level of the extension test: a statement about the coordinate lattices, not about the field Q_5(sqrt 2, sqrt 5).",
-  "not_covered": "That the five coordinate lattices are log(O_F^x) of the intermediate fields, and that the level group is exactly the diagonal group (not checked in Lean).",
+  "not_covered": "That the five coordinate lattices are log(O_F^x) of the intermediate fields, and that the level group is exactly the diagonal group (not checked in Lean). This level does not exclude the candidate; under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group (IUT2.Ex1_8.frag.ism_candidate_diag_lattice).",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_trace_test": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39",
+   "pages_read": "rendered IUT II page 39"
+  },
+  "content": "An element of a level group (equivariant, mapping each lattice onto itself) maps the image of each lattice under x -> sum over a finite set T of group elements of g x into itself; instance for the finite level of Ism.",
+  "explicit_hypotheses": [
+   "phi in ismLevelGroup act Lambda (respectively ismFiniteLevel p k E)",
+   "T a finite set of group elements"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "phi maps the trace image of each lattice into itself.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmWildLevel.ismWild_trace_image",
+  "lean_module": "IUT.PaperII.IsmWildLevel",
+  "covers": "A consequence of equivariance and of the lattice condition of page 39 at a finite level, in the additive model. With T a set of coset representatives the trace image stands for log N_{F/k}(O_F^x); that identification is not checked in Lean.",
+  "not_covered": "That the sum over coset representatives restricted to F is the field trace, and that its image of log(O_F^x) is log of the norm group, are not checked in Lean.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.PaperII.IsmWildLevel.ismWild_finiteLevel_trace_image"
+  ],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_scalar_from_preimages": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39",
+   "pages_read": "rendered IUT II page 39"
+  },
+  "content": "Over a commutative ring R with ideals I n of zero intersection, a linear endomorphism of R^d that maps the preimage of I n under every surjective linear form into itself is multiplication by a scalar; the ideals p^n Z_p have zero intersection.",
+  "explicit_hypotheses": [
+   "I : N -> Ideal R with zero intersection",
+   "f maps psi^{-1}(I n) into itself for every surjective linear form psi and every n"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "f = c * id for some c in R.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmWildLevel.ismWild_scalar_of_preimage",
+  "lean_module": "IUT.PaperII.IsmWildLevel",
+  "covers": "The linear algebra step, stated for R^d: an automorphism of log(O_F^x) that preserves every subgroup of finite index is a scalar.",
+  "not_covered": "That every finite-index subgroup of log(O_F^x) is a trace image (by the existence theorem of local class field theory) is not checked in Lean.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.PaperII.IsmWildLevel.ismWild_padic_inter_eq_zero"
+  ],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_candidate_diag_lattice": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39",
+   "pages_read": "rendered IUT II page 39"
+  },
+  "content": "Coordinate model of the index p sublattice {p(a + b sqrt2) : a + b = 0 mod p} of p O_K: it contains (p, -p) and candH sends (p, -p) outside it; a diagonal map diag(a, b) with a, b in Z_p preserving it has a = b mod p.",
+  "explicit_hypotheses": [],
+  "implicit_hypotheses": [],
+  "conclusion": "(p, -p) in ismWildDiagLattice p and candH (p, -p) not in it; diag(a, b) preserving the set implies |a - b| <= 1/p.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmWildLevel.ismWild_candH_not_preserve",
+  "lean_module": "IUT.PaperII.IsmWildLevel",
+  "covers": "In coordinates: the test candidate does not preserve the coordinate model of the trace lattice of one cyclic extension L/K of degree 5.",
+  "not_covered": "That ismWildDiagLattice 5 is log N_{L/K}(O_L^x) for a class field L of K, that log(O_K^x) = 5 O_K, and that the coordinate sets are the papers' lattices, are not checked in Lean. Not checked in Lean either: under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group. Not a statement that candH is or is not an action the papers allow.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.PaperII.IsmWildLevel.ismWildDiagLattice",
+   "IUT.PaperII.IsmWildLevel.ismWild_diag_preserve_congr",
+   "IUT.PaperII.IsmWildLevel.ismWild_p_inv_pos",
+   "IUT.PaperII.IsmWildLevel.ismWild_sq_inv",
+   "IUT.PaperII.IsmWildLevel.ismWild_sq_inv_lt"
+  ],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_orbit_transport": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "IUT II page 39; IUT III pages 154, 173 to 174",
+   "pages_read": "rendered and checked for this record: IUT III pages 154, 173 and 174; IUT II page 39 rendered for the module IUT.PaperII.IsmFiniteLevel, whose objects are used here"
+  },
+  "content": "In a commutative ring with an involution sigma fixing c, d and with 2 c2 = 1, the splitting x (x) y -> (x y, x sigma(y)) turns diag(a, b) (x) diag(c, d), each factor written as y -> c2 ((a + b) y + (a - b) sigma y), into the explicit map orbTensor; in the coordinate model of K = Q_p(sqrt2) it is a pair of symmetric 2 x 2 blocks, equal to candMat for (1, 1, 1, 2) and to the exchange of the factors for (1, 1, 1, -1).",
+  "explicit_hypotheses": [
+   "sigma an involutive ring endomorphism",
+   "2 c2 = 1",
+   "sigma c = c, sigma d = d"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "candSplit sigma (orbDiag x) (orbDiag y) = orbTensor (candSplit sigma x y).",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_split",
+  "lean_module": "IUT.PaperIII.Corollary312.IsmOrbitHull",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbDiag",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbDiag_coord",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_coord",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_candMat",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_swap",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_comp",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_one",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbEquiv"
+  ],
+  "covers": "The transport of a base-level (Ind2) element through the splitting of a two-factor tensor packet, in a model.",
+  "not_covered": "That the coordinate model is K and the splitting the isomorphism of K (x) K with K x K (coordinates only); that the factors are acted on independently is a reading of page 154.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [
+   "whether the group is an action the papers allow (not addressed; it is the coordinate restriction from one finite level)",
+   "the region R_N is one the papers produce (not addressed)",
+   "the statement concerns this coordinate model only, not Corollary 3.12"
+  ],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_orbit_hull_box": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "IUT II page 39; IUT III pages 154, 173 to 174",
+   "pages_read": "rendered and checked for this record: IUT III pages 154, 173 and 174; IUT II page 39 rendered for the module IUT.PaperII.IsmFiniteLevel, whose objects are used here"
+  },
+  "content": "For p > 3 and N >= 0, the IndeterminacyOrbit orbBase p N on the coordinate model of K x K with ind1 trivial, ind2 generated by the transported diag(a, b) (x) diag(c, d) with |a| = |b| = |c| = |d| = 1, and base region R_N = candBox 1 x candBox (p^N): both coordinate projections of the orbit union are candBox (p^N); the least product of boxes containing it is candBox (p^N) x candBox (p^N); the projections equal those of the single image candMat '' R_N.",
+  "explicit_hypotheses": [
+   "p prime, 3 < p",
+   "N : Nat"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "Prod.fst '' orbitUnion = candBox (p^N) and Prod.snd '' orbitUnion = candBox (p^N).",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIII.Corollary312.IsmOrbitHull.orbHull_proj",
+  "lean_module": "IUT.PaperIII.Corollary312.IsmOrbitHull",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbGen",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbBase",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbInd2_le_stabilizer",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbitUnion_subset_box",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_candMat_mem",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_candMat_image_subset",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbHull_isLeast",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbHull_proj_single",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_mem_box"
+  ],
+  "covers": "The coordinate hull of the union over the whole base-level orbit, in a model (model of p^{-N} O_K x p^{-N} O_K).",
+  "not_covered": "Identification of the boxes with O_K, p^{-N} O_K; the hull of Remark 3.9.5 (pktHull) is not applied since the factors are coordinate models, not fields; whether the group and region are the papers'. The group contains the image of candH; under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group (IUT2.Ex1_8.frag.ism_candidate_diag_lattice).",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [
+   "whether the group is an action the papers allow (not addressed; it is the coordinate restriction from one finite level)",
+   "the region R_N is one the papers produce (not addressed)",
+   "the statement concerns this coordinate model only, not Corollary 3.12"
+  ],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_orbit_hull_logvolume": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "IUT II page 39; IUT III pages 154, 173 to 174",
+   "pages_read": "rendered and checked for this record: IUT III pages 154, 173 and 174; IUT II page 39 rendered for the module IUT.PaperII.IsmFiniteLevel, whose objects are used here"
+  },
+  "content": "For every additive Haar measure on the coordinate model of K x K (Borel on each factor), padicMuLog normalized at candBox 1 x candBox 1 and divided by 4 gives N log p for candBox (p^N) x candBox (p^N) and N log p / 2 for R_N, so the inflation of the whole orbit is N log p / 2; the raw measure ratio is p^(2N).",
+  "explicit_hypotheses": [
+   "p prime",
+   "N : Nat",
+   "mu an additive Haar measure"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "padicMuLog of the hull = N log p, of R_N = N log p / 2, difference N log p / 2.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIII.Corollary312.IsmOrbitHull.orbHull_muLog",
+  "lean_module": "IUT.PaperIII.Corollary312.IsmOrbitHull",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_measure_eqs",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_smul_box",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_box_pow",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_box_eq_ball"
+  ],
+  "covers": "The log-volume inflation of the hull of the whole orbit over the base region, in a model.",
+  "not_covered": "The procession normalization, the sum over places and labels, and every other step of Corollary 3.12. The group contains the image of candH; under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group (IUT2.Ex1_8.frag.ism_candidate_diag_lattice).",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [
+   "whether the group is an action the papers allow (not addressed; it is the coordinate restriction from one finite level)",
+   "the region R_N is one the papers produce (not addressed)",
+   "the statement concerns this coordinate model only, not Corollary 3.12"
+  ],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_orbit_additive_hull": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "IUT II page 39; IUT III pages 154, 173 to 174",
+   "pages_read": "rendered and checked for this record: IUT III pages 154, 173 and 174; IUT II page 39 rendered for the module IUT.PaperII.IsmFiniteLevel, whose objects are used here"
+  },
+  "content": "For p > 3, the Z_p-submodule generated by the orbit union of orbBase p N is candBox (p^N) x candBox (p^N), the same set as the coordinate hull.",
+  "explicit_hypotheses": [
+   "p prime, 3 < p",
+   "N : Nat"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "(Submodule.span Z_p orbitUnion : Set) = candBox (p^N) x candBox (p^N).",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIII.Corollary312.IsmOrbitHull.orbSpan_eq",
+  "lean_module": "IUT.PaperIII.Corollary312.IsmOrbitHull",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_box_add",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_box_smul_mem"
+  ],
+  "covers": "The additive (lattice) hull of the orbit union, in a model.",
+  "not_covered": "Whether the papers' hull is an additive hull; the identifications of the boxes.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [
+   "whether the group is an action the papers allow (not addressed; it is the coordinate restriction from one finite level)",
+   "the region R_N is one the papers produce (not addressed)",
+   "the statement concerns this coordinate model only, not Corollary 3.12"
+  ],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_orbit_scalar": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "IUT II page 39; IUT III pages 154, 173 to 174",
+   "pages_read": "rendered and checked for this record: IUT III pages 154, 173 and 174; IUT II page 39 rendered for the module IUT.PaperII.IsmFiniteLevel, whose objects are used here"
+  },
+  "content": "With ind2 generated instead by the transported a (x) c, scalar multiplication by units a, c of Z_p on the two factors (multiplication by a c in coordinates), the orbit union of R_N is R_N itself, its least product-of-boxes hull is R_N, and its normalized log-volume is N log p / 2, the inflation 0.",
+  "explicit_hypotheses": [
+   "p prime",
+   "N : Nat",
+   "mu an additive Haar measure (log-volume part)"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "orbitUnion = R_N; IsLeast hull = R_N; padicMuLog(orbitUnion) - padicMuLog(R_N) = 0.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar_orbitUnion",
+  "lean_module": "IUT.PaperIII.Corollary312.IsmOrbitHull",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_scalar",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalarGen",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_scalar_mem_box",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar_le_stabilizer",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar_hull_isLeast",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar_muLog"
+  ],
+  "covers": "The same computation as ism_orbit_hull_box for the scalar subgroup, in a model; the two computations are for two different groups.",
+  "not_covered": "Which subgroup of the base-level group, if any, is the restriction of the group over all finite levels; whether either is the action the papers allow.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [
+   "whether the group is an action the papers allow (not addressed; it is the coordinate restriction from one finite level)",
+   "the region R_N is one the papers produce (not addressed)",
+   "the statement concerns this coordinate model only, not Corollary 3.12"
+  ],
   "ambiguities": [],
   "scope": "model_test"
  }

@@ -505,6 +505,125 @@
   "paper_objects": "A definition for an arbitrary category; see IUT.PaperI.Capsule.",
   "summary": "The full poly-isomorphism."
  },
+ "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": {
+  "binders": {
+   "admHullFinite": {
+    "class": "claim",
+    "note": "each hull has finite measure; page 175 argues finiteness from compactness"
+   },
+   "admHullPos": {
+    "class": "regularity",
+    "note": "each hull has positive measure, so no local term is −∞; added, a reading of the domain 𝔐(−) of pages 115 and 116"
+   },
+   "admHullSupport": {
+    "class": "claim",
+    "note": "support condition of page 117 for the family of hulls of unions; per the record of conclusion_of_placewiseContainment not argued on the pages read"
+   },
+   "admQPos": {
+    "class": "side",
+    "note": "each q-pilot region has positive measure; added, a reading of the domain 𝔐(−) of pages 115 and 116"
+   },
+   "admQSupport": {
+    "class": "page",
+    "note": "support condition of page 117 for the q-pilot family"
+   }
+  },
+  "flags": [
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers."
+  },
+  "missing_implication": "A family built from the regions of the papers: the support condition for the hulls, which per the records is not argued on the pages read, finiteness of each hull (page 175, compactness) and the construction of every region from initial Θ-data.",
+  "page_hypotheses": [
+   "(per record IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily, pages 115 to 117) the support condition of Proposition 3.9 (iii), page 117."
+  ],
+  "paper_objects": "None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. The only terms are the model families of AdmissiblePlacesExample on intervals of ℝ.",
+  "summary": "Families over the places on which the global log-volume of page 117 is a finite sum of real numbers: a ComparisonSetting and a weight at each place with five proof fields; no field relates the q-pilot regions to the hulls."
+ },
+ "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false": {
+  "binders": {},
+  "flags": [
+   "model_test",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers."
+  },
+  "missing_implication": "Not applicable; it shows that conclusion_globalPilotLogVolumes_of_not_almostAllZero cannot be applied to an admissible family.",
+  "page_hypotheses": [
+   "(per record IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false, pages 115 to 117) none beyond the family itself."
+  ],
+  "paper_objects": "None: a statement about every term of the interface.",
+  "summary": "For every admissible family the hull family satisfies the support condition, so the hypothesis of the theorem on an infinite support is false there. Its record is a model test."
+ },
+ "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment": {
+  "binders": {
+   "hcont": {
+    "class": "conclusion_form",
+    "note": "PlacewiseContainment, containment at every place: stronger than the global inequality that Step (xi-f) asserts (example_global_not_placewise)"
+   },
+   "hneg": {
+    "class": "side",
+    "note": "the global q-side log-volume is negative, |log(q)| > 0"
+   }
+  },
+  "flags": [
+   "conclusion_as_hypothesis",
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers."
+  },
+  "joint": "jointly satisfied by admExTwoPlace with q-pilot region [0, 1/2] at both places (admExTwoPlace_conclusion).",
+  "missing_implication": "Placewise containment for regions of the papers, which the text does not assert: per the record, Step (xi-f), page 184, asserts only the global numerical inequality. Also a family built from the regions of the papers, with the support condition for the hulls and finiteness of each hull.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment, pages 115 to 117, 174) |log(q)| > 0, page 174."
+  ],
+  "paper_objects": "None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. The only terms are the model families of AdmissiblePlacesExample on intervals of ℝ.",
+  "summary": "The bridge from places on an admissible family: placewise containment gives the conclusion for the global numbers, for every sign argument; the other hypotheses of conclusion_of_placewiseContainment are fields of the family."
+ },
+ "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum": {
+  "binders": {},
+  "flags": [
+   "no_paper_instance"
+  ],
+  "inhabitation": {
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers."
+  },
+  "missing_implication": "The local log-volumes of Proposition 3.9 (i) and a family built from the regions of the papers.",
+  "page_hypotheses": [
+   "(per record IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum, pages 115 to 117) the support condition of page 117, here a field of the family."
+  ],
+  "paper_objects": "None: the measures and regions at each place are inputs; the local log-volumes of Proposition 3.9 (i) are not constructed.",
+  "summary": "On an admissible family the global Θ-side log-volume is the coercion of a finite sum of real numbers w_v · log μ_v(hull_v) over the support."
+ },
+ "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullSupport": {
+  "binders": {},
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {},
+  "missing_implication": "Not applicable; a model test shows only that the support field for the hulls does not follow from the other fields.",
+  "page_hypotheses": [
+   "(per record IUT3.Prop3_9.iii.frag.admExamples, pages 115 to 117) none: a closed statement."
+  ],
+  "paper_objects": "Not about the papers: intervals of ℝ with Lebesgue measure.",
+  "summary": "On ℕ with Lebesgue measure and q-pilot region [0, 1] at every place, the q-pilot family satisfies the support condition and every measure condition holds, but the hull family violates the support condition: the hull support field is independent of the others. A model test."
+ },
+ "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_fails": {
+  "binders": {},
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {},
+  "missing_implication": "Not applicable; a model test shows only that no field of the family implies the conclusion.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails, pages 115 to 117, 174) none: a closed statement."
+  ],
+  "paper_objects": "Not about the papers: intervals of ℝ.",
+  "summary": "An admissible family on two places with q-pilot region [0, 3/4] for which the sign condition holds and the global comparison and the conclusion fail: no field implies the conclusion. A model test."
+ },
  "IUT.PaperIII.Corollary312.ComparisonSetting": {
   "binders": {
    "isHullMap": {
@@ -742,6 +861,19 @@
   ],
   "paper_objects": "None in Lean. An instance would take X to be the space in which the regions of Corollary 3.12 lie, the q-pilot region and the possible images of a Θ-pilot object under (Ind1), (Ind2), (Ind3), the holomorphic hull of Remark 3.9.5 and the normalized log-volume of Proposition 3.9; none of these is constructed in the library. The only terms are the interval models on ℝ (IntervalExample, TwoPlaceExample) and the generic constructors padicRegionComparison (a p-adic Haar measure) and IndeterminacyOrbit.toSetting (images as an orbit of two subgroups), which take the regions, the hull and the images as inputs; none is built from initial Θ-data.",
   "summary": "The bridge at the level of an abstract log-volume: finiteness and containment give the conclusion of Corollary 3.12 for the numbers defined from the regions."
+ },
+ "IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_conclusion": {
+  "binders": {},
+  "flags": [
+   "model_test"
+  ],
+  "inhabitation": {},
+  "missing_implication": "Not applicable; a model test shows only that the interface is not vacuous.",
+  "page_hypotheses": [
+   "(per record IUT3.Cor3_12.Statement.frag.example_global_conclusion, pages 117, 173 to 175) none: a closed statement."
+  ],
+  "paper_objects": "Not about the papers: intervals of ℝ.",
+  "summary": "On two places with q-pilot region [0, 1/2] every hypothesis of conclusion_of_placewiseContainment holds, so the conclusion holds for the global numbers: the bridge over places is not vacuous. A model on ℝ."
  },
  "IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_not_placewise": {
   "binders": {},

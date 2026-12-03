@@ -9,7 +9,9 @@ hexagon 2610.00646, version 1: section 0 (notation, identity (0.1)), section 2 (
 Lemma 2.1, Lemma 2.2, Definition 2.3), section 3 (Lemma 3.1), section 4 (Lemmas 4.1 and 4.2),
 section 5 (Theorem 5.1 and Corollary 5.2). The paper was read from its TeX source and is cited
 by section and statement number; it has no page render here, so its displays were checked
-against the TeX source. IUT IV, Proposition 1.4 (i) (page 13) for the normalization of `μ^log`
+against the TeX source. Lemma 2.2 and Definition 2.3 are the numbers of the TeX labels of
+version 1; the PDF of version 2 prints them as Lemma 2.3 and Definition 2.4. Corollary 5.2 is
+Corollary 5.3 in version 2. IUT IV, Proposition 1.4 (i) (page 13) for the normalization of `μ^log`
 (log-volumes "normalized [i.e., by dividing by the degree of the finite extension]", with
 `μ^log((R_E)^∼) = 0`, `μ^log(p · (R_E)^∼) = −log(p)` on tensor products): page 13 was read and
 checked against its rendered image; the normalization is the one the library's
@@ -49,7 +51,8 @@ through triangularization of a Kronecker power as in the paper.
 * `tOrdMany_trace_phi`: Lemma 3.1 (trace preservation), `Tr(Φ(⊗_i x_i)) = ∏_i Tr(x_i)`; the
   trace of a pure tensor is `tdMany_trace_tprod` of the library.
 * `tOrdMany_normalization_iff`: `z ∈ (R_I)^∼` if and only if every component of `Φ(z)` is
-  integral; `tOrdMany_phi_integers`: Lemma 2.2 (`Φ(O_n) ⊆ P_n`).
+  integral; `tOrdMany_phi_integers`: Lemma 2.2 (`Φ(O_n) ⊆ P_n`; printed as Lemma 2.3 in
+  version 2).
 * `tOrdMany_discr_pi`: Lemma 4.1 for any finite index set: the product basis of `∏_J K` has
   discriminant `disc b ^ |J|`; `tOrdMany_discr_normBasis`: its pullback by `Φ` has discriminant
   `disc b ^ {d^{n−1}}`.
@@ -370,7 +373,7 @@ theorem tOrdMany_trace_phi [IsGalois ℚ_[p] K] (x : ι → K) :
 
 /-- **`(R_I)^∼` through `Φ`**: `z ∈ ⊗_i K` is integral over `ℤ_p` if and only if every component
 `Φ(z)_g` is, that is, `Φ((R_I)^∼) = ∏_g O_K` (with Lemma 2.2 of the paper,
-`Φ(R_I) ⊆ ∏_g O_K`, as the special case `z ∈ R_I`). -/
+printed as Lemma 2.3 in version 2: `Φ(R_I) ⊆ ∏_g O_K`, as the special case `z ∈ R_I`). -/
 theorem tOrdMany_normalization_iff [IsGalois ℚ_[p] K]
     (z : PiTensorProduct ℚ_[p] (fun _ : ι => K)) :
     z ∈ packetNormalizationSet p (PiTensorProduct ℚ_[p] (fun _ : ι => K)) ↔
@@ -380,8 +383,8 @@ theorem tOrdMany_normalization_iff [IsGalois ℚ_[p] K]
   exact ⟨fun h => padicVolIntegral_map p (tOrdManyPhi p s K).toAlgHom h,
     fun h => by simpa using padicVolIntegral_map p (tOrdManyPhi p s K).symm.toAlgHom h⟩
 
-/-- **Lemma 2.2 of the paper** (`Φ(O_n) ⊆ P_n`): for `z ∈ R_I`, every component `Φ(z)_g` is
-integral over `ℤ_p`. -/
+/-- **Lemma 2.2 of the paper** (`Φ(O_n) ⊆ P_n`; printed as Lemma 2.3 in version 2): for
+`z ∈ R_I`, every component `Φ(z)_g` is integral over `ℤ_p`. -/
 theorem tOrdMany_phi_integers [IsGalois ℚ_[p] K] {z : PiTensorProduct ℚ_[p] (fun _ : ι => K)}
     (hz : z ∈ tdManyIntegers p (fun _ : ι => K)) (g : {i // i ≠ s} → (K ≃ₐ[ℚ_[p]] K)) :
     padicVolIntegral p (tOrdManyPhi p s K z g) :=

@@ -47,6 +47,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CENTRAL_MODULES = (
     "IUT.PaperIII.Corollary312.Comparison",
     "IUT.PaperIII.Corollary312.Places",
+    "IUT.PaperIII.Corollary312.AdmissiblePlaces",
     "IUT.PaperIII.Corollary312.Numerical",
     "IUT.PaperIV.Theorem1_10.Arithmetic",
     "IUT.PaperIV.Theorem1_10.StepV",

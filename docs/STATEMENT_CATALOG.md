@@ -290,11 +290,19 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;`IUT2.Ex1_7.v` | part |  | 34 to 35 | EXTRACTED | EXTRACTED |  | yes |
 | `IUT2.Ex1_8` | Example | Radial and Coric Data II: Concrete Examples | 35 to 41 | EXTRACTED | NOT_EXTRACTED |  | yes |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_candidate_coordinates` | fragment | (scope: model_test) | 36 to 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmFiniteLevel.candH_image_box` |  |
+| &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_candidate_diag_lattice` | fragment | (scope: model_test) | 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmWildLevel.ismWild_candH_not_preserve` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_candidate_splitting_hull` | fragment | (scope: model_test) | 36 to 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmFiniteLevel.candMat_hull` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_finite_level_group` | fragment |  | 36 to 39 | STATEMENT_FORMALIZED | NOT_EXTRACTED | `IUT.PaperII.IsmFiniteLevel.ismFiniteLevel` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_level_restriction` | fragment | (scope: model_test) | 36 to 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmFiniteLevel.ismFiniteLevel_image_fixedField` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_log_units_mod_torsion` | fragment | (scope: model_test) | 36 to 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmFiniteLevel.ismLogUnit_eq_iff` |  |
+| &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_orbit_additive_hull` | fragment | (scope: model_test) | II 39; III 154, 173 to 174 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.IsmOrbitHull.orbSpan_eq` |  |
+| &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_orbit_hull_box` | fragment | (scope: model_test) | II 39; III 154, 173 to 174 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.IsmOrbitHull.orbHull_proj` |  |
+| &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_orbit_hull_logvolume` | fragment | (scope: model_test) | II 39; III 154, 173 to 174 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.IsmOrbitHull.orbHull_muLog` |  |
+| &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_orbit_scalar` | fragment | (scope: model_test) | II 39; III 154, 173 to 174 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar_orbitUnion` |  |
+| &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_orbit_transport` | fragment | (scope: model_test) | II 39; III 154, 173 to 174 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_split` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5` | fragment | (scope: model_test) | 36 to 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmFiniteLevel.ramDiag_extends_candH` |  |
+| &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_scalar_from_preimages` | fragment | (scope: model_test) | 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmWildLevel.ismWild_scalar_of_preimage` |  |
+| &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_trace_test` | fragment | (scope: model_test) | 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmWildLevel.ismWild_trace_image` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_unramified_tower_lift` | fragment | (scope: model_test) | 36 to 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmFiniteLevel.towerUnit_padic` |  |
 | `IUT2.Rem1_7_1` | Remark |  | 35 | EXTRACTED | EXTRACTED |  | yes |
 | `IUT2.Rem1_8_1` | Remark |  | 41 to 42 | EXTRACTED | BLOCKED_BY_EXTERNAL_THEOREM |  | yes |
@@ -739,6 +747,9 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.constantForm_of_top` | fragment |  | 174 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.constantForm_of_top` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.example_bridge_hypotheses` | fragment | (scope: model_test) | 115 to 117, 127, 173 to 175, 181 to 184 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.IntervalExample.example_bridge_hypotheses` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.example_comparison_fails` | fragment | (scope: model_test) | 115 to 117, 127, 173 to 175, 181 to 184 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.IntervalExample.example_comparison_fails` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.example_global_conclusion` | fragment | (scope: model_test) | 117, 173 to 175 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_conclusion` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.example_label_conclusion` | fragment | (scope: model_test) | 173, 174, 181, 183 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.LabelExample.example_label_conclusion` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.example_orbit_enlarges` | fragment | (scope: model_test) | 154 to 157, 173 to 177, 181 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.OrbitExample.example_orbit_enlarges` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.example_union_matters` | fragment | (scope: model_test) | 115 to 117, 127, 173 to 175, 181 to 184 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.IntervalExample.example_union_matters` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.logVolume` | fragment |  | 115 to 117, 127, 173 to 175, 181 to 184 | STATEMENT_FORMALIZED | NOT_EXTRACTED | `IUT.PaperIII.Corollary312.logVolume` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.logVolume_orbitImage_le` | fragment | (scope: abstract interface, not the papers' objects) | 154 to 157, 173 to 177, 181 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.IndeterminacyOrbit.logVolume_orbitImage_le` |  |
@@ -752,6 +763,7 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;`IUT3.Cor3_12.StepVII` | part |  | 179 to 180 | EXTRACTED | BLOCKED_BY_MISSING_JUSTIFICATION |  | yes |
 | &nbsp;&nbsp;`IUT3.Cor3_12.StepVIII` | part |  | 180 | EXTRACTED | BLOCKED_BY_MISSING_JUSTIFICATION |  | yes |
 | &nbsp;&nbsp;`IUT3.Cor3_12.StepX` | part |  | 180 to 181 | EXTRACTED | BLOCKED_BY_MISSING_JUSTIFICATION |  | yes |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepX.frag.example_not_equivariant` | fragment | (scope: model_test) | 181 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.OrbitExample.example_not_equivariant` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepX.frag.logVolume_orbitImage_eq` | fragment | (scope: abstract interface, not the papers' objects) | 181 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.IndeterminacyOrbit.logVolume_orbitImage_eq` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepX.frag.smul_hull_orbitUnion` | fragment | (scope: abstract interface, not the papers' objects) | 181 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.IndeterminacyOrbit.smul_hull_orbitUnion` |  |
 | &nbsp;&nbsp;`IUT3.Cor3_12.StepXI` | part |  | 181 to 185 | EXTRACTED | EXTRACTED |  | yes |
@@ -1373,6 +1385,9 @@ Results and claims of papers other than IUT I to IV, with the Lean fragments tha
 | &nbsp;&nbsp;`ZENGHULL.Thm5_1.frag.lemma4_1_two` | fragment |  | section 4 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Audit.TensorOrderIndex.tOrdIdx_discr_pi` |  |
 | &nbsp;&nbsp;`ZENGHULL.Thm5_1.frag.lemma4_2_two` | fragment |  | section 4 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Audit.TensorOrderIndex.tOrdIdx_discr_tensor` |  |
 | &nbsp;&nbsp;`ZENGHULL.Thm5_1.frag.locdisc_index_general` | fragment |  | section 14.2 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.locDisc_index_general` |  |
+| &nbsp;&nbsp;`ZENGHULL.Thm5_1.frag.locdisccs_cross_check` | fragment |  | section 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.locDiscCs_cross_check` |  |
+| &nbsp;&nbsp;`ZENGHULL.Thm5_1.frag.locdisccs_split` | fragment |  | section 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.locDiscCs_split` |  |
+| &nbsp;&nbsp;`ZENGHULL.Thm5_1.frag.locdisccs_splitting` | fragment |  | section 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.locDiscCsMap_bijective` |  |
 | &nbsp;&nbsp;`ZENGHULL.Thm5_1.frag.locdisccu_exact_index` | fragment |  | section 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.locDiscCu_index` |  |
 | &nbsp;&nbsp;`ZENGHULL.Thm5_1.frag.locdisccu_norm_discr` | fragment |  | section 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.locDiscCu_normDiscr_valuation` |  |
 | &nbsp;&nbsp;`ZENGHULL.Thm5_1.frag.locdiscex_galois_formula_fails` | fragment |  | section 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.locDiscEx_index_sq_ne` |  |

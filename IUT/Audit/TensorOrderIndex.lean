@@ -6,8 +6,9 @@ import IUT.PaperIV.LocalFields.TensorIndex
 
 Source: C. Zeng, "An Integral-Structure Inflation in the Hull Operation of IUT Corollary 3.12",
 hexagon 2610.00646, version 1, Theorem 5.1 (section 5), Lemmas 4.1 and 4.2, identity (0.1),
-sections 8.4 and 10. The paper was read from its TeX source and is cited by section and
-theorem number; it has no page render here. IUT IV, Proposition 1.1 (pages 9 and 10),
+sections 8.4 and 10. The paper was read from its TeX source and is cited by the section and
+theorem numbers of version 1; section 10 is section 12 in version 2. It has no page render
+here. IUT IV, Proposition 1.1 (pages 9 and 10),
 Proposition 1.4 (i) (page 13), the proof of Proposition 1.4 (iii) (page 14) and Remark 1.7.1
 (pages 17 and 18); IUT III, Remark 3.1.1 (ii) (pages 94 and 95) and Proposition 3.9 (i), (ii)
 (pages 115 and 116). All of these IUT pages were checked against page renders.
@@ -34,7 +35,8 @@ discriminants of the trace form. Throughout, `|𝔡_K|` of the paper is read as
   degree `d`, `[(R_E)^∼ : R_E]² = (‖disc b‖⁻¹)^d = p ^ {v d}`.
 * `tOrdIdx_muLog_galois`, `tOrdIdx_muLog_galois_valuation`: with the normalization of IUT IV
   Proposition 1.4 (i), page 13, `μ^log(R_E) = log ‖disc b‖ / (2 d) = −(1/2) (v/d) log p`.
-* `tOrdIdx_sum_two_pow`: equation (closed) of section 10.2 of the paper,
+* `tOrdIdx_sum_two_pow`: equation (closed) of section 10.2 of the paper (version 1; section
+  12.2 in version 2),
   `∑_{j ≤ J} j 2^j = (J − 1) 2^{J+1} + 2`, as printed.
 * Model tests (real arithmetic, not statements of either paper): the raw exponent
   `(j/2) d^j v` of `n = j + 1` factors and its sum, which is of order `J d^J`
@@ -735,7 +737,7 @@ theorem tOrdIdx_muLog_galois_valuation [IsGalois ℚ_[p] K]
 
 end Library
 
-/-! ## The arithmetic of sections 8.4 and 10 of the paper (model tests) -/
+/-! ## The arithmetic of sections 8.4 and 10 (12 in version 2) of the paper (model tests) -/
 
 section Growth
 
@@ -786,7 +788,8 @@ theorem tOrdIdx_normAvg_eq (d v : ℝ) {J : ℕ} (hJ : J ≠ 0) :
   have : (J : ℝ) ≠ 0 := by exact_mod_cast hJ
   field_simp
 
-/-- **The closed form of section 10.2 of the paper, `d = 2`**:
+/-- **The closed form of section 10.2 of the paper (version 1; section 12.2 in version 2),
+`d = 2`**:
 `∑_{j=1}^{J} j 2^j = (J − 1) 2^{J+1} + 2`. -/
 theorem tOrdIdx_sum_two_pow (J : ℕ) :
     ∑ j ∈ Finset.Icc 1 J, (j : ℤ) * 2 ^ j = ((J : ℤ) - 1) * 2 ^ (J + 1) + 2 := by
@@ -805,7 +808,8 @@ theorem tOrdIdx_normExp_eq_half (d v : ℝ) (j : ℕ) :
   unfold tOrdIdxNormExp
   ring
 
-/-- **The closed form of section 10.2 of the paper, any `d`**:
+/-- **The closed form of section 10.2 of the paper (version 1; section 12.2 in version 2),
+any `d`**:
 `(d − 1)² ∑_{j=1}^{J} j d^j = d ((J (d − 1) − 1) d^J + 1)`. -/
 theorem tOrdIdx_sum_pow_closed (d : ℝ) (J : ℕ) :
     (d - 1) ^ 2 * ∑ j ∈ Finset.Icc 1 J, (j : ℝ) * d ^ j =

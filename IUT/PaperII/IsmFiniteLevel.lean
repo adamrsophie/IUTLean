@@ -79,11 +79,30 @@ imposes none.
   The compactness of the level groups and the passage to the inverse limit over all finite
   levels are not formalized either.
 * No statement here says that `candH` lies in the image of `Ism`. Items 4 and 5 are statements
-  about coordinate models, not about the fields; whether `candH` extends to every finite level
-  is open, and nothing here says whether it is an allowed action.
-* A statement about an action or a region is not a statement about IUT until the action is shown
-  to be one the papers allow and the region one the papers produce. Nothing here concerns
-  Corollary 3.12.
+  about coordinate models, not about the fields, and the levels treated here do not exclude
+  `candH`. `IUT.PaperII.IsmWildLevel` treats a level that does, under the readings of this
+  file with base `ℚ_5`:
+  * checked in Lean there: `ismWild_trace_image` and `ismWild_finiteLevel_trace_image` (an
+    element of a level group maps the image of each lattice under a sum over a finite set of
+    group elements into itself); `ismWild_scalar_of_preimage` (a linear endomorphism of `R^d`
+    that maps the preimage of each ideal of a family with intersection zero under every
+    surjective linear form into itself is a scalar); `ismWild_candH_not_preserve` (`candH`
+    does not map the coordinate model of an index `p` sublattice of `p O_K` into itself) and
+    `ismWild_diag_preserve_congr` (a diagonal `diag(a, b)` that does has `a ≡ b mod p`);
+  * argued on paper, not checked in Lean: the existence theorem of local class field theory,
+    by which that sublattice, for `p = 5`, is the logarithm of the unit norm group
+    `N_{L/K}(O_L^×)` of an abelian extension `L/K` of degree 5, and the identification of the
+    coordinate sets with these logarithms (`log (O_K^×) = 5 O_K` among them);
+  * the consequence, a paper argument not checked in Lean: at the abelian extension of
+    `K = ℚ_5(√2)` with norm group `5^ℤ × μ_24 × (1 + 25 O_K)`, Galois of degree 50 over `ℚ_5`,
+    `candH` is not the restriction of an element of the level group. So, under this reading of
+    page 39, the statement that `candH` extends to every finite level does not hold. This
+    concerns one reading of one definition and rests on a paper argument.
+* Three obligations stay apart: whether an action is one the papers allow (the item above
+  concerns one candidate under one reading), whether a region is one the papers produce, and
+  whether a bound concerns the hull of the union over a whole orbit. A statement about an
+  action or a region is not a statement about IUT until the first two are met. Nothing here
+  concerns Corollary 3.12.
 -/
 
 namespace IUT.PaperII.IsmFiniteLevel
@@ -597,7 +616,8 @@ theorem ramDiag_extends (a b : ℚ_[p]) (ha : ‖a‖ = 1) (hb : ‖b‖ = 1) :
 
 /-- **In the coordinate model, the candidate extends to the level `K(√5)`** (`p ≥ 5`): an
 element of the coordinate model of the level group restricts to `candH` on the coordinates
-`1, √2`. -/
+`1, √2`. This level does not exclude `candH`; `IUT.PaperII.IsmWildLevel` treats one that does
+under the readings of this file, by a paper argument not checked in Lean. -/
 theorem ramDiag_extends_candH (hp : 3 < p) :
     ∃ φ ∈ ismLevelGroup (R := ℤ_[p]) (ramAct (p := p)) (fun j => ramLattice (ramSupport j)),
       ∀ x, (φ x 0, φ x 1) = candH (x 0, x 1) := by

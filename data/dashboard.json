@@ -56,7 +56,7 @@
   }
  },
  "curated_parts_and_steps": 242,
- "curated_records": 1084,
+ "curated_records": 1096,
  "definitions_typed_in_lean": 86,
  "external": {
   "by_paper": {
@@ -66,7 +66,7 @@
    "GENELL": 26,
    "LANA": 12,
    "SS": 10,
-   "ZENGHULL": 23,
+   "ZENGHULL": 26,
    "ZHOU1": 17,
    "ZHOU2": 1
   },
@@ -79,7 +79,7 @@
  "extracted_by_reading": 629,
  "extracted_statement_with_proof_status_not_extracted": 172,
  "formalized_in_full": 12,
- "fragments": 455,
+ "fragments": 467,
  "fragments_checked_conditional": 54,
  "fragments_checked_unconditional": 202,
  "lean_declarations_claimed_but_missing": [],
@@ -131,10 +131,12 @@
   "IUT.PaperI.PolyMorphism",
   "IUT.PaperI.Temperoid",
   "IUT.PaperII.IsmFiniteLevel",
+  "IUT.PaperII.IsmWildLevel",
   "IUT.PaperII.Labels",
   "IUT.PaperIII.Corollary312.AdmissiblePlaces",
   "IUT.PaperIII.Corollary312.Comparison",
   "IUT.PaperIII.Corollary312.Indeterminacy",
+  "IUT.PaperIII.Corollary312.IsmOrbitHull",
   "IUT.PaperIII.Corollary312.LabelAverage",
   "IUT.PaperIII.Corollary312.Numerical",
   "IUT.PaperIII.Corollary312.PacketHull",
@@ -155,6 +157,7 @@
   "IUT.PaperIV.LocalFields.DifferentBound",
   "IUT.PaperIV.LocalFields.LocalDiscriminant",
   "IUT.PaperIV.LocalFields.LocalDiscriminantCubic",
+  "IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit",
   "IUT.PaperIV.LocalFields.LocalDiscriminantExample",
   "IUT.PaperIV.LocalFields.Logarithm",
   "IUT.PaperIV.LocalFields.PacketIdentifications",
@@ -208,16 +211,28 @@
   "IUT1.Ex3_5.frag.frd_partial_frobenioid_example",
   "IUT1.Prop2_2.frag.semi_graph_examples",
   "IUT2.Ex1_8.frag.ism_candidate_coordinates",
+  "IUT2.Ex1_8.frag.ism_candidate_diag_lattice",
   "IUT2.Ex1_8.frag.ism_candidate_splitting_hull",
   "IUT2.Ex1_8.frag.ism_level_restriction",
   "IUT2.Ex1_8.frag.ism_log_units_mod_torsion",
+  "IUT2.Ex1_8.frag.ism_orbit_additive_hull",
+  "IUT2.Ex1_8.frag.ism_orbit_hull_box",
+  "IUT2.Ex1_8.frag.ism_orbit_hull_logvolume",
+  "IUT2.Ex1_8.frag.ism_orbit_scalar",
+  "IUT2.Ex1_8.frag.ism_orbit_transport",
   "IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5",
+  "IUT2.Ex1_8.frag.ism_scalar_from_preimages",
+  "IUT2.Ex1_8.frag.ism_trace_test",
   "IUT2.Ex1_8.frag.ism_unramified_tower_lift",
   "IUT2.Rem2_5_1.frag.theta_series_padic_instance",
   "IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails",
   "IUT3.Cor3_12.Statement.frag.example_bridge_hypotheses",
   "IUT3.Cor3_12.Statement.frag.example_comparison_fails",
+  "IUT3.Cor3_12.Statement.frag.example_global_conclusion",
+  "IUT3.Cor3_12.Statement.frag.example_label_conclusion",
+  "IUT3.Cor3_12.Statement.frag.example_orbit_enlarges",
   "IUT3.Cor3_12.Statement.frag.example_union_matters",
+  "IUT3.Cor3_12.StepX.frag.example_not_equivariant",
   "IUT3.Cor3_12.StepXI.f.frag.example_global_not_placewise",
   "IUT3.Prop1_2.v.frag.padic_union_examples",
   "IUT3.Prop3_5.frag.padic_chain",
@@ -330,8 +345,8 @@
   "IUT4.ThmA.frag.cb_degree_one_iff_ratio_bounded",
   "IUT4.ThmA.frag.compactly_bounded_degree_one_abc"
  ],
- "model_tests": 119,
- "obligation_entries": 970,
+ "model_tests": 131,
+ "obligation_entries": 985,
  "parents_with_checked_fragments": [
   "IUT1.Ex3_3",
   "IUT2.Prop4_1",
@@ -384,7 +399,7 @@
  "proof_status": {
   "fragments": {
    "CONDITIONALLY_VERIFIED": 57,
-   "KERNEL_VERIFIED": 318,
+   "KERNEL_VERIFIED": 330,
    "NOT_EXTRACTED": 80
   },
   "full_statements": {
@@ -406,10 +421,10 @@
  },
  "proved_in_full_conditional": 0,
  "proved_in_full_unconditional": 5,
- "records_with_obligations": 664,
+ "records_with_obligations": 669,
  "statement_status": {
   "fragments": {
-   "STATEMENT_FORMALIZED": 455
+   "STATEMENT_FORMALIZED": 467
   },
   "full_statements": {
    "BLOCKED_BY_MATHLIB": 30,

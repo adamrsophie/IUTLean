@@ -14397,7 +14397,7 @@
   "lean_declaration": "IUT.Audit.TensorOrderIndexMixed.tOrdMix_cubic_sum",
   "lean_module": "IUT.Audit.TensorOrderIndexMixed",
   "covers": "A numerical model test of the index formula for one non-Galois field; no display of IUT IV.",
-  "not_covered": "The split 16 = 5 + 11 (factors K and a degree six field with v_3(disc) = 11): no explicit isomorphism K ⊗ K ≃ K × L with [L : Q_3] = 6 is formalized (the library has the idempotent identity locDiscCu_e_idem and a field with a sixth root of -3, locDiscCu_exists_sixth, of unproved degree).",
+  "not_covered": "The split 16 = 5 + 11 (factors K and a degree six field with v_3(disc) = 11) is not proved here; it is proved in IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit (locDiscCsEquiv, for a field L of degree 6 over Q_3 with w^6 = -3, K and L in one universe; locDiscCs_split; records ZENGHULL.Thm5_1.frag.locdisccs_splitting and ZENGHULL.Thm5_1.frag.locdisccs_split).",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],

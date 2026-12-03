@@ -51,7 +51,10 @@ splitting `K ⊗ K ≅ K × K(√−3)`, transport of `(R_E)^∼` to `O_K × O_{
 normalization of a product is `volBridge_padicVolIntegral_pi`), the discriminant of a block
 basis, and `v_3(disc O_{K(√−3)}) = 11` for the totally ramified
 extension `K(√−3)` of degree `6` of `ℚ_3`. Then `v_3(disc n) = 5 + 11` and
-`2 · 7 = 15 + 15 − 16`.
+`2 · 7 = 15 + 15 − 16`. The splitting and the value `11` are proved in
+`IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit`, for a field `L` of degree `6` over `ℚ_3`
+with `ϖ ^ 6 = −3` in place of `K(√−3)` (`locDiscCsEquiv`, with `K` and `L` in one universe;
+`locDiscCs_split`; `locDiscCs_cross_check`).
 -/
 
 open IUT.Audit.TensorOrderIndex IUT.Prerequisites.PadicVolume

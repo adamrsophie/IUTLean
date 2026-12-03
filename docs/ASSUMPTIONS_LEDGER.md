@@ -9,7 +9,7 @@ Page references in the entries are those of the cited curated records; the entri
 ## How the list is chosen
 
 * `formalized_parent`: the declaration that a record of a statement of the papers (not a fragment) names, when the record has the status STATEMENT_FORMALIZED or STATEMENT_REVIEWED.
-* `central_module`: the declaration of any record, when it lies in one of the modules `IUT.PaperIII.Corollary312.Comparison`, `IUT.PaperIII.Corollary312.Places`, `IUT.PaperIII.Corollary312.Numerical`, `IUT.PaperIV.Theorem1_10.Arithmetic`, `IUT.PaperIV.Theorem1_10.StepV`, `IUT.PaperIV.Theorem1_10.StepsIVtoVII`, `IUT.PaperIV.Corollary2_3`.
+* `central_module`: the declaration of any record, when it lies in one of the modules `IUT.PaperIII.Corollary312.Comparison`, `IUT.PaperIII.Corollary312.Places`, `IUT.PaperIII.Corollary312.AdmissiblePlaces`, `IUT.PaperIII.Corollary312.Numerical`, `IUT.PaperIV.Theorem1_10.Arithmetic`, `IUT.PaperIV.Theorem1_10.StepV`, `IUT.PaperIV.Theorem1_10.StepsIVtoVII`, `IUT.PaperIV.Corollary2_3`.
 * `conditional_app`: the declaration of a record with proof status CONDITIONALLY_VERIFIED, when it lies in a module `IUT.Applications.*`.
 * supporting: the other declarations named in the `lemmas` of a selected record, and every theorem, definition and structure of the modules above; listed at the end with their records, without an entry.
 
@@ -34,6 +34,7 @@ The screen column is mechanical: "same head as the conclusion" marks a hypothesi
 * [`IUT.Applications.DupuyHilado.dh_explicit_pre_result`](#l-iut-applications-dupuyhilado-dh-explicit-pre-result): Real arithmetic of the last step of Dupuy and Hilado Theorem 8.2.1; the reduced form of their version of Corollary 3.12 (hred) and the three place estimates enter as hypotheses.
 * [`IUT.Applications.DupuyHilado.dh_probSzpiro_of_intermediate`](#l-iut-applications-dupuyhilado-dh-probszpiro-of-intermediate): Real arithmetic after the first display of the proof of Dupuy and Hilado Theorem 7.12.1; the display itself (hinter), which rests on their form of Corollary 3.12, is a hypothesis.
 * [`IUT.Applications.ZhouExplicit.zhou_prop110_of_model`](#l-iut-applications-zhouexplicit-zhou-prop110-of-model): Real arithmetic of Zhou I Proposition 1.10 up to (1.11-eq7); hmodel, the numerical form of the author's version of Corollary 3.12, is a hypothesis.
+* [`IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment`](#l-iut-paperiii-corollary312-admissibleplacefamily-admconclusion-of-placewisecontainment): The bridge from places on an admissible family: placewise containment gives the conclusion for the global numbers, for every sign argument; the other hypotheses of conclusion_of_placewiseContainment are fields of the family.
 * [`IUT.PaperIII.Corollary312.ComparisonSetting.conclusion_of_containment`](#l-iut-paperiii-corollary312-comparisonsetting-conclusion-of-containment): Containment plus finiteness gives the conclusion of Corollary 3.12 for the numbers of a setting. The containment is the region form of the comparison that the proof of the corollary is about.
 * [`IUT.PaperIII.Corollary312.ComparisonSetting.logVolumeComparison_of_containment`](#l-iut-paperiii-corollary312-comparisonsetting-logvolumecomparison-of-containment): Containment implies LogVolumeComparison, by monotonicity of the log-volume.
 * [`IUT.PaperIII.Corollary312.RegionComparison.conclusion_of_containment`](#l-iut-paperiii-corollary312-regioncomparison-conclusion-of-containment): The bridge at the level of an abstract log-volume: finiteness and containment give the conclusion of Corollary 3.12 for the numbers defined from the regions.
@@ -48,6 +49,10 @@ The screen column is mechanical: "same head as the conclusion" marks a hypothesi
 
 ### Interfaces with no instance built from the objects of the papers
 
+* [`IUT.PaperIII.Corollary312.AdmissiblePlaceFamily`](#l-iut-paperiii-corollary312-admissibleplacefamily): Families over the places on which the global log-volume of page 117 is a finite sum of real numbers: a ComparisonSetting and a weight at each place with five proof fields; no field relates the q-pilot regions to the hulls.
+* [`IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false`](#l-iut-paperiii-corollary312-admissibleplacefamily-admartifact-hypothesis-false): For every admissible family the hull family satisfies the support condition, so the hypothesis of the theorem on an infinite support is false there. Its record is a model test.
+* [`IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment`](#l-iut-paperiii-corollary312-admissibleplacefamily-admconclusion-of-placewisecontainment): The bridge from places on an admissible family: placewise containment gives the conclusion for the global numbers, for every sign argument; the other hypotheses of conclusion_of_placewiseContainment are fields of the family.
+* [`IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum`](#l-iut-paperiii-corollary312-admissibleplacefamily-admthetalogvolume-eq-real-sum): On an admissible family the global Θ-side log-volume is the coercion of a finite sum of real numbers w_v · log μ_v(hull_v) over the support.
 * [`IUT.PaperIII.Corollary312.ComparisonSetting`](#l-iut-paperiii-corollary312-comparisonsetting): The measure form of the interface of Corollary 3.12: regions, hull and possible images are inputs; no field states the comparison.
 * [`IUT.PaperIII.Corollary312.ComparisonSetting.Containment`](#l-iut-paperiii-corollary312-comparisonsetting-containment): The region form of the comparison: the q-pilot region lies in the hull of the union. A definition; it is the hypothesis of the bridges below.
 * [`IUT.PaperIII.Corollary312.ComparisonSetting.LogVolumeComparison`](#l-iut-paperiii-corollary312-comparisonsetting-logvolumecomparison): The numerical form of the comparison, −\|log(q)\| ≤ −\|log(Θ)\|. A definition; it is the inequality conjunct of the conclusion of Corollary 3.12.
@@ -97,9 +102,13 @@ The screen column is mechanical: "same head as the conclusion" marks a hypothesi
 
 * [`IUT.CompactlyBounded.abc_on_arch_of_cbDegreeOne`](#l-iut-compactlybounded-abc-on-arch-of-cbdegreeone): The degree one compactly bounded statement for a subset supported at infinity only gives abc on the triples with a/c in the archimedean domain. A model test per its record.
 * [`IUT.CompactlyBounded.iutIVCor2_3ReducedForm_of_genEll`](#l-iut-compactlybounded-iutivcor2-3reducedform-of-genell): GenEll Theorem 2.1 (ii) for Σ = {2} implies the reduced form of IUT IV Corollary 2.3, by dropping a condition. A model test per its record: page 55 prints the converse.
+* [`IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false`](#l-iut-paperiii-corollary312-admissibleplacefamily-admartifact-hypothesis-false): For every admissible family the hull family satisfies the support condition, so the hypothesis of the theorem on an infinite support is false there. Its record is a model test.
+* [`IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullSupport`](#l-iut-paperiii-corollary312-admissibleplacesexample-admexindep-hullsupport): On ℕ with Lebesgue measure and q-pilot region [0, 1] at every place, the q-pilot family satisfies the support condition and every measure condition holds, but the hull family violates the support condition: the hull support field is independent of the others. A model test.
+* [`IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_fails`](#l-iut-paperiii-corollary312-admissibleplacesexample-admextwoplace-fails): An admissible family on two places with q-pilot region [0, 3/4] for which the sign condition holds and the global comparison and the conclusion fail: no field implies the conclusion. A model test.
 * [`IUT.PaperIII.Corollary312.IntervalExample.example_bridge_hypotheses`](#l-iut-paperiii-corollary312-intervalexample-example-bridge-hypotheses): In the interval model every hypothesis of the bridge holds. A model test.
 * [`IUT.PaperIII.Corollary312.IntervalExample.example_comparison_fails`](#l-iut-paperiii-corollary312-intervalexample-example-comparison-fails): In the interval model with q-pilot region [0, 3/4] every side hypothesis holds and the comparison and the conclusion fail: the side hypotheses do not imply the comparison. A model test.
 * [`IUT.PaperIII.Corollary312.IntervalExample.example_union_matters`](#l-iut-paperiii-corollary312-intervalexample-example-union-matters): In the interval model the hull of the union contains the q-pilot region while no single image does. A model test.
+* [`IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_conclusion`](#l-iut-paperiii-corollary312-twoplaceexample-example-global-conclusion): On two places with q-pilot region [0, 1/2] every hypothesis of conclusion_of_placewiseContainment holds, so the conclusion holds for the global numbers: the bridge over places is not vacuous. A model on ℝ.
 * [`IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_not_placewise`](#l-iut-paperiii-corollary312-twoplaceexample-example-global-not-placewise): On two places the global comparison holds while the placewise one fails: the placewise containment route is strictly stronger than the global inequality. A model on ℝ.
 * [`IUT.PaperIV.Theorem1_10.stepsIVProcession_stepV`](#l-iut-paperiv-theorem1-10-stepsivprocession-stepv): The averaging of Step (iv) applied to the bound of Step (v). A model test per its record.
 * [`IUT.PaperIV.Theorem1_10.stepsIV_tensor_components`](#l-iut-paperiv-theorem1-10-stepsiv-tensor-components): A tensor power of a direct sum is the direct sum over collections of tensor products. A model test per its record.
@@ -108,7 +117,7 @@ The screen column is mechanical: "same head as the conclusion" marks a hypothesi
 
 ### Declarations of the central modules that no record names
 
-103 of the 205 supporting declarations are named by no record; they are listed in the last section with "none".
+124 of the 238 supporting declarations are named by no record; they are listed in the last section with "none".
 
 ## Index
 
@@ -136,6 +145,12 @@ The screen column is mechanical: "same head as the conclusion" marks a hypothesi
 | [`IUT.PaperI.PolyMorphism`](#l-iut-paperi-polymorphism) | definition | formalized_parent | `IUT1.Sec0.PolyMorphism` |  |
 | [`IUT.PaperI.PolyMorphism.comp`](#l-iut-paperi-polymorphism-comp) | definition | formalized_parent | `IUT1.Sec0.PolyMorphismComposite` |  |
 | [`IUT.PaperI.fullPolyIso`](#l-iut-paperi-fullpolyiso) | definition | formalized_parent | `IUT1.Sec0.FullPolyIsomorphism` |  |
+| [`IUT.PaperIII.Corollary312.AdmissiblePlaceFamily`](#l-iut-paperiii-corollary312-admissibleplacefamily) | structure | central_module | `IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily` | no_paper_instance |
+| [`IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false`](#l-iut-paperiii-corollary312-admissibleplacefamily-admartifact-hypothesis-false) | theorem | central_module | `IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false` | model_test, no_paper_instance |
+| [`IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment`](#l-iut-paperiii-corollary312-admissibleplacefamily-admconclusion-of-placewisecontainment) | theorem | central_module | `IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment` | conclusion_as_hypothesis, no_paper_instance |
+| [`IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum`](#l-iut-paperiii-corollary312-admissibleplacefamily-admthetalogvolume-eq-real-sum) | theorem | central_module | `IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum` | no_paper_instance |
+| [`IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullSupport`](#l-iut-paperiii-corollary312-admissibleplacesexample-admexindep-hullsupport) | theorem | central_module | `IUT3.Prop3_9.iii.frag.admExamples` | model_test |
+| [`IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_fails`](#l-iut-paperiii-corollary312-admissibleplacesexample-admextwoplace-fails) | theorem | central_module | `IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails` | model_test |
 | [`IUT.PaperIII.Corollary312.ComparisonSetting`](#l-iut-paperiii-corollary312-comparisonsetting) | structure | central_module | `IUT3.Cor3_12.Statement.frag.ComparisonSetting` | no_paper_instance |
 | [`IUT.PaperIII.Corollary312.ComparisonSetting.Containment`](#l-iut-paperiii-corollary312-comparisonsetting-containment) | definition | central_module | `IUT3.Cor3_12.Statement.frag.Containment` | no_paper_instance |
 | [`IUT.PaperIII.Corollary312.ComparisonSetting.LogVolumeComparison`](#l-iut-paperiii-corollary312-comparisonsetting-logvolumecomparison) | definition | central_module | `IUT3.Cor3_12.Statement.frag.LogVolumeComparison` | no_paper_instance |
@@ -147,6 +162,7 @@ The screen column is mechanical: "same head as the conclusion" marks a hypothesi
 | [`IUT.PaperIII.Corollary312.IntervalExample.example_union_matters`](#l-iut-paperiii-corollary312-intervalexample-example-union-matters) | theorem | central_module | `IUT3.Cor3_12.Statement.frag.example_union_matters` | model_test |
 | [`IUT.PaperIII.Corollary312.RegionComparison`](#l-iut-paperiii-corollary312-regioncomparison) | structure | central_module | `IUT3.Cor3_12.Statement.frag.RegionComparison` | no_paper_instance |
 | [`IUT.PaperIII.Corollary312.RegionComparison.conclusion_of_containment`](#l-iut-paperiii-corollary312-regioncomparison-conclusion-of-containment) | theorem | central_module | `IUT3.Cor3_12.Statement.frag.RegionComparison_conclusion_of_containment` | conclusion_as_hypothesis, no_paper_instance |
+| [`IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_conclusion`](#l-iut-paperiii-corollary312-twoplaceexample-example-global-conclusion) | theorem | central_module | `IUT3.Cor3_12.Statement.frag.example_global_conclusion` | model_test |
 | [`IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_not_placewise`](#l-iut-paperiii-corollary312-twoplaceexample-example-global-not-placewise) | theorem | central_module | `IUT3.Cor3_12.StepXI.f.frag.example_global_not_placewise` | model_test |
 | [`IUT.PaperIII.Corollary312.conclusion_iff_constantForm`](#l-iut-paperiii-corollary312-conclusion-iff-constantform) | theorem | central_module | `IUT3.Cor3_12.Statement.frag.conclusion_iff_constantForm` | free_reals, no_paper_instance |
 | [`IUT.PaperIII.Corollary312.conclusion_of_constantForm`](#l-iut-paperiii-corollary312-conclusion-of-constantform) | theorem | central_module | `IUT3.Cor3_12.Statement.frag.conclusion_of_constantForm` | conclusion_as_hypothesis, free_reals, no_paper_instance |
@@ -1285,6 +1301,403 @@ Used by: `IUT.PaperI.isPolyIso_fullPolyIso`, `IUT.PaperI.isPolyIso_iff_subset`.
 
 Missing implication: None for the definition itself; the categories of IUT I are not formalized.
 
+<a id="l-iut-paperiii-corollary312-admissibleplacefamily"></a>
+
+### IUT.PaperIII.Corollary312.AdmissiblePlaceFamily
+
+Kind: structure. Module: `IUT.PaperIII.Corollary312.AdmissiblePlaces`, line 88. Axioms: Classical.choice, Quot.sound, propext. Rules: central_module.
+
+Records: `IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily` (STATEMENT_FORMALIZED, NOT_EXTRACTED, scope: abstract interface, not the papers' objects).
+
+Families over the places on which the global log-volume of page 117 is a finite sum of real numbers: a ComparisonSetting and a weight at each place with five proof fields; no field relates the q-pilot regions to the hulls.
+
+```lean
+IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.{u_1, u_2, u_3} (P : Type u_1) (X : P → Type u_2)
+  [(v : P) → MeasurableSpace (X v)] (ι : P → Type u_3) : Type (max (max u_1 u_2) u_3)
+```
+
+Fields:
+
+```lean
+admSettings : (v : P) → IUT.PaperIII.Corollary312.ComparisonSetting (X v) (ι v)
+admWeights : IUT.PaperIII.Corollary312.PlaceWeights P
+admQSupport : IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero (fun (v : P) => (admSettings v).μ) fun (v : P) =>
+  (admSettings v).qPilot
+admHullSupport : IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero (fun (v : P) => (admSettings v).μ) fun (v : P) =>
+  (admSettings v).hullOfUnion
+admQPos : ∀ (v : P), (admSettings v).μ (admSettings v).qPilot ≠ 0
+admHullPos : ∀ (v : P), (admSettings v).μ (admSettings v).hullOfUnion ≠ 0
+admHullFinite : ∀ (v : P), (admSettings v).μ (admSettings v).hullOfUnion ≠ ⊤
+```
+
+Hypotheses stated on the page:
+
+* (per record IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily, pages 115 to 117) the support condition of Proposition 3.9 (iii), page 117.
+
+| Hypothesis | Type | Class | Screen | Reading |
+|---|---|---|---|---|
+| `admQSupport` | `IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero (fun (v : P) => (admSettings v).μ) fun (v : P) => (admSettings v).qPilot` | page |  | support condition of page 117 for the q-pilot family |
+| `admHullSupport` | `IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero (fun (v : P) => (admSettings v).μ) fun (v : P) => (admSettings v).hullOfUnion` | claim |  | support condition of page 117 for the family of hulls of unions; per the record of conclusion_of_placewiseContainment not argued on the pages read |
+| `admQPos` | `∀ (v : P), (admSettings v).μ (admSettings v).qPilot ≠ 0` | side |  | each q-pilot region has positive measure; added, a reading of the domain 𝔐(−) of pages 115 and 116 |
+| `admHullPos` | `∀ (v : P), (admSettings v).μ (admSettings v).hullOfUnion ≠ 0` | regularity |  | each hull has positive measure, so no local term is −∞; added, a reading of the domain 𝔐(−) of pages 115 and 116 |
+| `admHullFinite` | `∀ (v : P), (admSettings v).μ (admSettings v).hullOfUnion ≠ ⊤` | claim |  | each hull has finite measure; page 175 argues finiteness from compactness |
+
+Existence and inhabitation:
+
+* `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily`: inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers. Declarations that build a term with the constructor: `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExNat`, `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace`.
+
+Objects of the papers: None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. The only terms are the model families of AdmissiblePlacesExample on intervals of ℝ.
+
+Used by: `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_iff`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admHullFinite`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admHullPos`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admHullSupport`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admPilotLogVolumes`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQLogVolume_eq_finset_sum`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQLogVolume_ne_bot`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQPos`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQSupport`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admSettings`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_finset_sum`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_ne_bot_ne_top`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admWeights`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.casesOn`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.ctorIdx`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.mk`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.mk.inj`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.mk.injEq`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.mk.noConfusion`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.mk.sizeOf_spec`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.noConfusion`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.noConfusionType`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.rec`, `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.recOn`, `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExNat`, `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace`.
+
+Missing implication: A family built from the regions of the papers: the support condition for the hulls, which per the records is not argued on the pages read, finiteness of each hull (page 175, compactness) and the construction of every region from initial Θ-data.
+
+<a id="l-iut-paperiii-corollary312-admissibleplacefamily-admartifact-hypothesis-false"></a>
+
+### IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false
+
+Kind: theorem. Module: `IUT.PaperIII.Corollary312.AdmissiblePlaces`, line 168. Axioms: Classical.choice, Quot.sound, propext. Rules: central_module.
+
+Records: `IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false` (STATEMENT_FORMALIZED, KERNEL_VERIFIED, scope: model_test).
+
+For every admissible family the hull family satisfies the support condition, so the hypothesis of the theorem on an infinite support is false there. Its record is a model test.
+
+```lean
+IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false.{u_1, u_2, u_3} {P : Type u_1}
+  {X : P → Type u_2} [(v : P) → MeasurableSpace (X v)] {ι : P → Type u_3}
+  (A : IUT.PaperIII.Corollary312.AdmissiblePlaceFamily P X ι) :
+  ¬¬IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero (fun (v : P) => (A.admSettings v).μ) fun (v : P) =>
+        (A.admSettings v).hullOfUnion
+```
+
+Hypotheses stated on the page:
+
+* (per record IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false, pages 115 to 117) none beyond the family itself.
+
+Existence and inhabitation:
+
+* `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily`: inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers. Declarations that build a term with the constructor: `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExNat`, `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace`.
+
+Objects of the papers: None: a statement about every term of the interface.
+
+Used by: no declaration.
+
+Missing implication: Not applicable; it shows that conclusion_globalPilotLogVolumes_of_not_almostAllZero cannot be applied to an admissible family.
+
+<a id="l-iut-paperiii-corollary312-admissibleplacefamily-admconclusion-of-placewisecontainment"></a>
+
+### IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment
+
+Kind: theorem. Module: `IUT.PaperIII.Corollary312.AdmissiblePlaces`, line 192. Axioms: Classical.choice, Quot.sound, propext. Rules: central_module.
+
+Records: `IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment` (STATEMENT_FORMALIZED, CONDITIONALLY_VERIFIED, scope: abstract interface, not the papers' objects).
+
+The bridge from places on an admissible family: placewise containment gives the conclusion for the global numbers, for every sign argument; the other hypotheses of conclusion_of_placewiseContainment are fields of the family.
+
+```lean
+IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment.{u_1, u_2, u_3} {P : Type u_1}
+  {X : P → Type u_2} [(v : P) → MeasurableSpace (X v)] {ι : P → Type u_3}
+  (A : IUT.PaperIII.Corollary312.AdmissiblePlaceFamily P X ι)
+  (hcont : IUT.PaperIII.Corollary312.PlacewiseContainment A.admSettings)
+  (hneg : IUT.PaperIII.Corollary312.globalQLogVolume A.admSettings A.admWeights < 0) :
+  IUT.PaperIII.Corollary312.Conclusion (A.admPilotLogVolumes hneg)
+```
+
+Hypotheses stated on the page:
+
+* (per record IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment, pages 115 to 117, 174) |log(q)| > 0, page 174.
+
+| Hypothesis | Type | Class | Screen | Reading |
+|---|---|---|---|---|
+| `hcont` | `IUT.PaperIII.Corollary312.PlacewiseContainment A.admSettings` | conclusion_form | named proposition | PlacewiseContainment, containment at every place: stronger than the global inequality that Step (xi-f) asserts (example_global_not_placewise) |
+| `hneg` | `IUT.PaperIII.Corollary312.globalQLogVolume A.admSettings A.admWeights < 0` | side |  | the global q-side log-volume is negative, \|log(q)\| > 0 |
+
+Named propositions in the hypotheses or the conclusion, unfolded:
+
+```lean
+IUT.PaperIII.Corollary312.PlacewiseContainment.{u_1, u_2, u_3} {P : Type u_1} {X : P → Type u_2}
+  [(v : P) → MeasurableSpace (X v)] {ι : P → Type u_3}
+  (S : (v : P) → IUT.PaperIII.Corollary312.ComparisonSetting (X v) (ι v)) : Prop :=
+  fun {P : Type u_1} {X : P → Type u_2} [(v : P) → MeasurableSpace (X v)] {ι : P → Type u_3}
+    (S : (v : P) → IUT.PaperIII.Corollary312.ComparisonSetting (X v) (ι v)) =>
+  ∀ (v : P), (S v).Containment
+```
+```lean
+IUT.PaperIII.Corollary312.Conclusion (v : IUT.PaperIII.Corollary312.PilotLogVolumes) : Prop :=
+  fun (v : IUT.PaperIII.Corollary312.PilotLogVolumes) => v.negLogTheta ≠ ⊤ ∧ ↑(-v.absLogQ) ≤ v.negLogTheta
+```
+
+Existence and inhabitation:
+
+* `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily`: inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers. Declarations that build a term with the constructor: `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExNat`, `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace`.
+
+Joint satisfiability of the hypotheses: jointly satisfied by admExTwoPlace with q-pilot region [0, 1/2] at both places (admExTwoPlace_conclusion).
+
+Objects of the papers: None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. The only terms are the model families of AdmissiblePlacesExample on intervals of ℝ.
+
+Used by: `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_conclusion`.
+
+Missing implication: Placewise containment for regions of the papers, which the text does not assert: per the record, Step (xi-f), page 184, asserts only the global numerical inequality. Also a family built from the regions of the papers, with the support condition for the hulls and finiteness of each hull.
+
+<a id="l-iut-paperiii-corollary312-admissibleplacefamily-admthetalogvolume-eq-real-sum"></a>
+
+### IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum
+
+Kind: theorem. Module: `IUT.PaperIII.Corollary312.AdmissiblePlaces`, line 145. Axioms: Classical.choice, Quot.sound, propext. Rules: central_module.
+
+Records: `IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum` (STATEMENT_FORMALIZED, KERNEL_VERIFIED, scope: abstract interface, not the papers' objects).
+
+On an admissible family the global Θ-side log-volume is the coercion of a finite sum of real numbers w_v · log μ_v(hull_v) over the support.
+
+```lean
+IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum.{u_1, u_2, u_3} {P : Type u_1}
+  {X : P → Type u_2} [(v : P) → MeasurableSpace (X v)] {ι : P → Type u_3}
+  (A : IUT.PaperIII.Corollary312.AdmissiblePlaceFamily P X ι) :
+  IUT.PaperIII.Corollary312.globalThetaLogVolume A.admSettings A.admWeights =
+    ↑(∑ v ∈ Set.Finite.toFinset A.admHullSupport,
+        A.admWeights.placeWeight v * Real.log ((A.admSettings v).μ (A.admSettings v).hullOfUnion).toReal)
+```
+
+Hypotheses stated on the page:
+
+* (per record IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum, pages 115 to 117) the support condition of page 117, here a field of the family.
+
+Existence and inhabitation:
+
+* `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily`: inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers. Declarations that build a term with the constructor: `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExNat`, `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace`.
+
+Objects of the papers: None: the measures and regions at each place are inputs; the local log-volumes of Proposition 3.9 (i) are not constructed.
+
+Used by: no declaration.
+
+Missing implication: The local log-volumes of Proposition 3.9 (i) and a family built from the regions of the papers.
+
+<a id="l-iut-paperiii-corollary312-admissibleplacesexample-admexindep-hullsupport"></a>
+
+### IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullSupport
+
+Kind: theorem. Module: `IUT.PaperIII.Corollary312.AdmissiblePlaces`, line 348. Axioms: Classical.choice, Quot.sound, propext. Rules: central_module.
+
+Records: `IUT3.Prop3_9.iii.frag.admExamples` (STATEMENT_FORMALIZED, KERNEL_VERIFIED, scope: model_test).
+
+On ℕ with Lebesgue measure and q-pilot region [0, 1] at every place, the q-pilot family satisfies the support condition and every measure condition holds, but the hull family violates the support condition: the hull support field is independent of the others. A model test.
+
+```lean
+IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullSupport :
+  (IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero
+      (fun (x : ℕ) =>
+        (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting MeasureTheory.MeasureSpace.volume
+            (Set.Icc 0 1)).μ)
+      fun (x : ℕ) =>
+      (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting MeasureTheory.MeasureSpace.volume
+          (Set.Icc 0 1)).qPilot) ∧
+    (¬IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero
+          (fun (x : ℕ) =>
+            (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting MeasureTheory.MeasureSpace.volume
+                (Set.Icc 0 1)).μ)
+          fun (x : ℕ) =>
+          (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting MeasureTheory.MeasureSpace.volume
+              (Set.Icc 0 1)).hullOfUnion) ∧
+      (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting MeasureTheory.MeasureSpace.volume (Set.Icc 0 1)).μ
+            (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting MeasureTheory.MeasureSpace.volume
+                (Set.Icc 0 1)).qPilot ≠
+          0 ∧
+        (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting MeasureTheory.MeasureSpace.volume
+                  (Set.Icc 0 1)).μ
+              (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting MeasureTheory.MeasureSpace.volume
+                  (Set.Icc 0 1)).hullOfUnion ≠
+            0 ∧
+          (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting MeasureTheory.MeasureSpace.volume
+                  (Set.Icc 0 1)).μ
+              (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting MeasureTheory.MeasureSpace.volume
+                  (Set.Icc 0 1)).hullOfUnion ≠
+            ⊤
+```
+
+Hypotheses stated on the page:
+
+* (per record IUT3.Prop3_9.iii.frag.admExamples, pages 115 to 117) none: a closed statement.
+
+Existence and inhabitation:
+
+* no project structure or class in the type, so no obligation beyond the hypotheses above
+
+Objects of the papers: Not about the papers: intervals of ℝ with Lebesgue measure.
+
+Used by: no declaration.
+
+Missing implication: Not applicable; a model test shows only that the support field for the hulls does not follow from the other fields.
+
+<a id="l-iut-paperiii-corollary312-admissibleplacesexample-admextwoplace-fails"></a>
+
+### IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_fails
+
+Kind: theorem. Module: `IUT.PaperIII.Corollary312.AdmissiblePlaces`, line 275. Axioms: Classical.choice, Quot.sound, propext. Rules: central_module.
+
+Records: `IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails` (STATEMENT_FORMALIZED, KERNEL_VERIFIED, scope: model_test).
+
+An admissible family on two places with q-pilot region [0, 3/4] for which the sign condition holds and the global comparison and the conclusion fail: no field implies the conclusion. A model test.
+
+```lean
+IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_fails :
+  IUT.PaperIII.Corollary312.globalQLogVolume
+        (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace (3 / 4) (3 / 4)
+            (Mathlib.Meta.NormNum.isNNRat_lt_true
+              (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+              (Mathlib.Meta.NormNum.isNNRat_div
+                (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                  (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                  (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                  (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+              (Eq.refl Bool.true))
+            (Mathlib.Meta.NormNum.isNNRat_lt_true
+              (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+              (Mathlib.Meta.NormNum.isNNRat_div
+                (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                  (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                  (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                  (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+              (Eq.refl Bool.true))).admSettings
+        (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace (3 / 4) (3 / 4)
+            (Mathlib.Meta.NormNum.isNNRat_lt_true
+              (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+              (Mathlib.Meta.NormNum.isNNRat_div
+                (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                  (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                  (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                  (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+              (Eq.refl Bool.true))
+            (Mathlib.Meta.NormNum.isNNRat_lt_true
+              (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+              (Mathlib.Meta.NormNum.isNNRat_div
+                (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                  (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                  (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                  (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+              (Eq.refl Bool.true))).admWeights <
+      0 ∧
+    ¬IUT.PaperIII.Corollary312.GlobalLogVolumeComparison
+          (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace (3 / 4) (3 / 4)
+              (Mathlib.Meta.NormNum.isNNRat_lt_true
+                (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                (Mathlib.Meta.NormNum.isNNRat_div
+                  (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                    (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                      (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                    (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+                (Eq.refl Bool.true))
+              (Mathlib.Meta.NormNum.isNNRat_lt_true
+                (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                (Mathlib.Meta.NormNum.isNNRat_div
+                  (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                    (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                      (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                    (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+                (Eq.refl Bool.true))).admSettings
+          (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace (3 / 4) (3 / 4)
+              (Mathlib.Meta.NormNum.isNNRat_lt_true
+                (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                (Mathlib.Meta.NormNum.isNNRat_div
+                  (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                    (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                      (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                    (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+                (Eq.refl Bool.true))
+              (Mathlib.Meta.NormNum.isNNRat_lt_true
+                (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                (Mathlib.Meta.NormNum.isNNRat_div
+                  (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                    (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                      (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                    (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+                (Eq.refl Bool.true))).admWeights ∧
+      ∀
+        (hneg :
+          IUT.PaperIII.Corollary312.globalQLogVolume
+              (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace (3 / 4) (3 / 4)
+                  (Mathlib.Meta.NormNum.isNNRat_lt_true
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                    (Mathlib.Meta.NormNum.isNNRat_div
+                      (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                        (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                        (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                          (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                        (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+                    (Eq.refl Bool.true))
+                  (Mathlib.Meta.NormNum.isNNRat_lt_true
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                    (Mathlib.Meta.NormNum.isNNRat_div
+                      (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                        (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                        (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                          (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                        (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+                    (Eq.refl Bool.true))).admSettings
+              (IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace (3 / 4) (3 / 4)
+                  (Mathlib.Meta.NormNum.isNNRat_lt_true
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                    (Mathlib.Meta.NormNum.isNNRat_div
+                      (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                        (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                        (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                          (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                        (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+                    (Eq.refl Bool.true))
+                  (Mathlib.Meta.NormNum.isNNRat_lt_true
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                    (Mathlib.Meta.NormNum.isNNRat_div
+                      (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                        (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                        (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                          (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                        (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+                    (Eq.refl Bool.true))).admWeights <
+            0),
+        ¬IUT.PaperIII.Corollary312.Conclusion
+            ((IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace (3 / 4) (3 / 4)
+                  (Mathlib.Meta.NormNum.isNNRat_lt_true
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                    (Mathlib.Meta.NormNum.isNNRat_div
+                      (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                        (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                        (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                          (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                        (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+                    (Eq.refl Bool.true))
+                  (Mathlib.Meta.NormNum.isNNRat_lt_true
+                    (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                    (Mathlib.Meta.NormNum.isNNRat_div
+                      (Mathlib.Meta.NormNum.isNNRat_mul (Eq.refl HMul.hMul)
+                        (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 3)))
+                        (Mathlib.Meta.NormNum.isNNRat_inv_pos
+                          (Mathlib.Meta.NormNum.IsNat.to_isNNRat (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 4))))
+                        (Eq.refl (Nat.mul 3 1)) (Eq.refl 4)))
+                    (Eq.refl Bool.true))).admPilotLogVolumes
+              hneg)
+```
+
+Hypotheses stated on the page:
+
+* (per record IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails, pages 115 to 117, 174) none: a closed statement.
+
+Existence and inhabitation:
+
+* no project structure or class in the type, so no obligation beyond the hypotheses above
+
+Objects of the papers: Not about the papers: intervals of ℝ.
+
+Used by: no declaration.
+
+Missing implication: Not applicable; a model test shows only that no field of the family implies the conclusion.
+
 <a id="l-iut-paperiii-corollary312-comparisonsetting"></a>
 
 ### IUT.PaperIII.Corollary312.ComparisonSetting
@@ -1771,6 +2184,59 @@ Objects of the papers: None in Lean. An instance would take X to be the space in
 Used by: no declaration.
 
 Missing implication: The containment of the q-pilot region in the hull of the union of the possible images, for regions that the papers produce; per the record, the text asserts only the numerical inclusion of Step (xi-f), page 184, so even the containment is a sufficient route chosen here, not a quotation. Also finiteness of the hull (page 175, compactness) and the construction of every region from initial Θ-data and Theorem 3.11.
+
+<a id="l-iut-paperiii-corollary312-twoplaceexample-example-global-conclusion"></a>
+
+### IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_conclusion
+
+Kind: theorem. Module: `IUT.PaperIII.Corollary312.Places`, line 390. Axioms: Classical.choice, Quot.sound, propext. Rules: central_module.
+
+Records: `IUT3.Cor3_12.Statement.frag.example_global_conclusion` (STATEMENT_FORMALIZED, KERNEL_VERIFIED, scope: model_test).
+
+On two places with q-pilot region [0, 1/2] every hypothesis of conclusion_of_placewiseContainment holds, so the conclusion holds for the global numbers: the bridge over places is not vacuous. A model on ℝ.
+
+```lean
+IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_conclusion :
+  ∃ (hq0 :
+    ∀ (v : Bool),
+      (IUT.PaperIII.Corollary312.TwoPlaceExample.settings
+              (IUT.PaperIII.Corollary312.TwoPlaceExample.qPair (1 / 2) (1 / 2)) v).μ
+          (IUT.PaperIII.Corollary312.TwoPlaceExample.settings
+              (IUT.PaperIII.Corollary312.TwoPlaceExample.qPair (1 / 2) (1 / 2)) v).qPilot ≠
+        0)
+    (hneg :
+    IUT.PaperIII.Corollary312.globalQLogVolume
+        (IUT.PaperIII.Corollary312.TwoPlaceExample.settings
+          (IUT.PaperIII.Corollary312.TwoPlaceExample.qPair (1 / 2) (1 / 2)))
+        (IUT.PaperIII.Corollary312.unitPlaceWeights Bool) <
+      0)
+    (hΘ0 :
+    ∀ (v : Bool),
+      (IUT.PaperIII.Corollary312.TwoPlaceExample.settings
+              (IUT.PaperIII.Corollary312.TwoPlaceExample.qPair (1 / 2) (1 / 2)) v).μ
+          (IUT.PaperIII.Corollary312.TwoPlaceExample.settings
+              (IUT.PaperIII.Corollary312.TwoPlaceExample.qPair (1 / 2) (1 / 2)) v).hullOfUnion ≠
+        0),
+    IUT.PaperIII.Corollary312.Conclusion
+      (IUT.PaperIII.Corollary312.globalPilotLogVolumes
+        (IUT.PaperIII.Corollary312.TwoPlaceExample.settings
+          (IUT.PaperIII.Corollary312.TwoPlaceExample.qPair (1 / 2) (1 / 2)))
+        (IUT.PaperIII.Corollary312.unitPlaceWeights Bool) hq0 hneg hΘ0)
+```
+
+Hypotheses stated on the page:
+
+* (per record IUT3.Cor3_12.Statement.frag.example_global_conclusion, pages 117, 173 to 175) none: a closed statement.
+
+Existence and inhabitation:
+
+* no project structure or class in the type, so no obligation beyond the hypotheses above
+
+Objects of the papers: Not about the papers: intervals of ℝ.
+
+Used by: no declaration.
+
+Missing implication: Not applicable; a model test shows only that the interface is not vacuous.
 
 <a id="l-iut-paperiii-corollary312-twoplaceexample-example-global-not-placewise"></a>
 
@@ -3800,6 +4266,40 @@ Missing implication: That the local log-degrees have this form (Definition 1.9 (
 | `IUT.ExplicitEstimates.cor5_8_coprime` | theorem | lemma | `EXPL.Cor5_8.frag.conditional` | `h53`, `h57`, `hp`, `hpN`, `hx`, `hy`, `hz`, `hxy`, `heq` |
 | `IUT.ExplicitEstimates.max_le_mul_of_one_le_both` | theorem | lemma | `EXPL.Thm5_3.frag.abc_three_halves` | `hx`, `hy` |
 | `IUT.ExplicitEstimates.rad_natAbs_pow_triple` | theorem | lemma | `EXPL.Cor5_8.frag.conditional` | `hp` |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_iff` | theorem | lemma | `IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment` | `hneg` |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admHullFinite` | theorem | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admHullPos` | theorem | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admHullSupport` | theorem | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admPilotLogVolumes` | definition | lemma | `IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQLogVolume_eq_finset_sum` | theorem | lemma | `IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQLogVolume_ne_bot` | theorem | lemma | `IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQPos` | theorem | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQSupport` | theorem | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_finset_sum` | theorem | lemma | `IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_ne_bot_ne_top` | theorem | lemma | `IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.casesOn` | definition | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.ctorIdx` | definition | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.mk.inj` | theorem | module | none | `admQSupport`, `admHullSupport`, `admQPos`, `admHullPos`, `admHullFinite`, `admQSupport`, `admHullSupport`, `admQPos`, `admHullPos`, `admHullFinite`, `#19` |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.mk.injEq` | theorem | module | none | `admQSupport`, `admHullSupport`, `admQPos`, `admHullPos`, `admHullFinite`, `admQSupport`, `admHullSupport`, `admQPos`, `admHullPos`, `admHullFinite` |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.mk.noConfusion` | definition | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.mk.sizeOf_spec` | theorem | module | none | `admQSupport`, `admHullSupport`, `admQPos`, `admHullPos`, `admHullFinite` |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.noConfusion` | definition | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.noConfusionType` | definition | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.recOn` | definition | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullFinite` | theorem | lemma | `IUT3.Prop3_9.iii.frag.admExamples` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullPos` | theorem | lemma | `IUT3.Prop3_9.iii.frag.admExamples` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_qPos` | theorem | lemma | `IUT3.Prop3_9.iii.frag.admExamples` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_qSupport` | theorem | lemma | `IUT3.Prop3_9.iii.frag.admExamples` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExNat` | definition | lemma | `IUT3.Prop3_9.iii.frag.admExamples` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting` | definition | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting_hullOfUnion` | theorem | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace` | definition | lemma | `IUT3.Prop3_9.iii.frag.admExamples` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_conclusion` | theorem | lemma | `IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails` |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoVol` | definition | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoVol_Icc` | theorem | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoVol_half` | theorem | module | none |  |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admEx_not_support_of_ne_zero` | theorem | module | none | `h` |
+| `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admEx_support_of_zero` | theorem | module | none | `h` |
 | `IUT.PaperIII.Corollary312.ComparisonSetting.casesOn` | definition | module | none |  |
 | `IUT.PaperIII.Corollary312.ComparisonSetting.conclusion_of_logVolumeComparison` | theorem | module | none | `hq0`, `hq1`, `hΘ`, `hfin`, `hcomp` |
 | `IUT.PaperIII.Corollary312.ComparisonSetting.containment_iff_forall_hull` | theorem | lemma | `IUT3.Cor3_12.Statement.frag.Containment` |  |
@@ -3901,8 +4401,7 @@ Missing implication: That the local log-degrees have this form (Definition 1.9 (
 | `IUT.PaperIII.Corollary312.RegionComparison.unionImages` | definition | module | none |  |
 | `IUT.PaperIII.Corollary312.RegionComparison.union_mem` | theorem | module | none |  |
 | `IUT.PaperIII.Corollary312.TwoPlaceExample.almostAllZero` | theorem | module | none |  |
-| `IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_comparison_fails` | theorem | lemma | `IUT3.Cor3_12.Statement.frag.conclusion_of_placewiseContainment` |  |
-| `IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_conclusion` | theorem | lemma | `IUT3.Cor3_12.Statement.frag.conclusion_of_placewiseContainment` |  |
+| `IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_comparison_fails` | theorem | lemma | `IUT3.Cor3_12.Statement.frag.example_global_conclusion` |  |
 | `IUT.PaperIII.Corollary312.TwoPlaceExample.globalComparison_iff` | theorem | module | none | `ha` |
 | `IUT.PaperIII.Corollary312.TwoPlaceExample.globalLogVolume_bool` | theorem | module | none |  |
 | `IUT.PaperIII.Corollary312.TwoPlaceExample.globalQLogVolume_eq` | theorem | module | none |  |

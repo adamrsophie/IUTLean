@@ -8164,7 +8164,15 @@
    "IUT2.Ex1_8.frag.ism_unramified_tower_lift",
    "IUT2.Ex1_8.frag.ism_candidate_coordinates",
    "IUT2.Ex1_8.frag.ism_candidate_splitting_hull",
-   "IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5"
+   "IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5",
+   "IUT2.Ex1_8.frag.ism_trace_test",
+   "IUT2.Ex1_8.frag.ism_scalar_from_preimages",
+   "IUT2.Ex1_8.frag.ism_candidate_diag_lattice",
+   "IUT2.Ex1_8.frag.ism_orbit_transport",
+   "IUT2.Ex1_8.frag.ism_orbit_hull_box",
+   "IUT2.Ex1_8.frag.ism_orbit_hull_logvolume",
+   "IUT2.Ex1_8.frag.ism_orbit_additive_hull",
+   "IUT2.Ex1_8.frag.ism_orbit_scalar"
   ],
   "has_proof_marker": false,
   "id": "IUT2.Ex1_8",
@@ -23595,7 +23603,7 @@
    "Identity (0.1) holds in Z_p only up to a unit (a discriminant is defined up to the square of a unit); it is checked with the index read through the p-adic norm."
   ],
   "conclusion": "rho_n = |d_K|^{(n-1) d^{n-1}/2}.",
-  "content": "For K/Q_p Galois of degree d with discriminant d_K, and n >= 1: Phi identifies the n-fold tensor power of K over Q_p with a product of d^{n-1} copies of K (Lemma 2.1: Phi is an isomorphism of Q_p-algebras); P_n is the product of the rings of integers and O_n the image of the n-fold tensor power of O_K. Lemma 2.2: Phi(O_n) is contained in P_n. Lemma 3.1: for a pure tensor z, the trace of Phi(z) in the product equals the product of the traces of its factors, which is the trace of z in the tensor power. Lemma 4.1: disc(P_n) = d_K^{d^{n-1}}. Lemma 4.2: disc(O_n) = d_K^{n d^{n-1}}. Theorem 5.1: the index rho_n = [P_n : Phi(O_n)] equals |d_K|^{(n-1) d^{n-1}/2}, as an identity of positive integers. Identity (0.1): for Z_p-lattices Lambda' <= Lambda of the same rank, disc(Lambda') = [Lambda : Lambda']^2 disc(Lambda).",
+  "content": "For K/Q_p Galois of degree d with discriminant d_K, and n >= 1: Phi identifies the n-fold tensor power of K over Q_p with a product of d^{n-1} copies of K (Lemma 2.1: Phi is an isomorphism of Q_p-algebras); P_n is the product of the rings of integers and O_n the image of the n-fold tensor power of O_K. Lemma 2.2 (number of the TeX label; printed as Lemma 2.3 in version 2): Phi(O_n) is contained in P_n. Lemma 3.1: for a pure tensor z, the trace of Phi(z) in the product equals the product of the traces of its factors, which is the trace of z in the tensor power. Lemma 4.1: disc(P_n) = d_K^{d^{n-1}}. Lemma 4.2: disc(O_n) = d_K^{n d^{n-1}}. Theorem 5.1: the index rho_n = [P_n : Phi(O_n)] equals |d_K|^{(n-1) d^{n-1}/2}, as an identity of positive integers. Identity (0.1): for Z_p-lattices Lambda' <= Lambda of the same rank, disc(Lambda') = [Lambda : Lambda']^2 disc(Lambda).",
   "curated_in": "external.json",
   "definitions_required": [],
   "explicit_hypotheses": [
@@ -23621,7 +23629,10 @@
    "ZENGHULL.Thm5_1.frag.many_lemma4_2",
    "ZENGHULL.Thm5_1.frag.many_phi",
    "ZENGHULL.Thm5_1.frag.mixed_index_two",
-   "ZENGHULL.Thm5_1.frag.mixed_index_many"
+   "ZENGHULL.Thm5_1.frag.mixed_index_many",
+   "ZENGHULL.Thm5_1.frag.locdisccs_splitting",
+   "ZENGHULL.Thm5_1.frag.locdisccs_split",
+   "ZENGHULL.Thm5_1.frag.locdisccs_cross_check"
   ],
   "id": "ZENGHULL.Thm5_1",
   "implicit_hypotheses": [],
@@ -29937,7 +29948,10 @@
    "IUT3.Cor3_12.Statement.frag.RegionComparison",
    "IUT3.Cor3_12.Statement.frag.RegionComparison_conclusion_of_containment",
    "IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment",
-   "IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails"
+   "IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails",
+   "IUT3.Cor3_12.Statement.frag.example_global_conclusion",
+   "IUT3.Cor3_12.Statement.frag.example_label_conclusion",
+   "IUT3.Cor3_12.Statement.frag.example_orbit_enlarges"
   ],
   "id": "IUT3.Cor3_12.Statement",
   "implicit_hypotheses": [
@@ -30484,7 +30498,8 @@
   ],
   "fragments": [
    "IUT3.Cor3_12.StepX.frag.logVolume_orbitImage_eq",
-   "IUT3.Cor3_12.StepX.frag.smul_hull_orbitUnion"
+   "IUT3.Cor3_12.StepX.frag.smul_hull_orbitUnion",
+   "IUT3.Cor3_12.StepX.frag.example_not_equivariant"
   ],
   "id": "IUT3.Cor3_12.StepX",
   "implicit_hypotheses": [
@@ -38696,6 +38711,52 @@
  },
  {
   "ambiguities": [],
+  "conclusion": "(p, -p) in ismWildDiagLattice p and candH (p, -p) not in it; diag(a, b) preserving the set implies |a - b| <= 1/p.",
+  "content": "Coordinate model of the index p sublattice {p(a + b sqrt2) : a + b = 0 mod p} of p O_K: it contains (p, -p) and candH sends (p, -p) outside it; a diagonal map diag(a, b) with a, b in Z_p preserving it has a = b mod p.",
+  "covers": "In coordinates: the test candidate does not preserve the coordinate model of the trace lattice of one cyclic extension L/K of degree 5.",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_candidate_diag_lattice",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperII.IsmWildLevel.ismWild_candH_not_preserve",
+  "lean_module": "IUT.PaperII.IsmWildLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmWildLevel.ismWildDiagLattice",
+   "IUT.PaperII.IsmWildLevel.ismWild_diag_preserve_congr",
+   "IUT.PaperII.IsmWildLevel.ismWild_p_inv_pos",
+   "IUT.PaperII.IsmWildLevel.ismWild_sq_inv",
+   "IUT.PaperII.IsmWildLevel.ismWild_sq_inv_lt"
+  ],
+  "not_covered": "That ismWildDiagLattice 5 is log N_{L/K}(O_L^x) for a class field L of K, that log(O_K^x) = 5 O_K, and that the coordinate sets are the papers' lattices, are not checked in Lean. Not checked in Lean either: under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group. Not a statement that candH is or is not an action the papers allow.",
+  "obligations": [],
+  "page_spans": [
+   [
+    2,
+    39,
+    39
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 39,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered IUT II page 39",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
   "conclusion": "Prod.fst '' (candMat '' (candBox 1 xs candBox r)) = candBox r and the same for Prod.snd.",
   "content": "Under x (x) y -> (x y, x sigma(y)), 1 (x) h is the matrix [[3/2, -1/2], [-1/2, 3/2]] of determinant 2; for r >= 1 both coordinate projections of the image of O x rO under this matrix are the box of radius r.",
   "covers": "Coordinate model: the effect of the candidate on a two-factor tensor packet through the splitting, and the coordinate hull of one image; not a statement about the field.",
@@ -38717,7 +38778,7 @@
   ],
   "not_covered": "Whether the region is one the papers produce; the hull of the union over the whole indeterminacy orbit; any log-volume statement (not checked in Lean).",
   "obligations": [
-   "whether the candidate is an action the papers allow (not addressed)",
+   "whether the candidate is an action the papers allow (not checked in Lean; under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group: IUT2.Ex1_8.frag.ism_candidate_diag_lattice)",
    "the region is one the papers produce (not addressed)",
    "the hull is of the orbit union (not addressed)"
   ],
@@ -38890,6 +38951,330 @@
  },
  {
   "ambiguities": [],
+  "conclusion": "(Submodule.span Z_p orbitUnion : Set) = candBox (p^N) x candBox (p^N).",
+  "content": "For p > 3, the Z_p-submodule generated by the orbit union of orbBase p N is candBox (p^N) x candBox (p^N), the same set as the coordinate hull.",
+  "covers": "The additive (lattice) hull of the orbit union, in a model.",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p prime, 3 < p",
+   "N : Nat"
+  ],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_orbit_additive_hull",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.IsmOrbitHull.orbSpan_eq",
+  "lean_module": "IUT.PaperIII.Corollary312.IsmOrbitHull",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_box_add",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_box_smul_mem"
+  ],
+  "not_covered": "Whether the papers' hull is an additive hull; the identifications of the boxes.",
+  "obligations": [
+   "whether the group is an action the papers allow (not addressed; it is the coordinate restriction from one finite level)",
+   "the region R_N is one the papers produce (not addressed)",
+   "the statement concerns this coordinate model only, not Corollary 3.12"
+  ],
+  "page_spans": [
+   [
+    2,
+    39,
+    39
+   ],
+   [
+    3,
+    154,
+    154
+   ],
+   [
+    3,
+    173,
+    174
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 39,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered and checked for this record: IUT III pages 154, 173 and 174; IUT II page 39 rendered for the module IUT.PaperII.IsmFiniteLevel, whose objects are used here",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "IUT II page 39; IUT III pages 154, 173 to 174"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Prod.fst '' orbitUnion = candBox (p^N) and Prod.snd '' orbitUnion = candBox (p^N).",
+  "content": "For p > 3 and N >= 0, the IndeterminacyOrbit orbBase p N on the coordinate model of K x K with ind1 trivial, ind2 generated by the transported diag(a, b) (x) diag(c, d) with |a| = |b| = |c| = |d| = 1, and base region R_N = candBox 1 x candBox (p^N): both coordinate projections of the orbit union are candBox (p^N); the least product of boxes containing it is candBox (p^N) x candBox (p^N); the projections equal those of the single image candMat '' R_N.",
+  "covers": "The coordinate hull of the union over the whole base-level orbit, in a model (model of p^{-N} O_K x p^{-N} O_K).",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p prime, 3 < p",
+   "N : Nat"
+  ],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_orbit_hull_box",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.IsmOrbitHull.orbHull_proj",
+  "lean_module": "IUT.PaperIII.Corollary312.IsmOrbitHull",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbGen",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbBase",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbInd2_le_stabilizer",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbitUnion_subset_box",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_candMat_mem",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_candMat_image_subset",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbHull_isLeast",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbHull_proj_single",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_mem_box"
+  ],
+  "not_covered": "Identification of the boxes with O_K, p^{-N} O_K; the hull of Remark 3.9.5 (pktHull) is not applied since the factors are coordinate models, not fields; whether the group and region are the papers'. The group contains the image of candH; under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group (IUT2.Ex1_8.frag.ism_candidate_diag_lattice).",
+  "obligations": [
+   "whether the group is an action the papers allow (not addressed; it is the coordinate restriction from one finite level)",
+   "the region R_N is one the papers produce (not addressed)",
+   "the statement concerns this coordinate model only, not Corollary 3.12"
+  ],
+  "page_spans": [
+   [
+    2,
+    39,
+    39
+   ],
+   [
+    3,
+    154,
+    154
+   ],
+   [
+    3,
+    173,
+    174
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 39,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered and checked for this record: IUT III pages 154, 173 and 174; IUT II page 39 rendered for the module IUT.PaperII.IsmFiniteLevel, whose objects are used here",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "IUT II page 39; IUT III pages 154, 173 to 174"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "padicMuLog of the hull = N log p, of R_N = N log p / 2, difference N log p / 2.",
+  "content": "For every additive Haar measure on the coordinate model of K x K (Borel on each factor), padicMuLog normalized at candBox 1 x candBox 1 and divided by 4 gives N log p for candBox (p^N) x candBox (p^N) and N log p / 2 for R_N, so the inflation of the whole orbit is N log p / 2; the raw measure ratio is p^(2N).",
+  "covers": "The log-volume inflation of the hull of the whole orbit over the base region, in a model.",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p prime",
+   "N : Nat",
+   "mu an additive Haar measure"
+  ],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_orbit_hull_logvolume",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.IsmOrbitHull.orbHull_muLog",
+  "lean_module": "IUT.PaperIII.Corollary312.IsmOrbitHull",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_measure_eqs",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_smul_box",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_box_pow",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_box_eq_ball"
+  ],
+  "not_covered": "The procession normalization, the sum over places and labels, and every other step of Corollary 3.12. The group contains the image of candH; under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group (IUT2.Ex1_8.frag.ism_candidate_diag_lattice).",
+  "obligations": [
+   "whether the group is an action the papers allow (not addressed; it is the coordinate restriction from one finite level)",
+   "the region R_N is one the papers produce (not addressed)",
+   "the statement concerns this coordinate model only, not Corollary 3.12"
+  ],
+  "page_spans": [
+   [
+    2,
+    39,
+    39
+   ],
+   [
+    3,
+    154,
+    154
+   ],
+   [
+    3,
+    173,
+    174
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 39,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered and checked for this record: IUT III pages 154, 173 and 174; IUT II page 39 rendered for the module IUT.PaperII.IsmFiniteLevel, whose objects are used here",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "IUT II page 39; IUT III pages 154, 173 to 174"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "orbitUnion = R_N; IsLeast hull = R_N; padicMuLog(orbitUnion) - padicMuLog(R_N) = 0.",
+  "content": "With ind2 generated instead by the transported a (x) c, scalar multiplication by units a, c of Z_p on the two factors (multiplication by a c in coordinates), the orbit union of R_N is R_N itself, its least product-of-boxes hull is R_N, and its normalized log-volume is N log p / 2, the inflation 0.",
+  "covers": "The same computation as ism_orbit_hull_box for the scalar subgroup, in a model; the two computations are for two different groups.",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p prime",
+   "N : Nat",
+   "mu an additive Haar measure (log-volume part)"
+  ],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_orbit_scalar",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar_orbitUnion",
+  "lean_module": "IUT.PaperIII.Corollary312.IsmOrbitHull",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_scalar",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalarGen",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orb_scalar_mem_box",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar_le_stabilizer",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar_hull_isLeast",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar_muLog"
+  ],
+  "not_covered": "Which subgroup of the base-level group, if any, is the restriction of the group over all finite levels; whether either is the action the papers allow.",
+  "obligations": [
+   "whether the group is an action the papers allow (not addressed; it is the coordinate restriction from one finite level)",
+   "the region R_N is one the papers produce (not addressed)",
+   "the statement concerns this coordinate model only, not Corollary 3.12"
+  ],
+  "page_spans": [
+   [
+    2,
+    39,
+    39
+   ],
+   [
+    3,
+    154,
+    154
+   ],
+   [
+    3,
+    173,
+    174
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 39,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered and checked for this record: IUT III pages 154, 173 and 174; IUT II page 39 rendered for the module IUT.PaperII.IsmFiniteLevel, whose objects are used here",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "IUT II page 39; IUT III pages 154, 173 to 174"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "candSplit sigma (orbDiag x) (orbDiag y) = orbTensor (candSplit sigma x y).",
+  "content": "In a commutative ring with an involution sigma fixing c, d and with 2 c2 = 1, the splitting x (x) y -> (x y, x sigma(y)) turns diag(a, b) (x) diag(c, d), each factor written as y -> c2 ((a + b) y + (a - b) sigma y), into the explicit map orbTensor; in the coordinate model of K = Q_p(sqrt2) it is a pair of symmetric 2 x 2 blocks, equal to candMat for (1, 1, 1, 2) and to the exchange of the factors for (1, 1, 1, -1).",
+  "covers": "The transport of a base-level (Ind2) element through the splitting of a two-factor tensor packet, in a model.",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "sigma an involutive ring endomorphism",
+   "2 c2 = 1",
+   "sigma c = c, sigma d = d"
+  ],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_orbit_transport",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_split",
+  "lean_module": "IUT.PaperIII.Corollary312.IsmOrbitHull",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbDiag",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbDiag_coord",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_coord",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_candMat",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_swap",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_comp",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_one",
+   "IUT.PaperIII.Corollary312.IsmOrbitHull.orbEquiv"
+  ],
+  "not_covered": "That the coordinate model is K and the splitting the isomorphism of K (x) K with K x K (coordinates only); that the factors are acted on independently is a reading of page 154.",
+  "obligations": [
+   "whether the group is an action the papers allow (not addressed; it is the coordinate restriction from one finite level)",
+   "the region R_N is one the papers produce (not addressed)",
+   "the statement concerns this coordinate model only, not Corollary 3.12"
+  ],
+  "page_spans": [
+   [
+    2,
+    39,
+    39
+   ],
+   [
+    3,
+    154,
+    154
+   ],
+   [
+    3,
+    173,
+    174
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 39,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered and checked for this record: IUT III pages 154, 173 and 174; IUT II page 39 rendered for the module IUT.PaperII.IsmFiniteLevel, whose objects are used here",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "IUT II page 39; IUT III pages 154, 173 to 174"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
   "conclusion": "Existence of an element of the coordinate level group restricting to candH.",
   "content": "Coordinate model of the level E = Q_5(sqrt 2, sqrt 5) with basis 1, sqrt2, sqrt5, sqrt10, the Klein four action and the five lattices of the intermediate fields: diagonal automorphisms with unit entries lie in the level group, every diag(a, b) with unit entries extends, and diag(1, 2, 1, 2) restricts to the candidate.",
   "covers": "Coordinate model of the smallest ramified level of the extension test: a statement about the coordinate lattices, not about the field Q_5(sqrt 2, sqrt 5).",
@@ -38912,7 +39297,7 @@
    "IUT.PaperII.IsmFiniteLevel.ramDiag_mem",
    "IUT.PaperII.IsmFiniteLevel.ramDiag_extends"
   ],
-  "not_covered": "That the five coordinate lattices are log(O_F^x) of the intermediate fields, and that the level group is exactly the diagonal group (not checked in Lean).",
+  "not_covered": "That the five coordinate lattices are log(O_F^x) of the intermediate fields, and that the level group is exactly the diagonal group (not checked in Lean). This level does not exclude the candidate; under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group (IUT2.Ex1_8.frag.ism_candidate_diag_lattice).",
   "obligations": [],
   "page_spans": [
    [
@@ -38939,6 +39324,96 @@
  },
  {
   "ambiguities": [],
+  "conclusion": "f = c * id for some c in R.",
+  "content": "Over a commutative ring R with ideals I n of zero intersection, a linear endomorphism of R^d that maps the preimage of I n under every surjective linear form into itself is multiplication by a scalar; the ideals p^n Z_p have zero intersection.",
+  "covers": "The linear algebra step, stated for R^d: an automorphism of log(O_F^x) that preserves every subgroup of finite index is a scalar.",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "I : N -> Ideal R with zero intersection",
+   "f maps psi^{-1}(I n) into itself for every surjective linear form psi and every n"
+  ],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_scalar_from_preimages",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperII.IsmWildLevel.ismWild_scalar_of_preimage",
+  "lean_module": "IUT.PaperII.IsmWildLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmWildLevel.ismWild_padic_inter_eq_zero"
+  ],
+  "not_covered": "That every finite-index subgroup of log(O_F^x) is a trace image (by the existence theorem of local class field theory) is not checked in Lean.",
+  "obligations": [],
+  "page_spans": [
+   [
+    2,
+    39,
+    39
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 39,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered IUT II page 39",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "phi maps the trace image of each lattice into itself.",
+  "content": "An element of a level group (equivariant, mapping each lattice onto itself) maps the image of each lattice under x -> sum over a finite set T of group elements of g x into itself; instance for the finite level of Ism.",
+  "covers": "A consequence of equivariance and of the lattice condition of page 39 at a finite level, in the additive model. With T a set of coset representatives the trace image stands for log N_{F/k}(O_F^x); that identification is not checked in Lean.",
+  "curated_in": "iut2.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "phi in ismLevelGroup act Lambda (respectively ismFiniteLevel p k E)",
+   "T a finite set of group elements"
+  ],
+  "external_dependencies": [],
+  "id": "IUT2.Ex1_8.frag.ism_trace_test",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperII.IsmWildLevel.ismWild_trace_image",
+  "lean_module": "IUT.PaperII.IsmWildLevel",
+  "lemmas": [
+   "IUT.PaperII.IsmWildLevel.ismWild_finiteLevel_trace_image"
+  ],
+  "not_covered": "That the sum over coset representatives restricted to F is the field trace, and that its image of log(O_F^x) is log of the norm group, are not checked in Lean.",
+  "obligations": [],
+  "page_spans": [
+   [
+    2,
+    39,
+    39
+   ]
+  ],
+  "paper": 2,
+  "parent": "IUT2.Ex1_8",
+  "pdf_page": 39,
+  "pdf_page_end": 39,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Multiradial Mono-theta Environments",
+  "source": {
+   "pages_read": "rendered IUT II page 39",
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
   "conclusion": "Existence of a unit with the stated image.",
   "content": "Group-ring part of the unramified tower test: for an odd prime p and every even n != 0, (3 - sigma)/2 in Z_p[Z/2] is the image of a unit of Z_p[Z/n] under the map induced by reduction Z/n -> Z/2; the unit is 1 + e with e = m^{-1} sum (-1)^j [j] carried in by j -> p^a j, n = p^a m, p not dividing m.",
   "covers": "A statement about group rings: the element (3 - sigma)/2 of Z_p[Z/2], which is the test candidate a + b sqrt2 -> a + 2b sqrt2 written in the group ring, lifts to a unit of Z_p[Z/n] for every even n != 0. That the level group of an unramified level is the unit group of Z_p[C_n] is not checked in Lean, so this is not a statement about the levels of the field.",
@@ -38960,7 +39435,7 @@
    "IUT.PaperII.IsmFiniteLevel.towerSign_comp_incl",
    "IUT.PaperII.IsmFiniteLevel.towerUnit_lift"
   ],
-  "not_covered": "Normal integral basis; identification of the unramified level group with the unit group of Z_p[C_n] and of restriction with the induced map (not checked in Lean).",
+  "not_covered": "Normal integral basis; identification of the unramified level group with the unit group of Z_p[C_n] and of restriction with the induced map (not checked in Lean). These levels do not exclude the candidate; under the reading of page 39 with base Q_5 fixed in IUT.PaperII.IsmFiniteLevel, a paper argument (not checked in Lean) gives a finite level, the abelian extension of K = Q_5(sqrt 2) with norm group 5^Z x mu_24 x (1 + 25 O_K), Galois of degree 50 over Q_5, at which candH is not the restriction of an element of the level group (IUT2.Ex1_8.frag.ism_candidate_diag_lattice).",
   "obligations": [],
   "page_spans": [
    [
@@ -48393,7 +48868,7 @@
    "IUT.PaperIV.LocalFields.volBridge_tensor_formallyUnramified",
    "IUT.PaperIV.LocalFields.packet_equiv_pi_of_unramified"
   ],
-  "not_covered": "The split 16 = 5 + 11 (factors K and a degree six field with v_3(disc) = 11): no explicit isomorphism K ⊗ K ≃ K × L with [L : Q_3] = 6 is formalized (the library has the idempotent identity locDiscCu_e_idem and a field with a sixth root of -3, locDiscCu_exists_sixth, of unproved degree).",
+  "not_covered": "The split 16 = 5 + 11 (factors K and a degree six field with v_3(disc) = 11) is not proved here; it is proved in IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit (locDiscCsEquiv, for a field L of degree 6 over Q_3 with w^6 = -3, K and L in one universe; locDiscCs_split; records ZENGHULL.Thm5_1.frag.locdisccs_splitting and ZENGHULL.Thm5_1.frag.locdisccs_split).",
   "obligations": [],
   "page_spans": [
    [
@@ -53071,6 +53546,134 @@
  },
  {
   "ambiguities": [],
+  "conclusion": "tOrdIdxIntegralBasis 3 (locDiscCsPowerBasis hL hw).basis ∧ Algebra.discr Q_3 (that basis) = -(6^6 * 3^5) ∧ its valuation = 11.",
+  "content": "For L of degree 6 over Q_3 with w^6 = -3, the power basis 1, w, ..., w^5 is an integral basis (the ring of integers is Z_3[w]) and its discriminant is (-1)^15 N(6 w^5) = -6^6 * 3^5, of 3-adic valuation 11. Computed without tOrdMix_cubic_sum, so it checks the value 11 of locdisccs_split independently.",
+  "cor3_12_dependency": "independent",
+  "covers": "An independent computation of v_3(disc L) = 11 for the second factor of the non-Galois sample. A model test for one field chosen here.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "L a field, finrank Q_3 L = 6",
+   "w in L with w^6 = -3"
+  ],
+  "external_dependencies": [],
+  "id": "ZENGHULL.Thm5_1.frag.locdisccs_cross_check",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIV.LocalFields.locDiscCs_cross_check",
+  "lean_module": "IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.locDiscCs_powerBasis_integral",
+   "IUT.PaperIV.LocalFields.locDiscCs_discr_powerBasis",
+   "IUT.PaperIV.LocalFields.locDiscCs_discr_powerBasis_valuation",
+   "IUT.PaperIV.LocalFields.locDiscCs_powerBasis_apply",
+   "IUT.PaperIV.LocalFields.locDiscCs_coeff_all"
+  ],
+  "not_covered": "Nothing about Theorem 5.1 in general or its use for Corollary 3.12.",
+  "obligations": [],
+  "paper": null,
+  "parent": "ZENGHULL.Thm5_1",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_read": "checked against the TeX source of version 1: sections 0, 2 to 5, 8 to 10, 14 and 16 and Appendix A; no page render exists. Section numbers here are those of version 1; version 2 inserts two sections, so that sections 9, 10, 14 and 16 of version 1 are sections 10, 12, 16 and 18 of version 2. No source was reread for these records: the field and the computation are chosen here.",
+   "sections_in_paper": "section 14"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "(Algebra.discr Q_3 (locDiscExBasis ...)).valuation = 5 ∧ (Algebra.discr Q_3 c).valuation = 11 ∧ their sum = 16.",
+  "content": "For K = Q_3(pi), pi^3 = 3, and L of degree 6 with w^6 = -3: v_3(disc c) = 11 for every integral basis c of L, and with the integral basis 1, pi, pi^2 of K (valuation 5) the two terms of the sum 16 of tOrdMix_cubic_sum for the decomposition K tensor K = K x L are 5 and 11. The valuation 11 also holds with no K supplied, for L in any universe.",
+  "cor3_12_dependency": "independent",
+  "covers": "The split 16 = 5 + 11 of the discriminant exponent of the normalization (R_E)^~ for the non-Galois sample with index 3^7. A model test for one field chosen here.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "K a field, finrank Q_3 K = 3, pi in K with pi^3 = 3 (for locDiscCs_split)",
+   "L a field, finrank Q_3 L = 6, w in L with w^6 = -3",
+   "c an integral basis of L (tOrdIdxIntegralBasis 3 c), any finite index type"
+  ],
+  "external_dependencies": [],
+  "id": "ZENGHULL.Thm5_1.frag.locdisccs_split",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIV.LocalFields.locDiscCs_split",
+  "lean_module": "IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.locDiscCs_discr_eleven",
+   "IUT.PaperIV.LocalFields.locDiscCs_discr_valuation",
+   "IUT.PaperIV.LocalFields.locDiscCs_sum_two",
+   "IUT.PaperIV.LocalFields.locDiscCs_integral_reindex"
+  ],
+  "not_covered": "Nothing about Theorem 5.1 in general or its use for Corollary 3.12.",
+  "obligations": [],
+  "paper": null,
+  "parent": "ZENGHULL.Thm5_1",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [
+   "IUT4.Prop1_4.frag.mixed_cubic_sum"
+  ],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_read": "checked against the TeX source of version 1: sections 0, 2 to 5, 8 to 10, 14 and 16 and Appendix A; no page render exists. Section numbers here are those of version 1; version 2 inserts two sections, so that sections 9, 10, 14 and 16 of version 1 are sections 10, 12, 16 and 18 of version 2. No source was reread for these records: the field and the computation are chosen here.",
+   "sections_in_paper": "section 14"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "locDiscCsMap_bijective: the Q_3-algebra map u ⊗ v ↦ (u v, phi_1(u) phi_2(v)) from TensorProduct Q_3 K K to K × L is bijective; locDiscCsEquiv is the resulting isomorphism (locDiscCsEquiv_apply on pure tensors); locDiscCs_exists; Irreducible (X^6 + C 3).",
+  "content": "For K = Q_3(pi), pi^3 = 3, and a field L of degree 6 over Q_3 with w^6 = -3 (K and L in one universe), the map u tensor v to (u v, phi_1(u) phi_2(v)), phi_1(pi) = -w^2, phi_2(pi) = w^2 (w^3 + 1)/2, is a Q_3-algebra isomorphism K tensor_{Q_3} K = K x L. Such an L exists (Q_3[X]/(g), g an irreducible factor of X^6 + 3, has degree exactly 6), and X^6 + 3 is irreducible over Q_3.",
+  "cor3_12_dependency": "independent",
+  "covers": "The splitting of the non-Galois sample K tensor K into K and a field of degree 6, on which the split 16 = 5 + 11 of locdisccs_split rests. A model test for one field chosen here; no statement of the paper.",
+  "curated_in": "external.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "K a field, finite-dimensional over Q_3, finrank Q_3 K = 3",
+   "pi in K with pi^3 = 3",
+   "L a field, finite-dimensional over Q_3, finrank Q_3 L = 6",
+   "w in L with w^6 = -3"
+  ],
+  "external_dependencies": [],
+  "id": "ZENGHULL.Thm5_1.frag.locdisccs_splitting",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIV.LocalFields.locDiscCsMap_bijective",
+  "lean_module": "IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.locDiscCsEquiv",
+   "IUT.PaperIV.LocalFields.locDiscCsEquiv_apply",
+   "IUT.PaperIV.LocalFields.locDiscCsMap_surjective",
+   "IUT.PaperIV.LocalFields.locDiscCsMap_tmul",
+   "IUT.PaperIV.LocalFields.locDiscCs_exists",
+   "IUT.PaperIV.LocalFields.locDiscCs_irreducible",
+   "IUT.PaperIV.LocalFields.locDiscCs_minpoly",
+   "IUT.PaperIV.LocalFields.locDiscCs_linearIndependent",
+   "IUT.PaperIV.LocalFields.locDiscCsPowerBasis"
+  ],
+  "not_covered": "Nothing about Theorem 5.1 in general or its use for Corollary 3.12. The isomorphism requires K and L in one universe.",
+  "obligations": [],
+  "paper": null,
+  "parent": "ZENGHULL.Thm5_1",
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": null,
+  "section_title": null,
+  "source": {
+   "pages_read": "checked against the TeX source of version 1: sections 0, 2 to 5, 8 to 10, 14 and 16 and Appendix A; no page render exists. Section numbers here are those of version 1; version 2 inserts two sections, so that sections 9, 10, 14 and 16 of version 1 are sections 10, 12, 16 and 18 of version 2. No source was reread for these records: the field and the computation are chosen here.",
+   "sections_in_paper": "section 14"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
   "conclusion": "relIndex (tensorIdxRing 3 K K) (tensorIdxNormRing 3 K K) = 3^7.",
   "content": "For K = Q_3(pi), pi^3 = 3, the index of R_E = O_K tensor O_K in its normalization (R_E)^~ inside K tensor_{Q_3} K is exactly 3^7. The normalization is identified as the set of z = sum c_{3i+j} pi^i tensor pi^j at which nine explicit integer linear forms (an upper triangular matrix of determinant -3^7) take values in Z_3: one inclusion through the multiplication map to K and an algebra map to a field L containing a sixth root w of -3 (pi tensor 1 to -w^2, 1 tensor pi to w^2 (w^3 + 1)/2), where integral elements have integral coordinates in 1, ..., w^5; the other through the integral elements x = (pi tensor pi^2)/3, e = (1 + x + x^2)/3 and w' = (pi tensor pi - 1 tensor pi^2)/3 (w'^7 + 3 w' = 0).",
   "covers": "Section 14 (TeX source) treats the non-Galois case, with the example Q_2(2^{1/3}). The field Q_3(3^{1/3}) is not an example of version 1 and is chosen here; version 2 of the paper lists Q(3^{1/3}) at p = 3 in its table of non-Galois samples, with 3-adic valuation 7 of the index. Covered: the exact index [(R_E)^~ : R_E] = 3^7 of the two-factor normalization for K tensor K.",
@@ -53105,7 +53708,7 @@
    "IUT.PaperIV.LocalFields.locDiscEx_coeff_le_one",
    "IUT.Prerequisites.PadicVolume.padicVolIntegral_map"
   ],
-  "not_covered": "Nothing about the general statement of Theorem 5.1 or its use for Corollary 3.12; the splitting K tensor K = K x K(sqrt(-3)) is not formalized (not needed).",
+  "not_covered": "Nothing about the general statement of Theorem 5.1 or its use for Corollary 3.12; the splitting K tensor K = K x K(sqrt(-3)) is not used here; it is proved in IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit (locDiscCsEquiv, for a field L of degree 6 over Q_3 with w^6 = -3, K and L in one universe; locDiscCs_split; records ZENGHULL.Thm5_1.frag.locdisccs_splitting and ZENGHULL.Thm5_1.frag.locdisccs_split).",
   "obligations": [],
   "paper": null,
   "parent": "ZENGHULL.Thm5_1",
@@ -53149,7 +53752,7 @@
    "IUT.PaperIV.LocalFields.locDisc_exists_normBasis",
    "IUT.PaperIV.LocalFields.locDiscEx_three_valuation"
   ],
-  "not_covered": "The decomposition 16 = 5 + 11 into the two field factors (splitting K tensor K = K x K(sqrt(-3)), v_3(disc O_{K(sqrt(-3))}) = 11) is not formalized.",
+  "not_covered": "The decomposition 16 = 5 + 11 into the two field factors (splitting K tensor K = K x K(sqrt(-3)), v_3(disc O_{K(sqrt(-3))}) = 11) is not proved here; it is proved in IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit (locDiscCsEquiv, for a field L of degree 6 over Q_3 with w^6 = -3, K and L in one universe; locDiscCs_split; records ZENGHULL.Thm5_1.frag.locdisccs_splitting and ZENGHULL.Thm5_1.frag.locdisccs_split).",
   "obligations": [],
   "paper": null,
   "parent": "ZENGHULL.Thm5_1",
@@ -53306,8 +53909,8 @@
  {
   "ambiguities": [],
   "conclusion": "padicVolIntegral p (tOrdManyPhi p s K z g).",
-  "content": "Lemma 2.2: for z in R_I (tdManyIntegers), every component Phi(z)_g is integral over Z_p, that is, Phi(R_I) lies in the product of the O_K.",
-  "covers": "Section 2, Lemma 2.2 (TeX source): \"Phi(O_n) subset P_n.\"",
+  "content": "Lemma 2.2 (number of the TeX label; printed as Lemma 2.3 in version 2): for z in R_I (tdManyIntegers), every component Phi(z)_g is integral over Z_p, that is, Phi(R_I) lies in the product of the O_K.",
+  "covers": "Section 2, Lemma 2.2 (TeX source of version 1; printed as Lemma 2.3 in version 2): \"Phi(O_n) subset P_n.\"",
   "curated_in": "external.json",
   "definitions_required": [
    "IUT.Audit.TensorOrderIndexMany.tOrdManyPhi"
@@ -56050,9 +56653,7 @@
    "IUT.PaperIII.Corollary312.finite_nonzeroLabel",
    "IUT.PaperIII.Corollary312.labelAverage",
    "IUT.PaperIII.Corollary312.labelAverage_eq_average",
-   "IUT.PaperIII.Corollary312.labelAverage_const",
-   "IUT.PaperIII.Corollary312.LabelExample.example_label_conclusion",
-   "IUT.PaperIII.Corollary312.LabelExample.example_label_conclusion_fails"
+   "IUT.PaperIII.Corollary312.labelAverage_const"
   ],
   "not_covered": "How the label 0 component of a family indexed by |F_l| enters; page 183's normalization 'with respect to j in |F_l|' (no factor displayed); the construction of the regions; the comparison.",
   "obligations": [
@@ -56124,9 +56725,7 @@
    "IUT.PaperIII.Corollary312.GlobalLogVolumeComparison",
    "IUT.PaperIII.Corollary312.globalLogVolumeComparison_of_placewiseContainment",
    "IUT.PaperIII.Corollary312.globalPilotLogVolumes",
-   "IUT.PaperIII.Corollary312.conclusion_globalPilotLogVolumes_iff",
-   "IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_conclusion",
-   "IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_comparison_fails"
+   "IUT.PaperIII.Corollary312.conclusion_globalPilotLogVolumes_iff"
   ],
   "not_covered": "The construction of the regions; the comparison itself; finiteness; the support condition for the hulls; labels and indeterminacies.",
   "obligations": [
@@ -56447,6 +57046,169 @@
  },
  {
   "ambiguities": [],
+  "conclusion": "The hypotheses of conclusion_of_placewiseContainment hold together in one concrete setting; without placewise containment the other hypotheses do not give the conclusion.",
+  "content": "Two places (Bool) with unit weights and the interval setting on ℝ at each place. With q-pilot region [0, 1/2] at both places every hypothesis of conclusion_of_placewiseContainment holds and the conclusion holds for the global numbers. With q-pilot region [0, 3/4] at both places the positive measures, the finite hulls, the support condition and the negative global q-side log-volume hold, but the global comparison and the conclusion fail (example_global_comparison_fails).",
+  "covers": "Nonvacuity of the bridge over places, pages 173 and 174; no step of the pages.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "none (a closed statement about a concrete setting on ℝ)"
+  ],
+  "external_dependencies": [],
+  "id": "IUT3.Cor3_12.Statement.frag.example_global_conclusion",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_conclusion",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_comparison_fails"
+  ],
+  "not_covered": "The paper's regions and log-volumes. Counted as a model test: the q-pilot regions, the hulls and the measure are intervals of ℝ and Lebesgue measure chosen here, not regions constructed from the objects of pages 173 and 174.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    117,
+    117
+   ],
+   [
+    3,
+    173,
+    175
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Cor3_12.Statement",
+  "pdf_page": 117,
+  "pdf_page_end": 175,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 117, 173 to 175",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 117, 173 to 175"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "The hypotheses of conclusion_of_labelContainment hold together in one concrete setting for every odd l ≥ 3; without containment the other hypotheses do not give the conclusion.",
+  "content": "For odd l ≥ 3, the same interval setting on ℝ at every nonzero label. With q-pilot region [0, 1/2] at every label every hypothesis of conclusion_of_labelContainment holds and the conclusion holds for the numbers averaged with factor 1/l^*. With q-pilot region [0, 3/4] the positive finite measures, the negative averaged q-side log-volume and the finite hulls hold, but the averaged comparison and the conclusion fail (example_label_conclusion_fails).",
+  "covers": "Nonvacuity of the averaging over the labels, pages 173 and 181; no step of the pages.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "hl: l odd",
+   "h3: 3 ≤ l"
+  ],
+  "external_dependencies": [],
+  "id": "IUT3.Cor3_12.Statement.frag.example_label_conclusion",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.LabelExample.example_label_conclusion",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.LabelExample.example_label_conclusion_fails"
+  ],
+  "not_covered": "The paper's regions and log-volumes. Counted as a model test: the same intervals of ℝ and Lebesgue measure at every label are chosen here, not regions constructed from the objects of pages 173 and 181.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    173,
+    173
+   ],
+   [
+    3,
+    174,
+    174
+   ],
+   [
+    3,
+    181,
+    181
+   ],
+   [
+    3,
+    183,
+    183
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Cor3_12.Statement",
+  "pdf_page": 173,
+  "pdf_page_end": 183,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 116, 153, 154, 173, 174, 181, 183; text: pages 119, 120, 182",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 173, 174, 181, 183"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Indeterminacy can enlarge the region; the orbit setting is not vacuous in either direction; without measure preservation the possible images have different log-volumes.",
+  "content": "On ℝ with Lebesgue measure and the interval hull, with (Ind1) generated by the reflection x ↦ −x, (Ind2) trivial and base region [0, 1/8]: every possible image has volume 1/8 and the orbit union [−1/8, 1/8] has volume 1/4. With q-pilot region [0, 1/8] every hypothesis of the region-form bridge holds and the conclusion holds (example_orbit_bridge_hypotheses, example_orbit_conclusion); with q-pilot region [0, 1/2] the structural hypotheses hold and the comparison and the conclusion fail (example_orbit_comparison_fails). For (Ind1) generated by x ↦ 2x and base region [0, 1], the possible images [0, 1] and [0, 2] have different log-volumes (example_members_differ).",
+  "covers": "Nonvacuity of the orbit setting, pages 173 and 174 and Step (x), page 181; no step of the pages.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "none (a closed statement about a concrete setting on ℝ)"
+  ],
+  "external_dependencies": [],
+  "id": "IUT3.Cor3_12.Statement.frag.example_orbit_enlarges",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.OrbitExample.example_orbit_enlarges",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.OrbitExample.example_members_differ",
+   "IUT.PaperIII.Corollary312.OrbitExample.example_orbit_bridge_hypotheses",
+   "IUT.PaperIII.Corollary312.OrbitExample.example_orbit_conclusion",
+   "IUT.PaperIII.Corollary312.OrbitExample.example_orbit_comparison_fails"
+  ],
+  "not_covered": "The paper's regions, indeterminacies and log-volumes. Counted as a model test: the reflection, the scaling and the intervals of ℝ are chosen here, not the indeterminacies (Ind1), (Ind2) or regions constructed from the objects of pages 173, 174 and 181.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    154,
+    157
+   ],
+   [
+    3,
+    173,
+    177
+   ],
+   [
+    3,
+    181,
+    181
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Cor3_12.Statement",
+  "pdf_page": 154,
+  "pdf_page_end": 181,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 153, 154, 156, 157, 173 to 177, 181; text: pages 155, 178",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 154 to 157, 173 to 177, 181"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
   "conclusion": "Domination by a single image is not necessary; the hull of the union matters.",
   "content": "Same setting with q-pilot region [0, 1/2]: no single image's hull contains it, no single image satisfies the numerical comparison with its own hull, the union does not contain it, but the hull of the union does.",
   "covers": "nonvacuity of the interface for the statement, pages 173 and 174",
@@ -56575,13 +57337,6 @@
   "implicit_hypotheses": [],
   "kind": "fragment",
   "lean_declaration": "IUT.PaperIII.Corollary312.IndeterminacyOrbit.logVolume_orbitImage_le",
-  "lemmas": [
-   "IUT.PaperIII.Corollary312.OrbitExample.example_orbit_enlarges",
-   "IUT.PaperIII.Corollary312.OrbitExample.example_members_differ",
-   "IUT.PaperIII.Corollary312.OrbitExample.example_orbit_bridge_hypotheses",
-   "IUT.PaperIII.Corollary312.OrbitExample.example_orbit_conclusion",
-   "IUT.PaperIII.Corollary312.OrbitExample.example_orbit_comparison_fails"
-  ],
   "not_covered": "The paper's regions and log-volumes.",
   "obligations": [],
   "page_spans": [
@@ -56614,6 +57369,44 @@
    "pages_read": "rendered and checked: pages 153, 154, 156, 157, 173 to 177, 181; text: pages 155, 178",
    "paper": "Inter-universal Teichmuller Theory III",
    "pdf_pages": "pages 154 to 157, 173 to 177, 181"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "HullEquivariant fails for the interval hull and the subgroup generated by the transposition of 0 and 5.",
+  "content": "On ℝ with the interval hull P ↦ [inf P, sup P]: the hull is not equivariant under the subgroup of permutations of ℝ generated by the transposition of 0 and 5 (for P = [0, 1] the hull of the image contains 2 and the image of the hull does not).",
+  "covers": "Model test of the hypothesis heq of smul_hull_orbitUnion (Step (x), page 181): equivariance of a hull map is a condition, not automatic.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT3.Cor3_12.StepX.frag.example_not_equivariant",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.OrbitExample.example_not_equivariant",
+  "not_covered": "The paper's holomorphic hull and the indeterminacies (Ind1), (Ind2). Counted as a model test: the hull, the permutation and the region are chosen here on ℝ, not objects of page 181.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    181,
+    181
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Cor3_12.StepX",
+  "pdf_page": 181,
+  "pdf_page_end": 181,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: page 181",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 181"
   },
   "statement_status": "STATEMENT_FORMALIZED"
  },
@@ -56666,7 +57459,7 @@
  {
   "ambiguities": [],
   "conclusion": "The hull of the orbit union is invariant under the joint indeterminacy.",
-  "content": "If the hull map is equivariant under the joint group on its domain and the orbit union lies in the domain, the hull of the orbit union is invariant under the joint group. example_not_equivariant: the interval hull on R is not equivariant under the transposition of 0 and 5.",
+  "content": "If the hull map is equivariant under the joint group on its domain and the orbit union lies in the domain, the hull of the orbit union is invariant under the joint group.",
   "covers": "Step (x), page 181, invariance under (Ind1), (Ind2), at the level of regions.",
   "curated_in": "iut3.json",
   "definitions_required": [],
@@ -56680,8 +57473,7 @@
   "kind": "fragment",
   "lean_declaration": "IUT.PaperIII.Corollary312.IndeterminacyOrbit.smul_hull_orbitUnion",
   "lemmas": [
-   "IUT.PaperIII.Corollary312.IndeterminacyOrbit.HullEquivariant",
-   "IUT.PaperIII.Corollary312.OrbitExample.example_not_equivariant"
+   "IUT.PaperIII.Corollary312.IndeterminacyOrbit.HullEquivariant"
   ],
   "not_covered": "Equivariance of the paper's holomorphic hull under (Ind1), (Ind2) is not stated on the pages read.",
   "obligations": [

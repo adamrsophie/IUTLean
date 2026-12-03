@@ -86,8 +86,11 @@ volume bound does not give an inclusion `p^{c} · B ⊆ R` with `c = ½ (Σ_i δ
 ## Not proved
 
 * For the cubic, the split `16 = 5 + 11` (the factor `K` and a degree six factor `K(ω)` with
-  `v_3(disc K(ω)) = 11`). Missing: an explicit decomposition `K ⊗ K ≅ K × L` with `[L : ℚ_3] = 6`
-  and the discriminant of `L`. The value `16` itself is proved for every decomposition.
+  `v_3(disc K(ω)) = 11`), here; the value `16` itself is proved here for every decomposition.
+  The split is proved in `IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit`, which imports
+  this file: a decomposition `K ⊗ K ≅ K × L` with `[L : ℚ_3] = 6`, `ϖ ^ 6 = −3`
+  (`locDiscCsEquiv`, with `K` and `L` in one universe), and `v_3(disc L) = 11`
+  (`locDiscCs_split`; computed a second way by `locDiscCs_cross_check`).
 * Nothing here identifies the normalization used by the hull step of IUT III Corollary 3.12, or
   says whether an allowance of IUT IV pays for the loss `−μ^log(R)`.
 -/
