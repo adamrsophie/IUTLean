@@ -71,6 +71,7 @@ to the former for a two-element index type is not proved (the identification of
   through the spectral norm; `𝔡_i`, `e_i` are taken at a prime `P_i` of `R_i` over `p` (a
   parameter); `R_I`, `(R_I)^∼`, `log_p(R_I^×)` are `tdManyIntegers`, `packetNormalizationSet`,
   `tlsmLattice` (the tensor products over `ℤ_p` taken as their images in the packet over `ℚ_p`).
+  The logarithm tensor identification is in `IUT.PaperIV.LocalFields.LogLatticeIdentification`.
 * `λ` ranges over all real numbers; the page's `λ ∈ (1/e_{i†}) · ℤ` is a special case, and the
   page's `p^λ · (R_I)^∼` is `tlsmShift` of a family `t` with `∏_i ‖t_i‖ = p^{−λ}` (for
   `λ ∈ (1/e_i) · ℤ` one with `t_i = p^λ ∈ k_i` and `t_j = 1` otherwise).
@@ -79,7 +80,6 @@ to the former for a two-element index type is not proved (the identification of
 ## Not proved
 
 * The identification of `padicPacketMuLog` with the log-volume of [AbsTopIII], Proposition 5.7.
-* The injectivity of `⊗_{ℤ_p} log_p(R_i^×)` into the packet (the lattice is taken as its image).
 * The specialization of the `PiTensorProduct` statements to the binary `TensorProduct` ones.
 * The shift `μ^log(u · A) = μ^log(A) + μ^log(u · (R_W)^∼)` for every region `A` of positive
   finite measure (only `A = (R_W)^∼` is treated).

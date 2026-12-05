@@ -294,6 +294,7 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_candidate_splitting_hull` | fragment | (scope: model_test) | 36 to 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmFiniteLevel.candMat_hull` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_finite_level_group` | fragment |  | 36 to 39 | STATEMENT_FORMALIZED | NOT_EXTRACTED | `IUT.PaperII.IsmFiniteLevel.ismFiniteLevel` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_level_restriction` | fragment | (scope: model_test) | 36 to 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmFiniteLevel.ismFiniteLevel_image_fixedField` |  |
+| &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_log_equivariance` | fragment | (scope: model_test) | 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmNormTrace.ismTrace_log_map` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_log_units_mod_torsion` | fragment | (scope: model_test) | 36 to 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmFiniteLevel.ismLogUnit_eq_iff` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_orbit_additive_hull` | fragment | (scope: model_test) | II 39; III 154, 173 to 174 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.IsmOrbitHull.orbSpan_eq` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_orbit_hull_box` | fragment | (scope: model_test) | II 39; III 154, 173 to 174 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.IsmOrbitHull.orbHull_proj` |  |
@@ -306,7 +307,9 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_rigid_level` | fragment | (scope: model_test) | 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmRigidity.ismRigid_level_scalar` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_rigid_scalar` | fragment | (scope: model_test) | 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmRigidity.ismRigid_scalar` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_scalar_from_preimages` | fragment | (scope: model_test) | 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmWildLevel.ismWild_scalar_of_preimage` |  |
+| &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_scalar_of_unit_norms` | fragment | (scope: model_test) | 39 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperII.IsmNormTrace.ismTrace_family_scalar` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_trace_test` | fragment | (scope: model_test) | 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmWildLevel.ismWild_trace_image` |  |
+| &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_unit_norm_trace` | fragment | (scope: model_test) | 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmNormTrace.ismTrace_log_norm` |  |
 | &nbsp;&nbsp;`IUT2.Ex1_8.frag.ism_unramified_tower_lift` | fragment | (scope: model_test) | 36 to 39 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperII.IsmFiniteLevel.towerUnit_padic` |  |
 | `IUT2.Rem1_7_1` | Remark |  | 35 | EXTRACTED | EXTRACTED |  | yes |
 | `IUT2.Rem1_8_1` | Remark |  | 41 to 42 | EXTRACTED | BLOCKED_BY_EXTERNAL_THEOREM |  | yes |
@@ -531,6 +534,7 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop1_2.v.frag.nonarch_model` | fragment | (scope: normed-field model: K a normed field that is a normed Q_p-algebra (complete, and locally compact where units are used); R = closed unit ball, R^x = unit sphere, p^lambda R = closed ball of radius p^(-lambda); for finite extensions of Q_p with the spectral norm, the closed unit ball is integralClosure Z_p k_i and the least such e is Ideal.ramificationIdx (proved in IUT.PaperIV.LocalFields.Bridge, fragments IUT4.Prop1_2.frag.bridge_ring_of_integers and IUT4.Prop1_2.frag.bridge_ramification)) | 31 to 32 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.extLogShell_unitBall_subset` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop1_2.v.frag.padic_union_examples` | fragment | (scope: model_test) | 31 to 32, 36 to 37 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.padic_iUnion_nonzeroIntegers` |  |
 | &nbsp;&nbsp;`IUT3.Prop1_2.vi` | part |  | 32 | EXTRACTED | BLOCKED_BY_EXTERNAL_THEOREM |  | yes |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop1_2.vi.frag.ism_scalar_logshell_stability` | fragment | (scope: model_test) | 32 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.ismScalar_logShell_containerStable_iff` |  |
 | &nbsp;&nbsp;`IUT3.Prop1_2.vii` | part |  | 32 to 33 | EXTRACTED | BLOCKED_BY_EXTERNAL_THEOREM |  | yes |
 | &nbsp;&nbsp;`IUT3.Prop1_2.viii` | part |  | 33 | EXTRACTED | EXTRACTED |  | yes |
 | &nbsp;&nbsp;`IUT3.Prop1_2.x` | part |  | 34 | EXTRACTED | EXTRACTED |  | yes |
@@ -598,6 +602,7 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 |---|---|---|---|---|---|---|---|
 | `IUT3.Prop3_1` | Proposition | Local Holomorphic Tensor Packets | 92 to 93 | EXTRACTED | EXTRACTED |  | yes |
 | `IUT3.Rem3_1_1` | Remark |  | 93 to 97 | EXTRACTED | EXTRACTED |  | yes |
+| &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.admNFWeights` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | NOT_EXTRACTED | `IUT.PaperIII.Corollary312.admNFWeights` |  |
 | &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.wpc_product_weights` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.wPc_weight_dim` |  |
 | &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.wpkt_e_weighted` | fragment |  | 96, 97 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.wPkt_EMeasure_log` |  |
 | &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.wpkt_warning_model` | fragment | (scope: model_test) | 95 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.wPkt_warning_iff` |  |
@@ -641,6 +646,7 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | `IUT3.Rem3_8_2` | Remark |  | 114 to 115 | EXTRACTED | BLOCKED_BY_MISSING_JUSTIFICATION |  | yes |
 | `IUT3.Prop3_9` | Proposition | Log-volume for Packets and Processions | 115 to 118 | EXTRACTED | BLOCKED_BY_MISSING_JUSTIFICATION |  | yes |
 | &nbsp;&nbsp;`IUT3.Prop3_9.i` | part |  | 115 to 116 | EXTRACTED | EXTRACTED |  | yes |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.i.frag.admNFRegion_log` | fragment | (scope: model_test) | 115 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.admNFRegion_log` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.i.frag.packet_normalization` | fragment | (scope: one nonarchimedean summand, abstract vector space) | 115 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Prerequisites.PadicVolume.padicMuLog_smul` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.i.frag.pk_local_packet_normalization` | fragment | (scope: model_test) | 115, 116 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.packet_muLog_normalization` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.i.frag.region_interface` | fragment | (scope: abstract interface instance, not the papers' objects) | 115 to 116 | STATEMENT_FORMALIZED | NOT_EXTRACTED | `IUT.Prerequisites.PadicVolume.padicRegionComparison` |  |
@@ -657,6 +663,9 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.admArFamily_thetaLogVolume` | fragment | (scope: model_test) | 115 to 117 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.admArFamily_thetaLogVolume` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false` | fragment | (scope: model_test) | 115 to 117 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.admExamples` | fragment | (scope: model_test) | 115 to 117 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullSupport` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.admNFDegree_le` | fragment | (scope: model_test) | 94, 117 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.admNFDegree_le` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.admNFFamily` | fragment | (scope: model_test) | 115, 117 | STATEMENT_FORMALIZED | NOT_EXTRACTED | `IUT.PaperIII.Corollary312.admNFFamily` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.admNFFamily_theta` | fragment | (scope: model_test) | 94, 117 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.admNFFamily_theta` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum` | fragment | (scope: abstract interface, not the papers' objects) | 115 to 117 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.globalLogVolume` | fragment | (scope: abstract interface, not the papers' objects) | 117 | STATEMENT_FORMALIZED | NOT_EXTRACTED | `IUT.PaperIII.Corollary312.globalLogVolume` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.globalLogVolume_mono` | fragment | (scope: abstract interface, not the papers' objects) | 117 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.globalLogVolume_mono` |  |
@@ -712,6 +721,12 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;`IUT3.Thm3_11.i` | part |  | 153 to 155 | EXTRACTED | BLOCKED_BY_MISSING_JUSTIFICATION |  | yes |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind1` | part |  | 154 | EXTRACTED | EXTRACTED |  | yes |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2` | part |  | 154 | EXTRACTED | EXTRACTED |  | yes |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.ism_scalar_action_by_units` | fragment | (scope: model_test) | 154 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.ismScalar_action_scalar` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.ism_scalar_family_group` | fragment | (scope: model_test) | 154 | STATEMENT_FORMALIZED | NOT_EXTRACTED | `IUT.PaperIII.Corollary312.ismScalarFamilyGroup` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.ism_scalar_orbit_conjugation` | fragment | (scope: model_test) | 154 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.ismScalar_tensor_orbit` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.ism_scalar_orbit_hull` | fragment | (scope: model_test) | 154 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.ismScalar_orbitHull` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.ism_scalar_orbit_volume` | fragment | (scope: model_test) | 154 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.ismScalar_muLog_orbit` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.ism_scalar_product_action` | fragment | (scope: model_test) | 154 | STATEMENT_FORMALIZED | NOT_EXTRACTED | `IUT.PaperIII.Corollary312.ismScalarAction` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.a` | part |  | 153 | EXTRACTED | EXTRACTED |  | yes |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.b` | part |  | 153 to 154 | EXTRACTED | EXTRACTED |  | yes |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.c` | part |  | 154 | EXTRACTED | EXTRACTED |  | yes |
@@ -748,6 +763,7 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.admArFamily_conclusion` | fragment | (scope: model_test) | 115 to 117 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.admArFamily_conclusion` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment` | fragment | (scope: abstract interface, not the papers' objects) | 115 to 117, 174 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails` | fragment | (scope: model_test) | 115 to 117, 174 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_fails` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.admNFFamily_conclusion` | fragment | (scope: model_test) | 174 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.admNFFamily_conclusion` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.conclusion_iff` | fragment |  | 115 to 117, 127, 173 to 175, 181 to 184 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.ComparisonSetting.conclusion_iff` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.conclusion_iff_constantForm` | fragment |  | 174 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.conclusion_iff_constantForm` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.Statement.frag.conclusion_of_constantForm` | fragment |  | 174 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.conclusion_of_constantForm` |  |
@@ -872,6 +888,7 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;`IUT4.Prop1_2.frag.i_model` | fragment | (scope: normed-field model: K a normed field that is a normed Q_p-algebra (complete, and locally compact where units are used); R = closed unit ball, R^x = unit sphere, p^lambda R = closed ball of radius p^(-lambda); for finite extensions of Q_p with the spectral norm, the closed unit ball is integralClosure Z_p k_i and the least such e is Ideal.ramificationIdx (proved in IUT.PaperIV.LocalFields.Bridge, fragments IUT4.Prop1_2.frag.bridge_ring_of_integers and IUT4.Prop1_2.frag.bridge_ramification)) | 10 to 11 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.extLogUnit_image_bounds` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_2.frag.iii_floor` | fragment |  | 10 to 11 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.Proposition1_2.iii_floor` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_2.frag.log_hom` | fragment | (scope: base field Q_p only; finite extensions of Q_p are not treated) | 10 to 11 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Prerequisites.PadicLog.padicLogOnePlus_add_add_mul` |  |
+| &nbsp;&nbsp;`IUT4.Prop1_2.frag.log_lattice_identification` | fragment | (scope: model_test) | 10 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.logLattice_range` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_2.frag.log_series_def` | fragment | (scope: base field Q_p only; finite extensions of Q_p are not treated) | 10 to 11 | STATEMENT_FORMALIZED | NOT_EXTRACTED | `IUT.Prerequisites.PadicLog.padicLogOnePlus` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_2.frag.log_series_norm` | fragment | (scope: base field Q_p only; finite extensions of Q_p are not treated) | 10 to 11 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Prerequisites.PadicLog.padicLogOnePlus_norm_eq` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_2.frag.rpow_b_gt` | fragment |  | 10 to 11 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.Proposition1_2.rpow_b_gt` |  |

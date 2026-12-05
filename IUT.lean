@@ -44,14 +44,17 @@ import IUT.PaperI.InitialThetaData
 import IUT.PaperI.PolyMorphism
 import IUT.PaperI.Temperoid
 import IUT.PaperII.IsmFiniteLevel
+import IUT.PaperII.IsmNormTrace
 import IUT.PaperII.IsmRigidity
 import IUT.PaperII.IsmWildLevel
 import IUT.PaperII.Labels
 import IUT.PaperIII.Corollary312.AdmissiblePlaces
 import IUT.PaperIII.Corollary312.AdmissiblePlacesArithmetic
+import IUT.PaperIII.Corollary312.AdmissiblePlacesNumberField
 import IUT.PaperIII.Corollary312.Comparison
 import IUT.PaperIII.Corollary312.Indeterminacy
 import IUT.PaperIII.Corollary312.IsmOrbitHull
+import IUT.PaperIII.Corollary312.IsmScalarOrbit
 import IUT.PaperIII.Corollary312.LabelAverage
 import IUT.PaperIII.Corollary312.Numerical
 import IUT.PaperIII.Corollary312.PacketHull
@@ -76,6 +79,7 @@ import IUT.PaperIV.LocalFields.LocalDiscriminant
 import IUT.PaperIV.LocalFields.LocalDiscriminantCubic
 import IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit
 import IUT.PaperIV.LocalFields.LocalDiscriminantExample
+import IUT.PaperIV.LocalFields.LogLatticeIdentification
 import IUT.PaperIV.LocalFields.Logarithm
 import IUT.PaperIV.LocalFields.PacketIdentifications
 import IUT.PaperIV.LocalFields.PacketPrincipalVolume

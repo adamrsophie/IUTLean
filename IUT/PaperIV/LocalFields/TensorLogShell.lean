@@ -88,11 +88,13 @@ prime `P_i` of `R_i` over `p` (`tensorLogDiffOrder`); `a_i`, `b_i` are `Proposit
   proof uses `μ^log(log_p(R_I^×)) = ∑_i μ^log(log_p(R_i^×)) + μ^log(R_I)` (additivity over the
   tensor factors) and `μ^log(R_I) ≤ 0`; both are proved for two factors in
   `TensorAdditivity.lean` (`tensorAdd_muLog_logLattice`, `tensorAdd_prop1_4_iii_lattice`).
-* That `log_p(R_1^×) ⊗_{ℤ_p} log_p(R_2^×) → K₁ ⊗[ℚ_p] K₂` is injective, so that the image used
-  here is the printed tensor product. The normalization property of `(R_I)^∼` is proved for two
-  factors in `IUT.PaperIV.LocalFields.TensorIndex` (`tensorIdx_isFractionRing`).
-* More than two factors, here; Proposition 1.2 (ii) to (iv) and Proposition 1.4 (i), (iv) for any
-  finite number of factors are in `IUT.PaperIV.LocalFields.TensorLogShellMany`.
+* Comparison of the binary logarithm tensor map with the finite-family embedding in
+  `IUT.PaperIV.LocalFields.LogLatticeIdentification`. The normalization property of
+  `(R_I)^∼` is proved in `IUT.PaperIV.LocalFields.TensorIndex` (`tensorIdx_isFractionRing`).
+* More than two factors, here. Proposition 1.2 (ii) to (iv) and Proposition 1.4 (i), (iv) for any
+  finite number of factors are in `IUT.PaperIV.LocalFields.TensorLogShellMany`. In the Haar
+  log-volume model, all clauses of Proposition 1.4 (iii) for a finite nonempty family are in
+  `IUT.PaperIV.LocalFields.PacketPrincipalVolume` (`ppv_prop1_4_iii`).
 -/
 
 open MeasureTheory IUT.Prerequisites.PadicVolume

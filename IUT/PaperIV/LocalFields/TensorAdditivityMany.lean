@@ -28,8 +28,9 @@ of `⊗_{i, ℤ_p} A_i` in the packet `⊗_{i, ℚ_p} K_i` is `tamSpan` (the add
   (`tam_prop1_4_iii_first`); the inequality `𝔡_I + a_I ≥ |I|` is `padic_dI_add_aI_ge`.
 
 Readings: the tensor products over `ℤ_p` are taken as their images in the packet over `ℚ_p`
-(for the rings of integers the map is injective by `packetId_map_injective`, not used here; for
-the logarithm lattices injectivity is not proved); `μ^log` on the packet is `padicPacketMuLog`
+(the maps are injective by `packetId_map_injective` for the rings of integers and
+`logLatticeTensorMap_injective` in `IUT.PaperIV.LocalFields.LogLatticeIdentification` for
+the logarithm lattices). The packet log-volume is `padicPacketMuLog`
 normalized by `μ^log((R_I)^∼) = 0`, and on `K_i` it is `tensorAddMuLog` normalized by
 `μ^log(R_i) = 0`. The second inequality of Proposition 1.4 (iii) for `n` factors is not proved
 here; it is proved in `IUT.PaperIV.LocalFields.PacketPrincipalVolume`

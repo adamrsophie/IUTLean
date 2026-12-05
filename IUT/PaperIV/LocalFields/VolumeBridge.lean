@@ -85,8 +85,10 @@ statements take `K₁` and `K₂` in one universe.
   Proved in `TensorIndex.lean` (`tensorIdx_isFractionRing`).
 * Proposition 1.1, `p ^ (𝔡_{I*}) · (R_I)^∼ ⊆ R_I`, here; it is proved for two factors in
   `TensorDifferent.lean` and for any finite number of factors in `TensorDifferentMany.lean`.
-  Proposition 1.2 (ii) to (iv) and Proposition 1.4 (iii), (iv) are proved for two factors in
-  `TensorLogShell.lean` and `TensorAdditivity.lean`.
+  The binary results for Proposition 1.2 (ii) to (iv) and Proposition 1.4 (iii), (iv) are in
+  `TensorLogShell.lean` and `TensorAdditivity.lean`. In the Haar log-volume model, all clauses of
+  Proposition 1.4 (iii) for a finite nonempty family are proved in `PacketPrincipalVolume.lean`
+  (`ppv_prop1_4_iii`).
 * Proposition 1.4 (ii) in general here; it is proved in `UnitVolume.lean`
   (`unitVol_muLog_logUnit_eq`).
 * The weighting of `μ^log` over the factors of the decomposition, here. The additivity used on

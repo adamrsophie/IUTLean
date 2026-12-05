@@ -7,9 +7,10 @@ This file proves, for the additive model of `IUT.PaperII.IsmFiniteLevel` with ba
 every element of a compatible family over all finite levels acts by one scalar of `ℤ_p^×`,
 **under an explicit, named hypothesis**: `ismRigidClassFieldClaim`, the existence theorem of
 local class field theory in its lattice form (every open sublattice of `log (O_F^×)` is the trace
-of `log (O_E^×)` for a finite extension `E ⊇ F`). That theorem is classical and is not in
-Mathlib or in this library; it is assumed, never proved, here. The linear algebra and the lattice
-bounds are proved without it.
+of `log (O_E^×)` for a finite extension `E ⊇ F`).
+This file assumes the lattice form. The linear algebra and the lattice bounds are proved
+without it. `IUT.PaperII.IsmNormTrace` derives it from an explicit unit norm existence
+hypothesis on the finite levels, then applies the same scalar theorem.
 
 Sources. Pages read for this file:
 
@@ -88,14 +89,21 @@ itself (in coordinates: `IUT.PaperII.IsmFiniteLevel.candH_image_box` with radius
 obstruction comes from the intermediate field `L`. The hypothesis `hE` of item 5 holds for this
 `L` (with `T = Gal(L/K)`) by the same paper argument; none of this is checked in Lean.
 
+## Conditional product model
+
+`IUT.PaperIII.Corollary312.IsmScalarOrbit` applies `ismRigid_family_scalar` on each
+coordinate of a product of finite levels. Under `ismRigidClassFieldClaim`, the hull
+and its normalized log-volume are unchanged by the orbit of the modeled slot alone. The action
+preserves products of one-factor log-shells. The source transport below is still open.
+
 ## Not proved here
 
-* `ismRigidClassFieldClaim` (local class field theory, the identity `log ∘ N = Tr ∘ log`, the
-  unit norm group `N_{E/F}(O_E^×)`), and the hypothesis `hE` of item 5. Mathlib has
-  `Algebra.norm_eq_prod_automorphisms` (the norm as a product over automorphisms of a Galois
-  extension); this library has no equivariance of `extLogUnit` under field automorphisms, no
-  comparison of `extLogUnit` of a field with that of a subfield, and no unit norm group, so the
-  norm-group form of the existence theorem cannot yet be turned into the lattice form in Lean.
+* The unit form of local class field theory and the specific hypothesis `hE` of item 5 are
+  not proved. `IUT.PaperII.IsmNormTrace` proves equivariance and inclusion compatibility of
+  `extLogUnit`, the identity `log ∘ N = Tr ∘ log` on units for finite Galois extensions, and
+  `ismTrace_classField_of_norm`, which derives `ismRigidClassFieldClaim` from the named
+  `ismTraceNormClaim`. The existence of a finite level with the prescribed unit norm group
+  is still assumed, not supplied by the logarithmic identity.
 * That `log (O_F^×)` is a `ℤ_p`-module and the converse of Proposition 3.3 on the fields.
 * The identification of the additive model with `O^{×μ}(G)` (surjectivity of the logarithm on an
   algebraic closure), the inverse limit over all levels, and compactness.

@@ -1388,7 +1388,10 @@
    "IUT2.Ex1_8.frag.ism_rigid_scalar",
    "IUT2.Ex1_8.frag.ism_rigid_level",
    "IUT2.Ex1_8.frag.ism_rigid_family",
-   "IUT2.Ex1_8.frag.ism_rigid_candidate"
+   "IUT2.Ex1_8.frag.ism_rigid_candidate",
+   "IUT2.Ex1_8.frag.ism_log_equivariance",
+   "IUT2.Ex1_8.frag.ism_unit_norm_trace",
+   "IUT2.Ex1_8.frag.ism_scalar_of_unit_norms"
   ]
  },
  "IUT2.Rem1_10_2": {
@@ -7488,5 +7491,90 @@
    "IUT.PaperII.IsmRigidity.ismRigid_zmod_five_sq_ne_two"
   ],
   "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_log_equivariance": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "scope": "model_test",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39",
+   "pages_read": "page 39, checked against the rendered image"
+  },
+  "content": "The spectral-norm unit logarithm commutes with embeddings between finite extensions of Q_p, including automorphisms and intermediate-field inclusions.",
+  "explicit_hypotheses": [
+   "p prime, F and E finite-dimensional over Q_p, sigma a Q_p-algebra homomorphism F to E, and u of spectral norm one in F"
+  ],
+  "conclusion": "log_E(sigma u) = sigma(log_F u).",
+  "lean_declaration": "IUT.PaperII.IsmNormTrace.ismTrace_log_map",
+  "lean_module": "IUT.PaperII.IsmNormTrace",
+  "lemmas": [
+   "IUT.PaperII.IsmNormTrace.ismTrace_log_inclusion"
+  ],
+  "covers": "Auxiliary fact for the logarithmic finite-level model of the equivariance condition of Example 1.8 (iv). The identity is not printed on page 39.",
+  "not_covered": "Identification with the algebraic-closure quotient or its open-subgroup invariants, and the group of the paper itself.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "cor3_12_dependency": "independent"
+ },
+ "IUT2.Ex1_8.frag.ism_unit_norm_trace": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "scope": "model_test",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39",
+   "pages_read": "page 39, checked against the rendered image"
+  },
+  "content": "On finite Q_p-levels with E/F Galois, the norm of a ring-of-integers unit is a unit, the logarithm of its norm is the trace of its logarithm, and the logarithmic image of the unit norm group is the trace image of the top log lattice.",
+  "explicit_hypotheses": [
+   "p prime, F and E finite-dimensional over Q_p, a compatible tower Q_p to F to E, and E/F Galois",
+   "for the pointwise identity, u in E of spectral norm one",
+   "for the lattice image statement, the compatible Z_p-algebra structure on E"
+  ],
+  "conclusion": "log_F(N_{E/F} u) = Tr_{E/F}(log_E u), and log_F(N_{E/F}(O_E^x)) = Tr_{E/F}(log_E(O_E^x)).",
+  "lean_declaration": "IUT.PaperII.IsmNormTrace.ismTrace_log_norm",
+  "lean_module": "IUT.PaperII.IsmNormTrace",
+  "lemmas": [
+   "IUT.PaperII.IsmNormTrace.ismTrace_norm_unit",
+   "IUT.PaperII.IsmNormTrace.ismTrace_log_normGroup"
+  ],
+  "covers": "Auxiliary arithmetic for the finite-level model of Example 1.8 (iv). These norm and trace identities are not printed on page 39.",
+  "not_covered": "Non-Galois extensions in the pointwise identity, realization of open unit groups as norms, and identification of the model with the paper's group.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "cor3_12_dependency": "independent"
+ },
+ "IUT2.Ex1_8.frag.ism_scalar_of_unit_norms": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "scope": "model_test",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39",
+   "pages_read": "page 39, checked against the rendered image"
+  },
+  "content": "Unit norm existence implies the lattice realization hypothesis of IsmRigidity and gives one Z_p-unit scalar on all levels of a compatible family.",
+  "explicit_hypotheses": [
+   "p prime and an ambient field with a Q_p-algebra structure and compatible Z_p-algebra structure",
+   "ismTraceNormClaim for the finite levels in the ambient field",
+   "ismRigidFamily for the map of the ambient field"
+  ],
+  "conclusion": "There is one c in Z_p^x with Phi(x) = c x for every x in every finite level.",
+  "lean_declaration": "IUT.PaperII.IsmNormTrace.ismTrace_family_scalar",
+  "lean_module": "IUT.PaperII.IsmNormTrace",
+  "lemmas": [
+   "IUT.PaperII.IsmNormTrace.ismTrace_classField_of_norm"
+  ],
+  "covers": "Conditional consequence in the finite-level model of Example 1.8 (iv). The classification is not stated on page 39.",
+  "not_covered": "The existence theorem of local class field theory, the converse on the fields, and identification of the finite-level model with the paper's group and action.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "obligations": [
+   "ismTraceNormClaim: every open subgroup of O_F^x is a unit norm group from a finite level Galois over F inside the ambient field"
+  ],
+  "cor3_12_dependency": "independent"
  }
 }

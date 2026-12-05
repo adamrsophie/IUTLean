@@ -36,10 +36,9 @@ hence the first inequality of Proposition 1.4 (iii) for `n` factors (these three
 `IUT.PaperIV.LocalFields.TensorAdditivityMany`: `tam_muLog_logLattice`, `tam_relIndex`,
 `tam_prop1_4_iii_first`); the second inequality of Proposition 1.4 (iii) for `n` factors (proved
 in `IUT.PaperIV.LocalFields.PacketPrincipalVolume`, `ppv_prop1_4_iii_second`);
-Proposition 1.4 (ii); the
-injectivity of `⊗_{ℤ_p} log_p(R_i^×)` into the packet (the lattice is taken as its image); and the
-identification of these statements, for a two-element `I`, with the binary `tensorLog_…`
-theorems.
+Proposition 1.4 (ii) and the identification of these statements, for a two-element `I`,
+with the results of `TensorLogShell.lean`. The integral log-lattice tensor is identified with
+its packet image in `IUT.PaperIV.LocalFields.LogLatticeIdentification`.
 -/
 
 open MeasureTheory IUT.Prerequisites.PadicVolume

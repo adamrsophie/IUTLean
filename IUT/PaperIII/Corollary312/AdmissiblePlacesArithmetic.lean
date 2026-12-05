@@ -71,6 +71,10 @@ the comparison of Corollary 3.12. The instance is a model test of the interface.
 * Placewise containment for the papers' regions; here it is a hypothesis `k_p ≤ j_p` on the data
   chosen.
 * The archimedean places and a nontrivial hull.
+* For a separate model with supplied finite extensions over finitely many rational
+  primes and weights from the sums of local degrees, see
+  `AdmissiblePlacesNumberField.lean`. It does not identify these fields with actual
+  completions of a common number field.
 -/
 
 namespace IUT.PaperIII.Corollary312

@@ -255,7 +255,7 @@ def structural_errors(statements):
         where = f"{sid} ({s.get('curated_in') or 'index'})"
         for field in ("statement_status", "proof_status"):
             if s.get(field) not in STATUSES:
-                errors.append(f"{where}: {field} {s.get(field)!r} is not a status of the brief")
+                errors.append(f"{where}: {field} {s.get(field)!r} is not a recognized record status")
         parent = s.get("parent")
         if parent is not None and parent not in by_id:
             errors.append(f"{where}: parent {parent} is not a record")

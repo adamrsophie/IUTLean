@@ -65,8 +65,8 @@ identification of any loss with `c` is an obligation that the library does not m
 |---|---|---|---|
 | Change of realization | either sign (a Haar normalization moves by `−log|a|`) | none quoted | open |
 | Normalization `R_I ⊆ (R_I)^∼` | `≥ 0` on the Θ side | Prop. 1.1 (page 9), Prop. 1.4 (iii) (page 13) | exact value and a bound by half the allowance for any factors, attained for equal Galois factors; the normalization of the hull step open |
-| Hull | `≥ 0` on the Θ side | Step (v) bounds the hull by a container (pages 27, 28) | open; in a coordinate model the hull of a whole base-level orbit is computed for two groups (inflation `N log p / 2` and `0`); on the product of fields, for every region, the union over an orbit of norm-one units (for example unit scalars acting factorwise) leaves the hull unchanged |
-| Union over an orbit | `≥ 0` on the Θ side | Step (v) (page 27), Step (vi) (page 29), Step (vii) (page 30) | open; one candidate automorphism passes two finite levels in coordinate models, and under one reading of page 39 a paper argument, not checked in Lean, gives a level of degree 50 over `ℚ_5` at which it is not a restriction; checked in Lean: it is not a restriction at a field level with the required trace lattice (a hypothesis, not proved), and, with local class field theory as a named hypothesis, every element of a family over all finite levels is one unit scalar; the argument is that of Proposition 3.3 of the public draft cited in row 4; the hull of a whole orbit computed for two groups in a coordinate model; on the product of fields the hull of the union over a whole orbit of norm-one units is the hull of the region, for every region (no claim that (Ind2) acts by such units) |
+| Hull | `≥ 0` on the Θ side | Step (v) bounds the hull by a container (pages 27, 28) | open; in a coordinate model the hull of a whole base-level orbit is computed for two groups (inflation `N log p / 2` and `0`); on the product of fields, for every region, the union over an orbit of norm-one units (for example unit scalars acting factorwise) leaves the hull unchanged, including for the compatible-family model under `ismRigidClassFieldClaim` |
+| Union over an orbit | `≥ 0` on the Θ side | Step (v) (page 27), Step (vi) (page 29), Step (vii) (page 30) | open; one candidate automorphism passes two finite levels in coordinate models, and under one reading of page 39 a paper argument, not checked in Lean, gives a level of degree 50 over `ℚ_5` at which it is not a restriction; checked in Lean: it is not a restriction at a field level with the required trace lattice (a hypothesis, not proved), and, with local class field theory as a named hypothesis, every element of a family over all finite levels is one unit scalar; the argument is that of Proposition 3.3 of the public draft cited in row 4; the hull of a whole orbit computed for two groups in a coordinate model; on the product of fields the hull of the union over a whole orbit of norm-one units is the hull of the region, for every region (including tuples of compatible finite-level families under `ismRigidClassFieldClaim`, with the source action still open) |
 | Procession average | exact (an average) | (E1), (E2) (page 23), page 29 | arithmetic proved; normalization of the `q` side open |
 | Sum over places with weights | exact on finite support | Step (viii) (page 30) | open |
 
@@ -184,6 +184,8 @@ identification of any loss with `c` is an obligation that the library does not m
   same normalized log-volume (`IUT.PaperIII.Corollary312.scalHull_hull_smul`,
   `scalHull_orbitUnion`, `scalHull_muLog_orbit`). This removes the enlargement of the hull by
   the orbit under that condition; the gap from `S` to `pktHull S` stays.
+  Under `ismRigidClassFieldClaim`, `ismScalar_orbitHull` applies this result to the orbit
+  of tuples of compatible finite-level families. It does not remove the hull step itself.
 * **Allowance in IUT IV.** Step (v), pages 27 and 28: an upper bound for the log-volume of the
   holomorphic hull is obtained from the log-volume of the right-hand side of the inclusion of
   Proposition 1.4 (iii), the module `p^{⌊λ−𝔡_I−a_I⌋−b_I}·(R_I)^∼`. No separate term is
@@ -265,11 +267,11 @@ identification of any loss with `c` is an obligation that the library does not m
   Not checked in Lean: a paper argument. Under the readings of `IsmFiniteLevel.lean` with base
   `ℚ_p`, the trace test above and the existence theorem of local class field theory, applied at
   every finite level, give that an element of the group `Ism` of IUT II, page 39 acts on the lattice
-  of every finite level by one and the same scalar of `ℤ_p^×`. The same argument is stated, for the
-  standard realization through the logarithm, as Proposition 3.3 of the public draft *Template
-  Bounds and Recovery Obligations for IUT III, Corollary 3.12* by manchichi (pseudonym),
-  version 1.0, self-dated 17 November 2026; the draft leaves open whether that realization is the
-  one used in IUT III, Theorem 3.11. Page 39 names the image of the profinite integers in `ℤ_p^×` as
+  of every finite level by one and the same scalar of `ℤ_p^×`. For the realization through
+  the logarithm this is the argument of Proposition 3.3 of *Template Bounds and Recovery
+  Obligations for IUT III, Corollary 3.12* by manchichi (pseudonym), version 1.0, a public
+  draft that is not refereed, self-dated 17 November 2026. Whether that realization is
+  the one used in IUT III, Theorem 3.11, is left open in the draft. Page 39 names the image of the profinite integers in `ℤ_p^×` as
   a second example of a closed subgroup of `Ism`, and does not say whether `Ism` is larger.
 
   Checked in Lean with one named hypothesis, the existence theorem of local class field theory
@@ -277,7 +279,11 @@ identification of any loss with `c` is an obligation that the library does not m
   proved): under the readings of `IsmFiniteLevel.lean` with base `ℚ_p`, every map of an
   ambient field that agrees on every finite level with an element of its level group
   (`ismRigidFamily`) is multiplication by one `c ∈ ℤ_p^×` on every level
-  (`ismRigid_family_scalar`). Unconditional: an automorphism of a finite free `ℤ_p`-module
+  (`ismRigid_family_scalar`). `IUT.PaperII.IsmNormTrace.ismTrace_family_scalar` gives the
+  same conclusion under `ismTraceNormClaim`, unit norm existence for open subgroups of
+  `O_F^×` at the finite levels. The proof of `log ∘ N = Tr ∘ log` for finite Galois extensions and the open pullback
+  under `log` turn this hypothesis into the lattice form. Unit norm existence is still
+  assumed. Unconditional: an automorphism of a finite free `ℤ_p`-module
   preserving every open submodule is a unit scalar (`ismRigid_scalar`), and so is a
   `ℤ_p`-linear map of a finite extension of `ℚ_p` that maps `log (O^×)` onto itself and each
   of its open sublattices into itself (`ismRigid_level_scalar`). For `candH`, with a different
@@ -287,7 +293,14 @@ identification of any loss with `c` is an obligation that the library does not m
   this group on the summands of the tensor factors (the transport through IUT III,
   Proposition 1.2 (vi)) is not shown; nothing here concerns (Ind1).
   The paper argument of this rigidity statement is that of Proposition 3.3 of the draft cited
-  above; Step 3 there is the named hypothesis here, and Step 4 is replaced by lattice bounds.
+  above. The existence theorem used in Step 3 remains a named hypothesis and Step 4 is
+  replaced by lattice bounds.
+  The product model of `IsmScalarOrbit.lean` connects these two results under
+  `ismRigidClassFieldClaim`: tuples of compatible families act by coordinate unit
+  scalars, the orbit adds no enlargement to the hull, and the hull has the same
+  normalized log-volume. The modeled second slot preserves products of coordinate
+  submodules, including products of one-factor log-shells. The tensor-packet action
+  in the source is not identified with this model.
 * **Allowance in IUT IV.** Step (v), page 27: (Ind1) and (Ind2) "are taken into account by the
   arbitrary nature of the automorphism φ" of Proposition 1.4 (iii), and (Ind3) by considering
   upper bounds together with a nonpositive power of `p_{v_ℚ}`. Step (vi), page 29: the

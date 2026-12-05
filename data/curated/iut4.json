@@ -1775,7 +1775,7 @@
   "statement_status": "EXTRACTED",
   "proof_status": "EXTRACTED",
   "obligations": [
-   "For two factors (I = {1, 2}), with log_p(R_I^x) the image in K_1 (x)_{Q_p} K_2 of the tensor product over Z_p of the log_p(R_i^x), the inclusions (ii) to (iv) are proved (IUT4.Prop1_2.frag.tls_ii, IUT4.Prop1_2.frag.tls_ii_zero, IUT4.Prop1_2.frag.tls_iii, IUT4.Prop1_2.frag.tls_iii_zero, IUT4.Prop1_2.frag.tls_iv), with the first display of the proof of (ii) as printed (IUT4.Prop1_2.frag.tls_first_display) and in the stronger form with d_{I*} = d_2 in place of d_I (IUT4.Prop1_2.frag.td_log_span). For any finite number of factors, with log_p(R_I^x) the image in the tensor product over Q_p of the tensor product over Z_p of the log_p(R_i^x) and (R_I)~ the integral closure of Z_p there, (ii) to (iv) are proved (IUT4.Prop1_2.frag.tlsm_ii, IUT4.Prop1_2.frag.tlsm_ii_zero, IUT4.Prop1_2.frag.tlsm_iii, IUT4.Prop1_2.frag.tlsm_iii_zero, IUT4.Prop1_2.frag.tlsm_iv), with the first display of the proof of (ii) as printed (IUT4.Prop1_2.frag.tlsm_first_display). Open: the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the tensor product over Q_p, for any number of factors (the lattices are taken as their images; the injectivity for the tensor product of the R_i themselves is IUT4.Prop1_1.frag.id_injective). Assertion (i) is proved for k_i = Q_p (IUT4.Prop1_2.frag.log_series_def, IUT4.Prop1_2.frag.log_series_norm, IUT4.Prop1_2.frag.log_hom, IUT4.Prop1_2.frag.i_Qp), for finite extensions of Q_p in a normed-field model with a hypothesis on e (IUT4.Prop1_2.frag.i_model, IUT4.Prop1_2.frag.i_equality_model), and for every finite extension L of Q_p with R_i = integralClosure Z_p L, e_i = Ideal.ramificationIdx and the spectral norm, with no hypothesis on the norm (IUT4.Prop1_2.frag.bridge_i). No declaration states the whole proposition.",
+   "For two factors (I = {1, 2}), with log_p(R_I^x) the image in K_1 (x)_{Q_p} K_2 of the tensor product over Z_p of the log_p(R_i^x), the inclusions (ii) to (iv) are proved (IUT4.Prop1_2.frag.tls_ii, IUT4.Prop1_2.frag.tls_ii_zero, IUT4.Prop1_2.frag.tls_iii, IUT4.Prop1_2.frag.tls_iii_zero, IUT4.Prop1_2.frag.tls_iv), with the first display of the proof of (ii) as printed (IUT4.Prop1_2.frag.tls_first_display) and in the stronger form with d_{I*} = d_2 in place of d_I (IUT4.Prop1_2.frag.td_log_span). For any finite number of factors, with log_p(R_I^x) the image in the tensor product over Q_p of the tensor product over Z_p of the log_p(R_i^x) and (R_I)~ the integral closure of Z_p there, (ii) to (iv) are proved (IUT4.Prop1_2.frag.tlsm_ii, IUT4.Prop1_2.frag.tlsm_ii_zero, IUT4.Prop1_2.frag.tlsm_iii, IUT4.Prop1_2.frag.tlsm_iii_zero, IUT4.Prop1_2.frag.tlsm_iv), with the first display of the proof of (ii) as printed (IUT4.Prop1_2.frag.tlsm_first_display). The abstract integral tensor is identified with its packet image (IUT4.Prop1_2.frag.log_lattice_identification). The comparison with the binary TensorProduct statements remains open. Assertion (i) is proved for k_i = Q_p (IUT4.Prop1_2.frag.log_series_def, IUT4.Prop1_2.frag.log_series_norm, IUT4.Prop1_2.frag.log_hom, IUT4.Prop1_2.frag.i_Qp), for finite extensions of Q_p in a normed-field model with a hypothesis on e (IUT4.Prop1_2.frag.i_model, IUT4.Prop1_2.frag.i_equality_model), and for every finite extension L of Q_p with R_i = integralClosure Z_p L, e_i = Ideal.ramificationIdx and the spectral norm, with no hypothesis on the norm (IUT4.Prop1_2.frag.bridge_i). No declaration states the whole proposition.",
    "Elementary facts about a_i, b_i used in the proof are checked in the fragments listed in `fragments`."
   ],
   "ambiguities": [
@@ -1821,7 +1821,8 @@
    "IUT4.Prop1_2.frag.tlsm_iv",
    "IUT4.Prop1_2.frag.tlsm_lattice_def",
    "IUT4.Prop1_2.frag.tlsm_pure_tensor",
-   "IUT4.Prop1_2.frag.tlsm_span"
+   "IUT4.Prop1_2.frag.tlsm_span",
+   "IUT4.Prop1_2.frag.log_lattice_identification"
   ]
  },
  "IUT4.Prop1_2.frag.a_b_of_le": {
@@ -2883,7 +2884,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.tlsm_shift_subset_integers",
   "lean_module": "IUT.PaperIV.LocalFields.TensorLogShellMany",
   "covers": "Page 11, proof of Proposition 1.2, the display \"p^{d_I + a_I} · (R_I)^~ ⊆ ⊗_{i ∈ I} p^{a_i} · R_i (⊆ R_I = ⊗_{i ∈ I} R_i)\" (the first inclusion; p^{d_I + a_I} · (R_I)^~ as tlsmShift x with prod ||x_i|| <= p^(-(d_I + a_I)), ⊗ p^{a_i} · R_i as (tprod u) · R_I).",
-  "not_covered": "the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet over Q_p (the lattice is taken as its image); the identification, for a two-element I, with the binary tensorLog_ theorems",
+  "not_covered": "the abstract tensor identification (proved separately in IUT4.Prop1_2.frag.log_lattice_identification); the identification, for a two-element I, with the binary tensorLog_ theorems",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -2925,7 +2926,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.tlsm_prop1_2_ii",
   "lean_module": "IUT.PaperIV.LocalFields.TensorLogShellMany",
   "covers": "Page 10, Proposition 1.2 (ii): \"We have: φ(p^λ · (R_I)^~) ⊆ p^{⌊λ − d_I − a_I⌋} · log_p(R_I^×) ⊆ p^{⌊λ − d_I − a_I⌋ − b_I} · (R_I)^~ for any λ ∈ (1/e_i) · Z, i ∈ I.\"",
-  "not_covered": "the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet over Q_p (the lattice is taken as its image); the identification, for a two-element I, with the binary tensorLog_ theorems; lambda in (1/e_i)Z is represented by a pure tensor whose norm product is p^(-lambda) (the page's p^lambda is an element of order lambda)",
+  "not_covered": "the abstract tensor identification (proved separately in IUT4.Prop1_2.frag.log_lattice_identification); the identification, for a two-element I, with the binary tensorLog_ theorems; lambda in (1/e_i)Z is represented by a pure tensor whose norm product is p^(-lambda) (the page's p^lambda is an element of order lambda)",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -2939,7 +2940,8 @@
    "IUT.PaperIV.LocalFields.tlsm_lattice_subset_shift",
    "IUT.PaperIV.LocalFields.tlsm_mul_integers_subset_lattice",
    "IUT.PaperIV.LocalFields.tlsmShift_smul",
-   "IUT.PaperIV.LocalFields.tlsm_prod_update"
+   "IUT.PaperIV.LocalFields.tlsm_prod_update",
+   "IUT.PaperIV.LocalFields.logLattice_prop1_2_ii"
   ]
  },
  "IUT4.Prop1_2.frag.tlsm_ii_zero": {
@@ -2969,7 +2971,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.tlsm_prop1_2_ii_zero",
   "lean_module": "IUT.PaperIV.LocalFields.TensorLogShellMany",
   "covers": "Page 10, Proposition 1.2 (ii): \"In particular, φ((R_I)^~) ⊆ p^{−⌈d_I + a_I⌉} · log_p(R_I^×) ⊆ p^{−⌈d_I + a_I⌉ − b_I} · (R_I)^~.\"",
-  "not_covered": "the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet over Q_p (the lattice is taken as its image); the identification, for a two-element I, with the binary tensorLog_ theorems",
+  "not_covered": "the abstract tensor identification (proved separately in IUT4.Prop1_2.frag.log_lattice_identification); the identification, for a two-element I, with the binary tensorLog_ theorems",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -3009,7 +3011,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.tlsm_prop1_2_iii",
   "lean_module": "IUT.PaperIV.LocalFields.TensorLogShellMany",
   "covers": "Page 11, Proposition 1.2 (iii): \"Suppose that p > 2, and that e_i ≤ p − 2 for all i ∈ I. Then we have: φ(p^λ · (R_I)^~) ⊆ p^{λ − d_I − 1} · (R_I)^~ for any λ ∈ (1/e_i) · Z, i ∈ I.\"",
-  "not_covered": "the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet over Q_p (the lattice is taken as its image); the identification, for a two-element I, with the binary tensorLog_ theorems",
+  "not_covered": "the abstract tensor identification (proved separately in IUT4.Prop1_2.frag.log_lattice_identification); the identification, for a two-element I, with the binary tensorLog_ theorems",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -3017,7 +3019,10 @@
    "The tensor product over Z_p of the log_p(R_i^x) is read as its image in the packet over Q_p."
   ],
   "cor3_12_dependency": "independent",
-  "scope": "any finite index type I (nonempty where an index is needed); packet = PiTensorProduct Q_p K; R_I = tdManyIntegers, (R_I)^~ = packetNormalizationSet (elements integral over Z_p); log_p(R_I^x) = tlsmLattice, the Z_p-span of the pure tensors of logarithms of units; p^lambda (R_I)^~ = tlsmShift x with prod_i ||x_i|| = p^(-lambda) (spectral norms); d_i = tensorLogDiffOrder, a_i, b_i = Proposition1_2.a, b at e_i = ramificationIdx of P_i; d_I, a_I, b_I = tlsmDiffSum, tlsmASum, tlsmBSum"
+  "scope": "any finite index type I (nonempty where an index is needed); packet = PiTensorProduct Q_p K; R_I = tdManyIntegers, (R_I)^~ = packetNormalizationSet (elements integral over Z_p); log_p(R_I^x) = tlsmLattice, the Z_p-span of the pure tensors of logarithms of units; p^lambda (R_I)^~ = tlsmShift x with prod_i ||x_i|| = p^(-lambda) (spectral norms); d_i = tensorLogDiffOrder, a_i, b_i = Proposition1_2.a, b at e_i = ramificationIdx of P_i; d_I, a_I, b_I = tlsmDiffSum, tlsmASum, tlsmBSum",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.logLattice_prop1_2_iii"
+  ]
  },
  "IUT4.Prop1_2.frag.tlsm_iii_zero": {
   "kind": "fragment",
@@ -3048,7 +3053,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.tlsm_prop1_2_iii_zero",
   "lean_module": "IUT.PaperIV.LocalFields.TensorLogShellMany",
   "covers": "Page 11, Proposition 1.2 (iii): \"In particular, φ((R_I)^~) ⊆ p^{−d_I − 1} · (R_I)^~.\"",
-  "not_covered": "the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet over Q_p (the lattice is taken as its image); the identification, for a two-element I, with the binary tensorLog_ theorems",
+  "not_covered": "the abstract tensor identification (proved separately in IUT4.Prop1_2.frag.log_lattice_identification); the identification, for a two-element I, with the binary tensorLog_ theorems",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -3087,7 +3092,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.tlsm_prop1_2_iv",
   "lean_module": "IUT.PaperIV.LocalFields.TensorLogShellMany",
   "covers": "Page 11, Proposition 1.2 (iv): \"If p > 2 and e_i = 1 for all i ∈ I, then φ((R_I)^~) ⊆ (R_I)^~.\"",
-  "not_covered": "the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet over Q_p (the lattice is taken as its image); the identification, for a two-element I, with the binary tensorLog_ theorems",
+  "not_covered": "the abstract tensor identification (proved separately in IUT4.Prop1_2.frag.log_lattice_identification); the identification, for a two-element I, with the binary tensorLog_ theorems",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -3097,7 +3102,8 @@
   "cor3_12_dependency": "independent",
   "scope": "any finite index type I (nonempty where an index is needed); packet = PiTensorProduct Q_p K; R_I = tdManyIntegers, (R_I)^~ = packetNormalizationSet (elements integral over Z_p); log_p(R_I^x) = tlsmLattice, the Z_p-span of the pure tensors of logarithms of units; p^lambda (R_I)^~ = tlsmShift x with prod_i ||x_i|| = p^(-lambda) (spectral norms); d_i = tensorLogDiffOrder, a_i, b_i = Proposition1_2.a, b at e_i = ramificationIdx of P_i; d_I, a_I, b_I = tlsmDiffSum, tlsmASum, tlsmBSum",
   "lemmas": [
-   "IUT.PaperIV.LocalFields.tlsm_sums_of_e_one"
+   "IUT.PaperIV.LocalFields.tlsm_sums_of_e_one",
+   "IUT.PaperIV.LocalFields.logLattice_prop1_2_iv"
   ]
  },
  "IUT4.Prop1_2.frag.tlsm_lattice_def": {
@@ -3121,7 +3127,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.tlsmLattice",
   "lean_module": "IUT.PaperIV.LocalFields.TensorLogShellMany",
   "covers": "Page 10: log_p(R_I^x) = tensor product over Z_p of the log_p(R_i^x), i in I, modeled as its image in the packet over Q_p.",
-  "not_covered": "the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet over Q_p (the lattice is taken as its image); the identification, for a two-element I, with the binary tensorLog_ theorems",
+  "not_covered": "the abstract tensor identification (proved separately in IUT4.Prop1_2.frag.log_lattice_identification); the identification, for a two-element I, with the binary tensorLog_ theorems",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "NOT_EXTRACTED",
   "obligations": [],
@@ -3186,7 +3192,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.tlsm_span_lattice",
   "lean_module": "IUT.PaperIV.LocalFields.TensorLogShellMany",
   "covers": "Not a display of the page: page 10 regards phi as an automorphism of log_p(R_I^x) tensor Q_p; this identifies that space with the packet.",
-  "not_covered": "the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet over Q_p (the lattice is taken as its image); the identification, for a two-element I, with the binary tensorLog_ theorems",
+  "not_covered": "the abstract tensor identification (proved separately in IUT4.Prop1_2.frag.log_lattice_identification); the identification, for a two-element I, with the binary tensorLog_ theorems",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -4155,7 +4161,7 @@
   "statement_status": "EXTRACTED",
   "proof_status": "BLOCKED_BY_EXTERNAL_THEOREM",
   "obligations": [
-   "The log-volume of [AbsTopIII], Proposition 5.7, is not read; mu^log is modeled as log(mu(A)/mu(R))/d for a Haar measure mu (IUT4.Prop1_4.frag.muLog_def), an interpretation. With it the normalization (i) is proved for one finite extension of Q_p on its ring of integers (IUT4.Prop1_4.frag.vb_field_normalization) for tensor packets of two factors on (R_E)~ (IUT4.Prop1_4.frag.vb_packet_normalization), and for tensor packets over Q_p of any finite number of factors (IUT4.Prop1_4.frag.pk_packet_normalization). The value (ii) is proved for every finite extension of Q_p, with the order of R_i^mu of page 13 (IUT4.Prop1_4.frag.uv_ii, IUT4.Prop1_4.frag.uv_card_torsion); the compatibility of the log-volume with log_p of [AbsTopIII], Proposition 5.7 is replaced by a counting argument inside k_i (IUT4.Prop1_4.frag.uv_kernel_count). For two factors, the second inequality of (iii) is proved for every I* (IUT4.Prop1_4.frag.tls_iii_second), its first inequality when p > 2 and e_1, e_2 <= p - 2 (IUT4.Prop1_4.frag.tls_iii_first) and, through the additivity of page 14 over the two tensor factors (IUT4.Prop1_4.frag.tadd_additivity), for every I* with e_i <= p - 2 for i not in I*, as printed (IUT4.Prop1_4.frag.tadd_iii_first), its last sentence (IUT4.Prop1_4.frag.tls_dI_aI), and (iv) (IUT4.Prop1_4.frag.tls_iv). For any finite number of factors, (i) (IUT4.Prop1_4.frag.tlsm_i), (iv) (IUT4.Prop1_4.frag.tlsm_iv), the additivity of page 14 (IUT4.Prop1_4.frag.tam_A_logLattice) and the first inequality of (iii) for every I* as printed (IUT4.Prop1_4.frag.tam_iii_first) are proved. For any finite nonempty number of factors, the second inequality of (iii) is proved for every I* as printed (IUT4.Prop1_4.frag.ppv_iii_second), through the value mu^log(u (R_I)~) = -lambda log(p) for every u of order lambda in every field component (IUT4.Prop1_4.frag.ppv_muLog_hasOrder, transported from the product of fields), and all clauses of (iii), its inclusions included, are proved together (IUT4.Prop1_4.frag.ppv_iii). Not formalized: the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the tensor product over Q_p (the lattices are taken as their images), and the identification of the statements on PiTensorProduct over a two-element index type with the binary ones.",
+   "The log-volume of [AbsTopIII], Proposition 5.7, is not read; mu^log is modeled as log(mu(A)/mu(R))/d for a Haar measure mu (IUT4.Prop1_4.frag.muLog_def), an interpretation. With it the normalization (i) is proved for one finite extension of Q_p on its ring of integers (IUT4.Prop1_4.frag.vb_field_normalization) for tensor packets of two factors on (R_E)~ (IUT4.Prop1_4.frag.vb_packet_normalization), and for tensor packets over Q_p of any finite number of factors (IUT4.Prop1_4.frag.pk_packet_normalization). The value (ii) is proved for every finite extension of Q_p, with the order of R_i^mu of page 13 (IUT4.Prop1_4.frag.uv_ii, IUT4.Prop1_4.frag.uv_card_torsion); the compatibility of the log-volume with log_p of [AbsTopIII], Proposition 5.7 is replaced by a counting argument inside k_i (IUT4.Prop1_4.frag.uv_kernel_count). For two factors, the second inequality of (iii) is proved for every I* (IUT4.Prop1_4.frag.tls_iii_second), its first inequality when p > 2 and e_1, e_2 <= p - 2 (IUT4.Prop1_4.frag.tls_iii_first) and, through the additivity of page 14 over the two tensor factors (IUT4.Prop1_4.frag.tadd_additivity), for every I* with e_i <= p - 2 for i not in I*, as printed (IUT4.Prop1_4.frag.tadd_iii_first), its last sentence (IUT4.Prop1_4.frag.tls_dI_aI), and (iv) (IUT4.Prop1_4.frag.tls_iv). For any finite number of factors, (i) (IUT4.Prop1_4.frag.tlsm_i), (iv) (IUT4.Prop1_4.frag.tlsm_iv), the additivity of page 14 (IUT4.Prop1_4.frag.tam_A_logLattice) and the first inequality of (iii) for every I* as printed (IUT4.Prop1_4.frag.tam_iii_first) are proved. For any finite nonempty number of factors, the second inequality of (iii) is proved for every I* as printed (IUT4.Prop1_4.frag.ppv_iii_second), through the value mu^log(u (R_I)~) = -lambda log(p) for every u of order lambda in every field component (IUT4.Prop1_4.frag.ppv_muLog_hasOrder, transported from the product of fields), and all clauses of (iii), its inclusions included, are proved together (IUT4.Prop1_4.frag.ppv_iii). The packet log-lattice is identified with its abstract integral tensor (IUT4.Prop1_2.frag.log_lattice_identification). The identification of the statements on PiTensorProduct over a two-element index type with the binary ones remains open.",
    "The arithmetic fragments check the proof starting from supplied volume bounds; the per-index inequality d_i + a_i >= 1 (2 for p = 2) is proved for actual finite extensions of Q_p (IUT4.Prop1_4.frag.bridge_d_add_a). For two factors the containments of (iii) and (iv) are established (IUT4.Prop1_4.frag.tls_iii_second, IUT4.Prop1_4.frag.tls_iv); for any finite number of factors the containment of (iv) is established (IUT4.Prop1_4.frag.tlsm_iv), and those of (iii) as well (IUT4.Prop1_4.frag.ppv_iii, through Proposition 1.2 (ii) for n factors)."
   ],
   "ambiguities": [
@@ -6389,7 +6395,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.tlsm_prop1_4_iv",
   "lean_module": "IUT.PaperIV.LocalFields.TensorLogShellMany",
   "covers": "Page 13, Proposition 1.4 (iv): \"If p > 2 and e_i = 1 for all i ∈ I, then φ((R_I)^~) ⊆ (R_I)^~, and μ^log((R_I)^~) = 0.\"",
-  "not_covered": "the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet over Q_p (the lattice is taken as its image); the identification, for a two-element I, with the binary tensorLog_ theorems",
+  "not_covered": "the abstract tensor identification (proved separately in IUT4.Prop1_2.frag.log_lattice_identification); the identification, for a two-element I, with the binary tensorLog_ theorems",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -8686,7 +8692,7 @@
   "lean_declaration": "IUT.PaperIV.Theorem1_10.tlsm_stepVI",
   "lean_module": "IUT.PaperIV.LocalFields.TensorLogShellMany",
   "covers": "Page 29, Step (vi): \"We would like to apply Proposition 1.4, (iv), to the present situation, by taking “I” to be S^±_{j+1}; “k_i” to be K_{v_i}\" and \"the inclusion “φ((R_I)^~) ⊆ (R_I)^~” of Proposition 1.4, (iv) ... Such an upper bound “0” is given in the final equality of Proposition 1.4, (iv).\" The declaration checks the inclusion and the bound μ^log(φ((R_I)^~)) ≤ 0 for every j; the union equality is a reading of \"union of possible images\" and is not printed.",
-  "not_covered": "the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet over Q_p (the lattice is taken as its image); the identification, for a two-element I, with the binary tensorLog_ theorems; that a non-distinguished v_Q forces p > 2 and e_i = 1 ((D4) to (D7), global objects); that the union is precisely the tensor product of log-shells",
+  "not_covered": "the abstract tensor identification (proved separately in IUT4.Prop1_2.frag.log_lattice_identification); the identification, for a two-element I, with the binary tensorLog_ theorems; that a non-distinguished v_Q forces p > 2 and e_i = 1 ((D4) to (D7), global objects); that the union is precisely the tensor product of log-shells",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -14703,7 +14709,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.ppv_prop1_4_iii",
   "lean_module": "IUT.PaperIV.LocalFields.PacketPrincipalVolume",
   "covers": "Page 13, Proposition 1.4 (iii), every display and sentence: the inclusions, the two inequalities and \"Moreover, d_I + a_I ≥ |I| if p > 2; d_I + a_I ≥ 2 · |I| if p = 2\"; proof on page 14.",
-  "not_covered": "the identification of padicPacketMuLog with the log-volume of [AbsTopIII], Proposition 5.7; the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet (the lattice is taken as its image); lambda in (1/e_{i†}) Z is a special case of the real lambda used here; the specialization, for a two-element I, to the binary theorems",
+  "not_covered": "the identification of padicPacketMuLog with the log-volume of [AbsTopIII], Proposition 5.7; the abstract tensor identification (proved separately in IUT4.Prop1_2.frag.log_lattice_identification); lambda in (1/e_{i†}) Z is a special case of the real lambda used here; the specialization, for a two-element I, to the binary theorems",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -14712,7 +14718,10 @@
    "ord is read through the spectral norm; the K_i are abstract finite extensions of Q_p, not subfields of a fixed algebraic closure."
   ],
   "cor3_12_dependency": "independent",
-  "scope": "any finite index type I; packet = PiTensorProduct Q_p K; R_I = tdManyIntegers, (R_I)^~ = packetNormalizationSet (elements integral over Z_p); log_p(R_I^x) = tlsmLattice; p^lambda (R_I)^~ = tlsmShift t with prod_i ||t_i|| = p^(-lambda) (spectral norms), or u (R_I)^~ for u of order lambda in every field component (psuitHasOrder); mu^log = padicPacketMuLog (Haar measure in coordinates, normalized at (R_I)^~, divided by the dimension); d_i = tensorLogDiffOrder, e_i = ramificationIdx of P_i, a_i, b_i = Proposition1_2.a, b; d_I, a_I, b_I = tlsmDiffSum, tlsmASum, tlsmBSum"
+  "scope": "any finite index type I; packet = PiTensorProduct Q_p K; R_I = tdManyIntegers, (R_I)^~ = packetNormalizationSet (elements integral over Z_p); log_p(R_I^x) = tlsmLattice; p^lambda (R_I)^~ = tlsmShift t with prod_i ||t_i|| = p^(-lambda) (spectral norms), or u (R_I)^~ for u of order lambda in every field component (psuitHasOrder); mu^log = padicPacketMuLog (Haar measure in coordinates, normalized at (R_I)^~, divided by the dimension); d_i = tensorLogDiffOrder, e_i = ramificationIdx of P_i, a_i, b_i = Proposition1_2.a, b; d_I, a_I, b_I = tlsmDiffSum, tlsmASum, tlsmBSum",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.logLattice_prop1_4_iii"
+  ]
  },
  "IUT4.Thm1_10.final.frag.lr_effective": {
   "kind": "fragment",
@@ -14882,5 +14891,40 @@
   "obligations": [],
   "ambiguities": [],
   "scope": "model_test"
+ },
+ "IUT4.Prop1_2.frag.log_lattice_identification": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_2",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 10",
+   "pages_read": "rendered and checked: pages 9, 10, 11, 13, 14"
+  },
+  "content": "The range of the canonical map on the integral tensor of local logarithm lattices equals the packet log-lattice. The map is injective by the accompanying PID lemma.",
+  "explicit_hypotheses": [
+   "p a prime",
+   "I an index type, finite for the injectivity and linear equivalence",
+   "K_i finite extensions of Q_p with compatible Z_p-algebra structures; R_i is the integral closure of Z_p in K_i"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "Set.range (logLatticePacketMap p K) = tlsmLattice p K.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIV.LocalFields.logLattice_range",
+  "lean_module": "IUT.PaperIV.LocalFields.LogLatticeIdentification",
+  "covers": "Comparison of the abstract integral tensor of the local logarithm lattices defined on page 10 with its canonical image in the rational packet. The page does not state this range comparison or a separate injectivity lemma.",
+  "not_covered": "The bounds and inclusions of Proposition 1.2 (i) to (iv) are not stated by this declaration. The comparison with the binary TensorProduct statements and the identification of the normalized Haar model with the log-volume of [AbsTopIII], Proposition 5.7.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "cor3_12_dependency": "independent",
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.logLatticeTensorMap_injective",
+   "IUT.PaperIV.LocalFields.logLatticeEquiv",
+   "IUT.PaperIV.LocalFields.logLattice_preserves_iff"
+  ]
  }
 }

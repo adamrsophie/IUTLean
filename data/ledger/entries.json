@@ -894,13 +894,13 @@
    "no_paper_instance"
   ],
   "inhabitation": {
-   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ and by admArFamily (the primes, the fractional ideals p^k ℤ_p of ℚ_p with the Haar measure normalized on ℤ_p), all model tests; no family is built from objects of the papers."
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "Model inhabitants are admExTwoPlace and admExNat on real intervals, admArFamily on the primes with fractional ideals of ℚ_p, and admNFFamily on finitely many supplied finite extensions of ℚ_p with fractional ideals and inverse fiber degree weights. The common sum of degrees is needed only to express the weighted sum with one global denominator. No family is built from objects of the papers."
   },
   "missing_implication": "A family built from the regions of the papers: the support condition for the hulls, which per the records is not argued on the pages read, finiteness of each hull (page 175, compactness) and the construction of every region from initial Θ-data.",
   "page_hypotheses": [
    "(per record IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily, pages 115 to 117) the support condition of Proposition 3.9 (iii), page 117."
   ],
-  "paper_objects": "None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. The only terms are the model families of AdmissiblePlacesExample on intervals of ℝ and admArFamily of AdmissiblePlacesArithmetic (fractional ideals of ℚ_p at every prime), all model tests.",
+  "paper_objects": "None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. Model families are built on real intervals by admExTwoPlace and admExNat, on fractional ideals of ℚ_p by admArFamily, and on fractional ideals of a supplied finite family of local fields by admNFFamily.",
   "summary": "Families over the places on which the global log-volume of page 117 is a finite sum of real numbers: a ComparisonSetting and a weight at each place with five proof fields; no field relates the q-pilot regions to the hulls."
  },
  "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false": {
@@ -925,7 +925,7 @@
    "no_paper_instance"
   ],
   "inhabitation": {
-   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ and by admArFamily (the primes, the fractional ideals p^k ℤ_p of ℚ_p with the Haar measure normalized on ℤ_p), all model tests; no family is built from objects of the papers."
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "Model inhabitants are admExTwoPlace and admExNat on real intervals, admArFamily on the primes with fractional ideals of ℚ_p, and admNFFamily on finitely many supplied finite extensions of ℚ_p with fractional ideals and inverse fiber degree weights. The common sum of degrees is needed only to express the weighted sum with one global denominator. No family is built from objects of the papers."
   },
   "missing_implication": "Not applicable; it shows that conclusion_globalPilotLogVolumes_of_not_almostAllZero cannot be applied to an admissible family.",
   "page_hypotheses": [
@@ -973,14 +973,14 @@
    "no_paper_instance"
   ],
   "inhabitation": {
-   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ and by admArFamily (the primes, the fractional ideals p^k ℤ_p of ℚ_p with the Haar measure normalized on ℤ_p), all model tests; no family is built from objects of the papers."
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "Model inhabitants are admExTwoPlace and admExNat on real intervals, admArFamily on the primes with fractional ideals of ℚ_p, and admNFFamily on finitely many supplied finite extensions of ℚ_p with fractional ideals and inverse fiber degree weights. The common sum of degrees is needed only to express the weighted sum with one global denominator. No family is built from objects of the papers."
   },
   "joint": "jointly satisfied by admExTwoPlace with q-pilot region [0, 1/2] at both places (admExTwoPlace_conclusion).",
   "missing_implication": "Placewise containment for regions of the papers, which the text does not assert: per the record, Step (xi-f), page 184, asserts only the global numerical inequality. Also a family built from the regions of the papers, with the support condition for the hulls and finiteness of each hull.",
   "page_hypotheses": [
    "(per record IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment, pages 115 to 117, 174) |log(q)| > 0, page 174."
   ],
-  "paper_objects": "None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. The only terms are the model families of AdmissiblePlacesExample on intervals of ℝ and admArFamily of AdmissiblePlacesArithmetic (fractional ideals of ℚ_p at every prime), all model tests.",
+  "paper_objects": "None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. Model families are built on real intervals by admExTwoPlace and admExNat, on fractional ideals of ℚ_p by admArFamily, and on fractional ideals of a supplied finite family of local fields by admNFFamily.",
   "summary": "The bridge from places on an admissible family: placewise containment gives the conclusion for the global numbers, for every sign argument; the other hypotheses of conclusion_of_placewiseContainment are fields of the family."
  },
  "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum": {
@@ -1007,7 +1007,7 @@
    "no_paper_instance"
   ],
   "inhabitation": {
-   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ and by admArFamily (the primes, the fractional ideals p^k ℤ_p of ℚ_p with the Haar measure normalized on ℤ_p), all model tests; no family is built from objects of the papers."
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "Model inhabitants are admExTwoPlace and admExNat on real intervals, admArFamily on the primes with fractional ideals of ℚ_p, and admNFFamily on finitely many supplied finite extensions of ℚ_p with fractional ideals and inverse fiber degree weights. The common sum of degrees is needed only to express the weighted sum with one global denominator. No family is built from objects of the papers."
   },
   "missing_implication": "The local log-volumes of Proposition 3.9 (i) and a family built from the regions of the papers.",
   "page_hypotheses": [

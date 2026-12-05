@@ -100,7 +100,11 @@ preservation by `ind1`, `ind2` (the abstract form of the invariance of Step (x))
 `logVolume (a • R_m) ≤ logVolume container` for every member
 (`logVolume_jointColumnImage_le_shellContainer`): (Ind3) becomes an inequality from above.
 
-**Stability is a hypothesis.** Proposition 1.2 (vi), page 32, asserts that the `Ism`-orbit of
+**Stability and the finite-level model.** In
+`IUT.PaperIII.Corollary312.IsmScalarOrbit`, under `ismRigidClassFieldClaim`, the modeled
+second slot preserves products of one-factor log-shells. The first conjunct is unchanged.
+This does not establish stability of the tensor log-shell for the paper's action.
+Proposition 1.2 (vi), page 32, asserts that the `Ism`-orbit of
 isomorphisms of mono-analytic log-shells is compatible with "the respective log-shells", which is
 the nonarchimedean (Ind2) of page 154 acting on one factor; it is not proved here. No page read
 for this file asserts that the automorphisms of the procession (Ind1) preserve the log-shell of
