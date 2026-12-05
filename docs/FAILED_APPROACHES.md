@@ -81,8 +81,11 @@ The following were planned but have no code: the nonvacuity of
 `PartialInitialThetaConditions` (an explicit curve), power maps on `ℤ_p^×`, and free and surface
 groups for IUT I §§1 to 2. The passage from IUT IV Theorem A to the abc statement now exists at
 the level of statements: `IUT/Applications/ABCSpecialization.lean` proves that a statement about
-rational points of `ℙ¹ \ {0, 1, ∞}` is equivalent to `Challenge.ABC` (`vojta_iff_ABC`). The
-remaining gap is named there: IUT IV proves the compactly bounded form (ii) of [GenEll]
-Theorem 2.1 (stated in `IUT/Applications/CompactlyBounded.lean`), and reaching that statement needs the direction (ii) ⟹ (i), whose proof uses points
-of bounded degree over number fields and a noncritical Belyi map; neither is formalized
-(`OPEN_PROBLEMS.md`, T-GENELL).
+rational points of `ℙ¹ \ {0, 1, ∞}` is equivalent to `Challenge.ABC` (`vojta_iff_ABC`). One
+gap between Theorem A and that statement is named there: the proof of IUT IV, Corollary
+2.3, argues for the compactly bounded form (ii) of [GenEll] Theorem 2.1 (stated in
+`IUT/Applications/CompactlyBounded.lean`), and reaching the rational-point statement needs
+the direction (ii) ⟹ (i), whose proof uses points of bounded degree over number fields and
+a noncritical Belyi map; neither is formalized (`OPEN_PROBLEMS.md`, T-GENELL). The
+components of that direction, with what the library has for each, are listed in
+`docs/CRITICAL_PATH.md`, section "Between Theorem A and the registered target".

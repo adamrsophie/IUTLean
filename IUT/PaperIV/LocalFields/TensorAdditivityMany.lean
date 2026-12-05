@@ -32,7 +32,8 @@ Readings: the tensor products over `ℤ_p` are taken as their images in the pack
 the logarithm lattices injectivity is not proved); `μ^log` on the packet is `padicPacketMuLog`
 normalized by `μ^log((R_I)^∼) = 0`, and on `K_i` it is `tensorAddMuLog` normalized by
 `μ^log(R_i) = 0`. The second inequality of Proposition 1.4 (iii) for `n` factors is not proved
-here.
+here; it is proved in `IUT.PaperIV.LocalFields.PacketPrincipalVolume`
+(`ppv_prop1_4_iii_second`, and all clauses of (iii) together in `ppv_prop1_4_iii`).
 -/
 
 open MeasureTheory IUT.Prerequisites.PadicVolume

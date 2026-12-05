@@ -7,6 +7,13 @@ Usage:
   python3 scripts/gen_ledger.py --check   write nothing; exit 1 if names.txt or the document
                                           differ from what would be generated, or if an
                                           entry is missing, stale or incomplete
+  python3 scripts/gen_ledger.py digests [NAME ...]
+                                          write nothing; print the digests of the current
+                                          export for the named selected declarations (all
+                                          when none is named), as JSON
+  python3 scripts/gen_ledger.py acknowledge NAME [NAME ...]
+                                          record the digests of the current export in the
+                                          entries of the named declarations, and nothing else
 
 Options: --root DIR (the repository whose data/ is read; default: the parent of scripts/).
 
@@ -34,14 +41,32 @@ Selection (rule names as printed in the document)
 Hypothesis classes (entries.json, field `binders`): every binder of a selected theorem whose
 type is a proposition, and every field of a selected structure whose type is a proposition,
 gets exactly one class of HYP_CLASSES. The check fails when a binder of the export has no
-class or a class names a binder that the export does not have; so a changed signature forces
-the entry to be read again.
+class or a class names a binder that the export does not have. A hypothesis of class
+conclusion_form also carries a `kind` of CF_KINDS.
+
+Digests (entries.json, field `digest`): what the entry was read against, written only by
+`acknowledge` for the declarations named on its command line: the toolchain and the Mathlib
+revision, a digest of the whole exported type (`type_explicit`, with the fields of a
+structure and the body of a definition), one per classified hypothesis (its printed
+type), one per project definition the type unfolds through (each named proposition of
+`propositions`: signature and body; each project structure of `structures`: its fields), and
+the body hash of each project definition that occurs in the type, the fields or the body
+(`definitions`). The check fails when an entry has no digest or a recorded digest differs
+from the export, and names the declaration and the hypothesis, proposition, structure or
+definition that changed. A person acknowledges a change by rereading the type, updating the
+classes and notes, and running `acknowledge` with the name. A digest detects a change of the
+export; it is not a proof that the reading is right, and a definition that occurs only
+inside the body of another one is not digested.
 """
 import argparse
+import hashlib
 import json
 import sys
 from collections import defaultdict
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_graph import contract_lean  # noqa: E402  (the contraction of internal helpers)
 
 ROOT = Path(__file__).resolve().parent.parent
 CENTRAL_MODULES = (
@@ -63,11 +88,34 @@ HYP_CLASSES = {
                   "measurability or membership condition); the paper does not state it",
     "claim": "a result or an earlier step of the papers or of another paper, assumed here "
              "and not proved, from which the conclusion needs a further argument",
-    "conclusion_form": "one of three: the conclusion of the statement restated; a form of "
-                       "Corollary 3.12 of IUT III (the authors' versions included), the "
-                       "decisive comparison of the chain; or the display of the same proof "
-                       "from which the conclusion follows by rearrangement alone",
+    "conclusion_form": "a hypothesis that has the form of the conclusion or of its decisive "
+                       "step; its kind is one of those listed below",
 }
+# The kinds of a hypothesis of class conclusion_form (entries.json, field `kind`).
+CF_KINDS = {
+    "equivalent": "the conclusion of the statement itself or a form of it that the "
+                  "declaration shows equivalent",
+    "stronger_form": "a stronger form of the conclusion of the same statement (a containment "
+                     "of regions for a comparison of log-volumes, the same inequality with a "
+                     "smaller term) from which the declaration derives it",
+    "earlier_theorem": "a form of Corollary 3.12 of IUT III (the authors' versions included), "
+                       "the decisive comparison of the chain, assumed as the input of a later "
+                       "statement",
+    "last_step_display": "a display of the same proof from which the conclusion follows by "
+                         "rearrangement and the other hypotheses of the declaration",
+}
+# Modules outside CENTRAL_MODULES on the chain of Corollary 3.12 of IUT III and of the final
+# step of Theorem 1.10 of IUT IV (prefixes of module names). They do not change the selection;
+# the section "Not yet in the ledger" lists what a rule that took them as central would add.
+WIDER_PREFIXES = (
+    "IUT.PaperII.Ism",
+    "IUT.PaperIII.Corollary312.",
+    "IUT.PaperIII.Remark3_9_5.",
+    "IUT.PaperIV.Theorem1_10.",
+    "IUT.Audit.TensorOrderIndex",
+    "IUT.Audit.ScholzeStix.LossBudget",
+    "IUT.Prerequisites.PadicVolumeDomain",
+)
 # A flag of an entry, and its heading in the findings section.
 FLAGS = {
     "conclusion_as_hypothesis": "Statements with a hypothesis that has the form of the "
@@ -219,18 +267,88 @@ def witnesses(inventory, structure):
 
 
 def consumers(inventory, names):
-    """For each name, the non-internal project declarations whose type or value mention it."""
+    """For each name, the non-internal project declarations whose type or value mention it,
+    directly or through internal auxiliary declarations (`build_graph.contract_lean`)."""
     users = defaultdict(set)
-    for d in inventory["declarations"]:
-        if d.get("internal"):
-            continue
-        for r in d.get("refs") or []:
-            if r in names and r != d["name"]:
-                users[r].add(d["name"])
+    refs, _ = contract_lean(inventory["declarations"])
+    for d, rs in refs.items():
+        for r in rs:
+            if r in names and r != d:
+                users[r].add(d)
     return {n: sorted(users[n]) for n in names}
 
 
-def entry_errors(main, sup, types, entries, decls):
+def stamp(root):
+    """The toolchain and the Mathlib revision of the tree, recorded with each digest."""
+    manifest = load_json(root / "lake-manifest.json")
+    rev = next((p.get("rev") for p in manifest.get("packages") or []
+                if p.get("name") == "mathlib"), None)
+    return {"toolchain": (root / "lean-toolchain").read_text().strip(), "mathlib": rev}
+
+
+def sha(*parts):
+    """A digest of printed Lean text; runs of white space count as one space."""
+    text = "\n".join(" ".join(str("" if p is None else p).split()) for p in parts)
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
+
+
+def digests(t):
+    """The digests of an export record (see the module docstring)."""
+    whole = [t.get("type_explicit")]
+    whole += [f"{f['name']} : {f['type']}" for f in t.get("fields") or []]
+    if t.get("kind") == "definition":
+        whole.append(t.get("value"))
+    hyp = {b["name"]: sha(b.get("type")) for b in hyp_items(t)
+           if b["name"] in prop_binders(t)}
+    unf = {p["name"]: sha(p.get("signature"), p.get("value"))
+           for p in t.get("propositions") or []}
+    for s in t.get("structures") or []:
+        unf[s["name"]] = sha(*(f"{f['name']} : {f['type']}" for f in s.get("fields") or []))
+    defs = {d["name"]: d["body_hash"] for d in t.get("definitions") or []}
+    return {"type": sha(*whole), "hypotheses": hyp, "unfolds": unf, "definitions": defs}
+
+
+def digest_errors(n, t, e, now):
+    """The differences between the digest an entry records and the export."""
+    rec = e.get("digest")
+    redo = f"; reread it, then run scripts/gen_ledger.py acknowledge {n}"
+    if not isinstance(rec, dict):
+        return [f"{n}: the entry records no digest of the type it was read against" + redo]
+    cur = digests(t)
+    where = ""
+    if (rec.get("toolchain"), rec.get("mathlib")) != (now["toolchain"], now["mathlib"]):
+        where = (f" (read under {rec.get('toolchain')}, Mathlib {rec.get('mathlib')}; "
+                 f"now {now['toolchain']}, Mathlib {now['mathlib']})")
+    out = []
+    old_h, new_h = rec.get("hypotheses") or {}, cur["hypotheses"]
+    for b in sorted(set(old_h) | set(new_h)):
+        if b not in new_h:
+            out.append(f"{n}: the hypothesis {b} is no longer in the exported type")
+        elif b not in old_h:
+            out.append(f"{n}: the hypothesis {b} was not in the type the entry was read against")
+        elif old_h[b] != new_h[b]:
+            out.append(f"{n}: the type of the hypothesis {b} changed since the entry was read")
+    old_u, new_u = rec.get("unfolds") or {}, cur["unfolds"]
+    for p in sorted(set(old_u) | set(new_u)):
+        if old_u.get(p) != new_u.get(p):
+            what = ("is new in" if p not in old_u else "is no longer in" if p not in new_u
+                    else "changed in")
+            out.append(f"{n}: the body of {p}, which the type unfolds through, {what} the "
+                       f"export since the entry was read")
+    old_d, new_d = rec.get("definitions") or {}, cur["definitions"]
+    for p in sorted(set(old_d) | set(new_d)):
+        if p not in old_u and p not in new_u and old_d.get(p) != new_d.get(p):
+            what = ("is new in" if p not in old_d else "is no longer in" if p not in new_d
+                    else "changed since the entry was read; it occurs in")
+            out.append(f"{n}: the definition {p} {what} the exported type")
+    if rec.get("type") != cur["type"] and not out:
+        out.append(f"{n}: the exported type changed since the entry was read, outside the "
+                   f"classified hypotheses (the conclusion, an implicit or instance argument, a "
+                   f"binder that is not a hypothesis, a field or a body)")
+    return [m + where + redo for m in out]
+
+
+def entry_errors(main, sup, types, entries, decls, now):
     errors = []
     names = {n for n, _, _ in main}
     for n, _, _ in main + sup:
@@ -258,8 +376,14 @@ def entry_errors(main, sup, types, entries, decls):
                               f"the exported type")
             if not isinstance(c, dict) or c.get("class") not in HYP_CLASSES:
                 errors.append(f"{n}: hypothesis {b} has no class of {', '.join(HYP_CLASSES)}")
-            elif not (c.get("note") or "").strip():
+                continue
+            if not (c.get("note") or "").strip():
                 errors.append(f"{n}: hypothesis {b} has no note")
+            if (c["class"] == "conclusion_form") != ("kind" in c):
+                errors.append(f"{n}: hypothesis {b} has a kind exactly when its class is "
+                              f"conclusion_form")
+            elif "kind" in c and c["kind"] not in CF_KINDS:
+                errors.append(f"{n}: hypothesis {b} has no kind of {', '.join(CF_KINDS)}")
         for h in project_heads(t, decls):
             if h not in (e.get("inhabitation") or {}):
                 errors.append(f"{n}: quantifies over {h} (or is it), and the entry says nothing "
@@ -273,6 +397,7 @@ def entry_errors(main, sup, types, entries, decls):
         if has_cf != ("conclusion_as_hypothesis" in flags):
             errors.append(f"{n}: a hypothesis of class conclusion_form goes with the flag "
                           f"conclusion_as_hypothesis, and conversely")
+        errors += digest_errors(n, t, e, now)
     for n in sorted(set(entries) - names):
         errors.append(f"{n}: entry for a declaration that the rules do not select")
     return errors
@@ -293,15 +418,50 @@ def anchor(name):
     return "l-" + "".join(c if c.isalnum() else "-" for c in name).lower()
 
 
+def coverage(main, sup, recs, decls, types):
+    """The counts of the opening of the document; the declarations that a curated record
+    names as its primary declaration, that have no entry and that lie in a module of
+    WIDER_PREFIXES, by module; and the project structures that selected declarations quantify
+    over and that have no entry, with those declarations."""
+    names = {n for n, _, _ in main}
+    supn = {n for n, _, _ in sup}
+    prim = {r["lean_declaration"] for r in recs.values() if r.get("lean_declaration")}
+    rows = [("Declarations with an entry (selected by the rules below)", len(names)),
+            ("Supporting declarations, exported without an entry", len(supn)),
+            ("Distinct declarations that a curated record names as its primary declaration "
+             "(`lean_declaration`)", len(prim)),
+            ("of these, with an entry", len(prim & names)),
+            ("of these, without an entry", len(prim - names)),
+            ("of these, without an entry and not exported as supporting",
+             len(prim - names - supn))]
+    wider = defaultdict(list)
+    for p in sorted(prim - names):
+        m = (decls.get(p) or {}).get("module") or ""
+        if m.startswith(WIDER_PREFIXES):
+            wider[m].append(p)
+    heads = defaultdict(list)
+    for n in sorted(names):
+        for h in project_heads(types.get(n) or {"name": n}, decls):
+            if h not in names:
+                heads[h].append(n)
+    return rows, dict(sorted(wider.items())), dict(sorted(heads.items()))
+
+
 def render(main, sup, types, entries, recs, users, decls, inventory):
+    cov, wider, heads = coverage(main, sup, recs, decls, types)
     doc = ["# Assumptions ledger", "",
            "Generated by `scripts/gen_ledger.py` from `data/ledger/entries.json`, "
            "`data/ledger/types.jsonl` (written by `scripts/AssumptionsLedger.lean`), the "
            "curated records and `data/lean_declarations.json`. Do not edit by hand.", "",
-           "For each Lean declaration that a curated record ties to a statement of the "
-           "papers, this ledger prints the elaborated type with every binder and reads each "
-           "hypothesis: stated on the page, a side condition, a condition added in Lean, an "
-           "assumed claim, or the conclusion itself in another form. The axiom check of the "
+           "This ledger covers selected declarations: among the Lean declarations that "
+           "curated records tie to statements of the papers, those that the rules of the next "
+           "section pick; the table below gives the coverage and the section \"Not yet in "
+           "the ledger\" lists what a wider rule would add. For each selected declaration it "
+           "prints the elaborated type with every binder and reads each hypothesis: stated "
+           "on the page, a side condition, a condition added in Lean, an assumed claim, or the "
+           "conclusion itself in another form. A proposition in instance brackets (`Fact "
+           "p.Prime`, `IsScalarTower`, a Haar measure) is shown in the signature and not "
+           "classified: it fixes the algebraic setting. The axiom check of the "
            "library cannot make that distinction: a theorem whose hypothesis is the "
            "inequality it is about uses no axiom beyond the standard three. The ledger also "
            "says whether each structure a declaration quantifies over has a term in the "
@@ -311,7 +471,21 @@ def render(main, sup, types, entries, recs, users, decls, inventory):
            "papers, Corollary 3.12 of IUT III or the abc conjecture is proved or refuted.", "",
            "Page references in the entries are those of the cited curated records; the "
            "entries say \"per record\" where a page is quoted from a record.", "",
-           "## How the list is chosen", "",
+           "Each entry records digests of the type it was read against (the whole type, each "
+           "classified hypothesis, each named proposition and project structure the type "
+           "unfolds through, the body of each project definition that occurs in the type, the "
+           "fields or the body), "
+           "with the toolchain and the Mathlib revision. The check fails when the export "
+           "differs from them, until a person rereads the entry and acknowledges the change "
+           "by name (`scripts/gen_ledger.py acknowledge`). A digest detects a change; it does "
+           "not show that the reading is right, and a definition that occurs only inside the "
+           "body of another one is not covered.", "",
+           "## Coverage", "", "| Quantity | Count |", "|---|---|"]
+    doc += [f"| {k} | {v} |" for k, v in cov]
+    doc += ["", "The counts are of distinct primary declarations of records, not of the "
+            "declarations named in `lemmas`, and say nothing about how much of the papers is "
+            "proved.", "",
+            "## How the list is chosen", "",
            "* `formalized_parent`: the declaration that a record of a statement of the papers "
            "(not a fragment) names, when the record has the status STATEMENT_FORMALIZED or "
            "STATEMENT_REVIEWED.",
@@ -324,17 +498,24 @@ def render(main, sup, types, entries, recs, users, decls, inventory):
            "end with their records, without an entry.", "",
            "## Hypothesis classes", ""]
     doc += [f"* `{k}`: {v}." for k, v in HYP_CLASSES.items()]
+    doc += ["", "Kinds of `conclusion_form`:", ""]
+    doc += [f"* `{k}`: {v}." for k, v in CF_KINDS.items()]
     doc += ["", "## How the types are printed", "",
             "Binders are printed with their brackets: `(x : A)` explicit, `{x : A}` implicit, "
             "`⦃x : A⦄` strict implicit, `[x : C]` instance. Universe levels and full names are "
             "shown. Inside a term, implicit and instance arguments of applications are hidden "
             "(the instances behind `+`, `≤`, `∑`, coercions written `↑`); the field "
             "`type_explicit` of `data/ledger/types.jsonl` shows them. A hypothesis written "
-            "with a named proposition of the library is printed unfolded under the entry.", "",
+            "with a named proposition of the library (in a binder, a field of a structure or "
+            "the conclusion) is printed unfolded under the entry, one level deep: a "
+            "definition used inside the unfolded body is not unfolded.", "",
             "The screen column is mechanical: \"same head as the conclusion\" marks a "
             "hypothesis built with the same constant as the conclusion, \"named "
             "proposition\" one built with a proposition defined in the library. A mark is a "
-            "prompt to read the hypothesis, not a finding.", ""]
+            "prompt to read the hypothesis, not a finding.", "",
+            "\"Used by\" lists the declarations of the library that are not internal details "
+            "and whose type or value mentions the declaration, directly or through internal "
+            "auxiliary declarations (proof terms and equation lemmas that Lean generates).", ""]
     doc += ["## Findings", ""]
     for flag, title in FLAGS.items():
         rows = [n for n, _, _ in main if flag in (entries.get(n) or {}).get("flags", [])]
@@ -382,13 +563,18 @@ def render(main, sup, types, entries, recs, users, decls, inventory):
             for b in hyp_items(t):
                 if b["name"] in cls:
                     c = cls[b["name"]]
+                    cl = c["class"] + (f" ({c['kind']})" if c.get("kind") else "")
                     doc.append(f"| `{one_line(b['name'])}` | `{one_line(b['type'])}` | "
-                               f"{c['class']} | {'; '.join(scr.get(b['name'], []))} | "
+                               f"{cl} | {'; '.join(scr.get(b['name'], []))} | "
                                f"{one_line(c.get('note', ''))} |")
         if t.get("propositions"):
             doc += ["", "Named propositions in the hypotheses or the conclusion, unfolded:", ""]
             for p in t["propositions"]:
-                doc += code_block(p["signature"] + " :=\n  " + p["value"])
+                if p.get("kind") == "structure":
+                    body = " where\n  " + p["value"].replace("\n", "\n  ")
+                else:
+                    body = " :=\n  " + p["value"]
+                doc += code_block(p["signature"] + body)
         doc += ["", "Existence and inhabitation:", ""]
         inh = e.get("inhabitation") or {}
         for k, v in inh.items():
@@ -407,7 +593,24 @@ def render(main, sup, types, entries, recs, users, decls, inventory):
         doc += ["Used by: " + (", ".join(f"`{x}`" for x in u) if u else "no declaration") + ".",
                 ""]
         doc += [f"Missing implication: {e.get('missing_implication', '')}", ""]
-    doc += ["## Supporting declarations", "",
+    doc += ["## Not yet in the ledger", "",
+            "Declarations that a curated record names as its primary declaration, that have "
+            "no entry, and that lie in a module on the chain of Corollary 3.12 of IUT III or "
+            "of the final step of Theorem 1.10 of IUT IV outside the central modules (module "
+            "names starting with " + ", ".join(f"`{p}`" for p in WIDER_PREFIXES) + "). The "
+            "selection rule does not take them; a rule that took these modules as central "
+            f"would add these {sum(map(len, wider.values()))} declarations.", "",
+            "| Module | Declarations |", "|---|---|"]
+    doc += [f"| `{m}` | {', '.join(f'`{x}`' for x in xs)} |" for m, xs in wider.items()]
+    supn = {n for n, _, _ in sup}
+    doc += ["", "Structures of the library that selected declarations quantify over and that "
+            "have no entry of their own (their inhabitation is discussed in the entries that "
+            "quantify over them):", ""]
+    doc += [f"* `{h}`, " + ("a supporting declaration" if h in supn else "not exported")
+            + f"; quantified over by {len(us)} selected declaration"
+            + ("s" if len(us) != 1 else "") + ": " + ", ".join(f"`{u}`" for u in us)
+            for h, us in heads.items()] or ["* none"]
+    doc += ["", "## Supporting declarations", "",
             "| Declaration | Kind | Source | Records | Hypotheses that are propositions |",
             "|---|---|---|---|---|"]
     for n, src, ids in sup:
@@ -420,7 +623,9 @@ def render(main, sup, types, entries, recs, users, decls, inventory):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("command", nargs="?", default="render", choices=("render", "names"))
+    ap.add_argument("command", nargs="?", default="render",
+                    choices=("render", "names", "digests", "acknowledge"))
+    ap.add_argument("names", nargs="*", help="declarations, for digests and acknowledge")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--root", default=str(ROOT))
     ap.add_argument("--ledger-dir", default=None)
@@ -440,7 +645,28 @@ def main():
         return
     types = load_types(ledger / "types.jsonl")
     entries = load_json(ledger / "entries.json")
-    errors = entry_errors(main_list, sup, types, entries, decls)
+    now = stamp(root)
+    if a.command in ("digests", "acknowledge"):
+        selected = {n for n, _, _ in main_list}
+        if a.command == "acknowledge" and not a.names:
+            sys.exit("gen_ledger: acknowledge needs the names of the declarations")
+        bad = [n for n in a.names if n not in selected or n not in entries
+               or n not in types or types[n].get("missing")]
+        if bad:
+            sys.exit("gen_ledger: not a selected declaration with an entry and an export: "
+                     + ", ".join(bad))
+        found = {n: dict(now, **digests(types[n])) for n in (a.names or sorted(selected))
+                 if n in types and not types[n].get("missing")}
+        if a.command == "digests":
+            print(json.dumps(found, indent=1, ensure_ascii=False, sort_keys=True))
+            return
+        for n, d in found.items():
+            entries[n]["digest"] = d
+        (ledger / "entries.json").write_text(
+            json.dumps(entries, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+        print(f"ledger: digests recorded for {len(found)} entries: " + ", ".join(found))
+        return
+    errors = entry_errors(main_list, sup, types, entries, decls, now)
     users = consumers(inventory, {n for n, _, _ in main_list})
     text = render(main_list, sup, types, entries, recs, users, decls, inventory)
     if a.check:

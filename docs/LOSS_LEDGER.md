@@ -28,6 +28,16 @@ identified with the parameter `c`. The file proves:
   `Q ≥ 0` is allowed when `A·D + E ≥ 0` (`lossBudget_feasible_of_le`);
 * if `c(l)/B(l) → ρ ≠ 1` the coefficient tends to `1/(1 − ρ)` (`lossBudget_tendsto_coeff`),
   and the error term tends to `0` exactly when `E(l)/l → 0` (`lossBudget_error_tendsto_iff`).
+* with an additive comparison loss `R` (not the `E` inside `D_IV`) and `Q > 0`, the pair is
+  the pair at `c_eff = c + 2l·R/Q` with no additive loss, satisfiable exactly when
+  `(B − c_eff)·Q/(2l) ≤ A·D`; for `c_eff < B` it is `Q/6 ≤ B/(B − c_eff)·D`, and
+  `c_eff ≤ B·ε/(1 + ε)` gives `Q/6 ≤ (1 + ε)·D` for `D ≥ 0`; if `c/B → ρ`,
+  `R/(l·Q) → η` and `ρ + 24·η < 1`, the coefficient tends to `1/(1 − ρ − 24·η)` and
+  `Q/6 ≤ κ·D` holds eventually for every `κ > 1/(1 − ρ − 24·η)`; at the coefficients of
+  Theorem 1.10 the pair is `−(1 + 2l·R/Q) ≤ C_Θ` (`IUT.Audit.ScholzeStix.LossBudgetRelative`:
+  `lossRel_iff`, `lossRel_iff_bound`, `lossRel_bound_eps`, `lossRel_tendsto_coeff`,
+  `lossRel_family_bound`, `lossRel_iff_constant`). No operation of the papers is shown to
+  supply `c` or `R`.
 
 The hypothesis `C_Θ ≥ −1` of the final step of Theorem 1.10 (IUT IV page 23) is this budget at
 `c = (l+1)/l`, with `D` replaced by `(1 + 12·d_mod/l)·D + 10·E` (`lossBudget_iff_constant`):
@@ -55,8 +65,8 @@ identification of any loss with `c` is an obligation that the library does not m
 |---|---|---|---|
 | Change of realization | either sign (a Haar normalization moves by `−log|a|`) | none quoted | open |
 | Normalization `R_I ⊆ (R_I)^∼` | `≥ 0` on the Θ side | Prop. 1.1 (page 9), Prop. 1.4 (iii) (page 13) | exact value and a bound by half the allowance for any factors, attained for equal Galois factors; the normalization of the hull step open |
-| Hull | `≥ 0` on the Θ side | Step (v) bounds the hull by a container (pages 27, 28) | open; in a coordinate model the hull of a whole base-level orbit is computed for two groups (inflation `N log p / 2` and `0`) |
-| Union over an orbit | `≥ 0` on the Θ side | Step (v) (page 27), Step (vi) (page 29), Step (vii) (page 30) | open; one candidate automorphism passes two finite levels in coordinate models, and under one reading of page 39 a paper argument, not checked in Lean, gives a level of degree 50 over `ℚ_5` at which it is not a restriction; the hull of a whole orbit computed for two groups in a coordinate model |
+| Hull | `≥ 0` on the Θ side | Step (v) bounds the hull by a container (pages 27, 28) | open; in a coordinate model the hull of a whole base-level orbit is computed for two groups (inflation `N log p / 2` and `0`); on the product of fields, for every region, the union over an orbit of norm-one units (for example unit scalars acting factorwise) leaves the hull unchanged |
+| Union over an orbit | `≥ 0` on the Θ side | Step (v) (page 27), Step (vi) (page 29), Step (vii) (page 30) | open; one candidate automorphism passes two finite levels in coordinate models, and under one reading of page 39 a paper argument, not checked in Lean, gives a level of degree 50 over `ℚ_5` at which it is not a restriction; checked in Lean: it is not a restriction at a field level with the required trace lattice (a hypothesis, not proved), and, with local class field theory as a named hypothesis, every element of a family over all finite levels is one unit scalar; the argument is that of Proposition 3.3 of the public draft cited in row 4; the hull of a whole orbit computed for two groups in a coordinate model; on the product of fields the hull of the union over a whole orbit of norm-one units is the hull of the region, for every region (no claim that (Ind2) acts by such units) |
 | Procession average | exact (an average) | (E1), (E2) (page 23), page 29 | arithmetic proved; normalization of the `q` side open |
 | Sum over places with weights | exact on finite support | Step (viii) (page 30) | open |
 
@@ -118,6 +128,17 @@ identification of any loss with `c` is an obligation that the library does not m
   (`locDiscCs_cross_check`). These are model tests for one field. The inclusions of
   Proposition 1.1 hold for any
   finite family of factors (`IUT.PaperIV.LocalFields.tdMany_proposition1_1`).
+  Under the normalized weights of IUT III page 94
+  (`IUT.PaperIII.Corollary312.WeightedPacketCost`): the weights times the dimensions are
+  product weights `Π_α ρ(v_α)`, `ρ(v) = [(F_mod)_v : ℚ_p] / Σ_w [(F_mod)_w : ℚ_p]`
+  (`wPc_weight_dim`); the weighted log-volume of `Π_t R_t` is minus the
+  mean loss, which is at most `½·(n·E δ − E max_i δ)·log p` (`wPc_logVol_integers_bound`), with
+  an exact form by levels of `δ` (`wPc_mean_gap_levels`), the bound `δ_*·n(n − 1)·r²·log p/4`
+  for two levels `{0, δ_*}` (`wPc_mean_cost_two_levels`) and, averaged over `n = j + 1`,
+  `j = 1, …, l^⋇`, with the weights of Step (v), `δ_*·r²·(l^⋇ + 1)(l^⋇ + 2)·log p/12`
+  (`wPc_stepsIVProcession_bound`); if at most one factor has positive different order, the
+  loss is `0` and `R_I = (R_I)^∼` (`wPc_index_one`, `wPc_zpTensor_normal`). None of these
+  bounds is uniform in a family of the papers.
 * **Allowance in IUT IV.** Proposition 1.1, page 9: `p^{𝔡_{I*}}·(R_I)^∼ ⊆ R_I ⊆ (R_I)^∼`.
   Proposition 1.4 (iii), page 13: the term `𝔡_I` in the bound
   `(−λ + 𝔡_I + 1)·log(p) + Σ_{i ∈ I*} {3 + log(e_i)}`, used in Step (v), pages 27 and 28. For
@@ -126,7 +147,12 @@ identification of any loss with `c` is an obligation that the library does not m
   `𝔡_{I*}·log p` with `* = i₀`; it is a bound on the log-volume, and it gives no inclusion
   `p^c·(R_I)^∼ ⊆ R_I` with a smaller exponent. The passage from Proposition 1.1 to the
   constants `𝔡_I`, `a_I`, `b_I` of Proposition 1.4 (iii) goes through Proposition 1.2 (page 14
-  cites it for the inclusions), which was not read for this ledger.
+  cites it for the inclusions), which was not read for this ledger. The loss itself enters
+  page 14 as the term `μ^log(R_I)` in the computation for the first inequality of (iii), on the
+  upper-bound side, where it is bounded by `μ^log((R_I)^∼) = 0`; the second inequality, which
+  Step (v) uses (page 28), is stated on a multiple of `(R_I)^∼` and contains no such term, so
+  adding the loss to the bound of Step (v) would add a term the printed bound does not have.
+  Whether the term `𝔡_I` pays for the loss is not established here.
 * **Open.** The step from the inclusion of Proposition 1.1 to a bound on `μ^log(R_I)` for
   unequal factors (how Haar measure scales under multiplication by `p^{𝔡_{I*}}` on
   `(R_I)^∼`; for equal Galois factors `tOrdAllow_compare` derives the bound from the exact value instead); which
@@ -152,6 +178,12 @@ identification of any loss with `c` is an obligation that the library does not m
   region `R_N` (the model of `O_K × p^{−N} O_K`) is computed for two groups
   (`IUT.PaperIII.Corollary312.IsmOrbitHull`, details in row 4): inflation `N log p / 2`
   (`orbHull_muLog`) or `0` (`orbScalar_muLog`).
+  On the actual product `Π s, L s` of `PacketHull.lean`, for every region `S` and every unit
+  `g` with `‖g_s‖ = 1` for all `s`: `pktHull (g • S) = pktHull S`, and for an orbit whose
+  joint group consists of such units the hull of the orbit union is `pktHull S`, with the
+  same normalized log-volume (`IUT.PaperIII.Corollary312.scalHull_hull_smul`,
+  `scalHull_orbitUnion`, `scalHull_muLog_orbit`). This removes the enlargement of the hull by
+  the orbit under that condition; the gap from `S` to `pktHull S` stays.
 * **Allowance in IUT IV.** Step (v), pages 27 and 28: an upper bound for the log-volume of the
   holomorphic hull is obtained from the log-volume of the right-hand side of the inclusion of
   Proposition 1.4 (iii), the module `p^{⌊λ−𝔡_I−a_I⌋−b_I}·(R_I)^∼`. No separate term is
@@ -219,6 +251,17 @@ identification of any loss with `c` is an obligation that the library does not m
   (the first contains the image of `candH`), and `R_N` is not known to be a region the papers
   produce.
 
+  On the actual product of fields of `PacketHull.lean` (not a coordinate model), for unit
+  scalars `c_s ∈ ℤ_p^×` acting factorwise and for every region `S`: `pktHull (c • S) =
+  pktHull S` (`IUT.PaperIII.Corollary312.scalHull_scalar_smul`), the hull of the union over
+  the whole scalar orbit is `pktHull S` (`scalHull_orbitUnion_scalar`), and its normalized
+  log-volume is that of `pktHull S` for finite extensions of `ℚ_p` (`scalHull_muLog_orbit`):
+  inflation `0` for every region, not only for boxes. The same holds for every group of units
+  of norm one (`scalHull_orbitUnion`), and through any identification of a tensor packet with
+  a product of fields for the scalars `u ∈ ℤ_p^×` of the packet (`scalHull_tensor_orbit`).
+  The scalar group is not shown to be the papers' (Ind2); this removes one term of the
+  ledger under that named condition and proves no comparison.
+
   Not checked in Lean: a paper argument. Under the readings of `IsmFiniteLevel.lean` with base
   `ℚ_p`, the trace test above and the existence theorem of local class field theory, applied at
   every finite level, give that an element of the group `Ism` of IUT II, page 39 acts on the lattice
@@ -228,6 +271,23 @@ identification of any loss with `c` is an obligation that the library does not m
   version 1.0, self-dated 17 November 2026; the draft leaves open whether that realization is the
   one used in IUT III, Theorem 3.11. Page 39 names the image of the profinite integers in `ℤ_p^×` as
   a second example of a closed subgroup of `Ism`, and does not say whether `Ism` is larger.
+
+  Checked in Lean with one named hypothesis, the existence theorem of local class field theory
+  in lattice form (`IUT.PaperII.IsmRigidity.ismRigidClassFieldClaim`, assumed and not
+  proved): under the readings of `IsmFiniteLevel.lean` with base `ℚ_p`, every map of an
+  ambient field that agrees on every finite level with an element of its level group
+  (`ismRigidFamily`) is multiplication by one `c ∈ ℤ_p^×` on every level
+  (`ismRigid_family_scalar`). Unconditional: an automorphism of a finite free `ℤ_p`-module
+  preserving every open submodule is a unit scalar (`ismRigid_scalar`), and so is a
+  `ℤ_p`-linear map of a finite extension of `ℚ_p` that maps `log (O^×)` onto itself and each
+  of its open sublattices into itself (`ismRigid_level_scalar`). For `candH`, with a different
+  hypothesis: at a field level whose trace lattice is `{5(a + b√2) : a + b ≡ 0 mod 5}`, no
+  element of the level group acts on `ℚ_5(√2)` as `candH`
+  (`ismRigid_candH_not_restriction_five`). That (Ind2) of IUT III, Theorem 3.11 acts through
+  this group on the summands of the tensor factors (the transport through IUT III,
+  Proposition 1.2 (vi)) is not shown; nothing here concerns (Ind1).
+  The paper argument of this rigidity statement is that of Proposition 3.3 of the draft cited
+  above; Step 3 there is the named hypothesis here, and Step 4 is replaced by lattice bounds.
 * **Allowance in IUT IV.** Step (v), page 27: (Ind1) and (Ind2) "are taken into account by the
   arbitrary nature of the automorphism φ" of Proposition 1.4 (iii), and (Ind3) by considering
   upper bounds together with a nonpositive power of `p_{v_ℚ}`. Step (vi), page 29: the
@@ -236,8 +296,10 @@ identification of any loss with `c` is an obligation that the library does not m
   bound `(j + 1)·log(π)`. Proposition 1.2, to which page 27 refers, was not read for this
   ledger.
 * **Open.** That the automorphisms the papers allow are among those for which the library's
-  containers are stable; whether `candH` lies in the image of `Ism` (the paper argument above
-  concerns one reading and is not checked in Lean; other readings are not examined); which
+  containers are stable; whether `candH` lies in the image of `Ism` (under one reading it does not
+  at a field level with the required trace lattice; checked in Lean with that trace lattice
+  as a hypothesis that is not proved; other readings are not examined); the transport of
+  `Ism` to (Ind2); which
   group of the two orbit computations, if either, is the action the papers allow; the size of
   the enlargement, uniformly in the family.
 

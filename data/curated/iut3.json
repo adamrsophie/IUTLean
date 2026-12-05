@@ -2739,7 +2739,8 @@
       "IUT3.Rem3_1_1.frag.wpkt_e_weighted",
       "IUT3.Rem3_1_1.frag.wpkt_warning_model",
       "IUT3.Rem3_1_1.frag.wpkt_weight",
-      "IUT3.Rem3_1_1.frag.wpkt_weight_dim_sum"
+      "IUT3.Rem3_1_1.frag.wpkt_weight_dim_sum",
+      "IUT3.Rem3_1_1.frag.wpc_product_weights"
     ]
   },
   "IUT3.Rem3_1_1.frag.wpkt_e_weighted": {
@@ -4451,7 +4452,9 @@
       "IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily",
       "IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum",
       "IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false",
-      "IUT3.Prop3_9.iii.frag.admExamples"
+      "IUT3.Prop3_9.iii.frag.admExamples",
+      "IUT3.Prop3_9.iii.frag.admArFamily",
+      "IUT3.Prop3_9.iii.frag.admArFamily_thetaLogVolume"
     ]
   },
   "IUT3.Prop3_9.iii.frag.globalLogVolume": {
@@ -4967,7 +4970,11 @@
       "IUT3.Rem3_9_5.i.frag.hull_deg_defs",
       "IUT3.Rem3_9_5.i.frag.hull_deg_monotone",
       "IUT3.Rem3_9_5.i.frag.hull_deg_not_descent",
-      "IUT3.Rem3_9_5.i.frag.hull_deg_union_principal"
+      "IUT3.Rem3_9_5.i.frag.hull_deg_union_principal",
+      "IUT3.Rem3_9_5.i.frag.scal_hull_unit",
+      "IUT3.Rem3_9_5.i.frag.scal_hull_orbit",
+      "IUT3.Rem3_9_5.i.frag.scal_hull_logvolume",
+      "IUT3.Rem3_9_5.i.frag.scal_hull_tensor"
     ]
   },
   "IUT3.Rem3_9_5.i.frag.pkt_excluded_cases": {
@@ -6863,7 +6870,8 @@
       "IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails",
       "IUT3.Cor3_12.Statement.frag.example_global_conclusion",
       "IUT3.Cor3_12.Statement.frag.example_label_conclusion",
-      "IUT3.Cor3_12.Statement.frag.example_orbit_enlarges"
+      "IUT3.Cor3_12.Statement.frag.example_orbit_enlarges",
+      "IUT3.Cor3_12.Statement.frag.admArFamily_conclusion"
     ]
   },
   "IUT3.Cor3_12.Reduction": {
@@ -9140,5 +9148,290 @@
     "lemmas": [
       "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_conclusion"
     ]
+  },
+  "IUT3.Rem3_1_1.frag.wpc_product_weights": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: IUT III page 94; IUT IV pages 13, 14, 27 and 28"
+    },
+    "content": "With e(v) = [K_v : (F_mod)_v] and f(v) = [(F_mod)_v : Q_p] (degrees of field extensions, not a ramification index and a residue degree), the normalized weight w_t of page 94 times the dimension D_t = prod_alpha e(t_alpha) f(t_alpha) of the summand of the tuple t is the product weight prod_alpha rho(t_alpha), rho(v) = f(v) / sum_w f(w); sum_v rho(v) = 1. Hence sum_t w_t D_t g(t) = sum_t prod_alpha rho(t_alpha) g(t) for every g, and the weighted log-volume wPktLogVol of a direct product region is sum_t prod_alpha rho(t_alpha) mu^log_t(X_t), with mu^log_t the log-volume of the summand divided by its degree (padicPacketMuLog).",
+    "explicit_hypotheses": [
+      "V nonempty finite, A finite",
+      "e v > 0, f v > 0 for all v (for the real packets: e = wPktE, f = wPktF, finite field extensions F v of Q_p and K v of F v)",
+      "Haar measures on the summands (for the log-volume form)"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "wPktWeight e f t * wPktDim e f t = prod_alpha wPcRho f (t alpha); wPktLogVol p F K mu X = wPcMean (wPcRho (wPktF p F)) (fun t => padicPacketMuLog ... (X t)).",
+    "definitions_required": [
+      "IUT.PaperIII.Corollary312.wPcProd",
+      "IUT.PaperIII.Corollary312.wPcMean",
+      "IUT.PaperIII.Corollary312.wPcRho"
+    ],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.wPc_weight_dim",
+    "lean_module": "IUT.PaperIII.Corollary312.WeightedPacketCost",
+    "covers": "Page 94: the normalized weight 1 / ((prod_alpha [K_{v_alpha} : (F_mod)_{v_alpha}]) * sum over collections {w_alpha} of prod_alpha [(F_mod)_{w_alpha} : Q_{v_Q}]), as defined in WeightedPacket. Checked: times the dimension of the summand it is a product of the place weights f(v)/sum_w f(w), and these sum to one.",
+    "not_covered": "The identity concerns the reading in which the weights multiply the unnormalized log-volume of each summand (interpretation choice 2 of WeightedPacket); under the other reading the effective weights are w_t, which do not sum to one. No family of places of the papers is instantiated.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [
+      "Which log-volume on a summand the weights of page 94 multiply (raw or divided by the degree) is not stated on the page; see WeightedPacket."
+    ],
+    "scope": "model_test",
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.wPc_weight_dim_sum_mul",
+      "IUT.PaperIII.Corollary312.wPc_logVol_eq_mean",
+      "IUT.PaperIII.Corollary312.wPcRho_sum",
+      "IUT.PaperIII.Corollary312.wPcMean_one",
+      "IUT.PaperIII.Corollary312.wPcMean_eval",
+      "IUT.PaperIII.Corollary312.wPcMean_sum_eval",
+      "IUT.PaperIII.Corollary312.wPcMean_prod",
+      "IUT.PaperIII.Corollary312.wPcMean_prod_const"
+    ],
+    "cor3_12_dependency": "independent"
+  },
+  "IUT3.Rem3_9_5.i.frag.scal_hull_unit": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_9_5.i",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 127",
+      "pages_read": "none reread for this module; the hull through IUT.PaperIII.Corollary312.PacketHull (IUT III page 127 checked against renders there)"
+    },
+    "content": "Model test: on a finite product of normed fields, for every unit g with all coordinate norms 1 and every subset U, g . pktHull U = pktHull U and pktHull (g . U) = pktHull U; for unit scalars c_s of Z_p acting factorwise, pktHull (c . S) = pktHull S.",
+    "explicit_hypotheses": [
+      "normed fields L_s, finite index set",
+      "g a unit of the product with norm 1 in every coordinate"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "pktHull (g . U) = pktHull U.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.scalHull_hull_smul",
+    "lean_module": "IUT.PaperIII.Corollary312.ScalarOrbitHull",
+    "covers": "The holomorphic hull of Remark 3.9.5 (i), page 127, in the model of PacketHull.lean (product of normed fields, hull pktHull), under the union over an orbit as in the statement of Corollary 3.12.",
+    "not_covered": "That (Ind2) of IUT III page 154 acts on the packet through unit scalars or through units of norm one; that the regions of Corollary 3.12 are among the sets S; the hull on the tensor packet itself (only the hull of the image under an identification with a product of fields); Corollary 3.12.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [
+      "whether the scalar group is an action the papers allow (open; it is not shown to be (Ind2))",
+      "the region is one the papers produce (not addressed)"
+    ],
+    "ambiguities": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.scalHullNormOne",
+      "IUT.PaperIII.Corollary312.scalHull_mem_normOne_iff",
+      "IUT.PaperIII.Corollary312.scalHull_smul_apply",
+      "IUT.PaperIII.Corollary312.scalHull_norm_smul",
+      "IUT.PaperIII.Corollary312.scalHull_mem_iff_of_norm",
+      "IUT.PaperIII.Corollary312.scalHull_smul_hull",
+      "IUT.PaperIII.Corollary312.scalHull_smul_principal_subset",
+      "IUT.PaperIII.Corollary312.scalHullScalar_apply",
+      "IUT.PaperIII.Corollary312.scalHullScalar_one",
+      "IUT.PaperIII.Corollary312.scalHullScalar",
+      "IUT.PaperIII.Corollary312.scalHullScalar_mem",
+      "IUT.PaperIII.Corollary312.scalHull_scalar_smul"
+    ]
+  },
+  "IUT3.Rem3_9_5.i.frag.scal_hull_orbit": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_9_5.i",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 127",
+      "pages_read": "none reread for this module; the hull through IUT.PaperIII.Corollary312.PacketHull (IUT III page 127 checked against renders there)"
+    },
+    "content": "Model test: for proper factors, the hull of the union over a family of norm-one units containing 1 of the translates of any subset U is pktHull U; for an IndeterminacyOrbit on the product whose joint group consists of norm-one units, the hull of the orbit union is the hull of the base region; in particular for the orbit of unit scalars of Z_p acting factorwise.",
+    "explicit_hypotheses": [
+      "normed fields L_s, proper, finite index set",
+      "joint group contained in the norm-one units"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "pktHull O.orbitUnion = pktHull O.baseRegion.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.scalHull_orbitUnion",
+    "lean_module": "IUT.PaperIII.Corollary312.ScalarOrbitHull",
+    "covers": "The holomorphic hull of Remark 3.9.5 (i), page 127, in the model of PacketHull.lean (product of normed fields, hull pktHull), under the union over an orbit as in the statement of Corollary 3.12.",
+    "not_covered": "That (Ind2) of IUT III page 154 acts on the packet through unit scalars or through units of norm one; that the regions of Corollary 3.12 are among the sets S; the hull on the tensor packet itself (only the hull of the image under an identification with a product of fields); Corollary 3.12.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [
+      "whether the scalar group is an action the papers allow (open; it is not shown to be (Ind2))",
+      "the region is one the papers produce (not addressed)"
+    ],
+    "ambiguities": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.scalHull_iUnion",
+      "IUT.PaperIII.Corollary312.scalHullOrbit",
+      "IUT.PaperIII.Corollary312.scalHullOrbit_le",
+      "IUT.PaperIII.Corollary312.scalHull_orbitUnion_scalar"
+    ]
+  },
+  "IUT3.Rem3_9_5.i.frag.scal_hull_logvolume": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_9_5.i",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 127",
+      "pages_read": "none reread for this module; the hull through IUT.PaperIII.Corollary312.PacketHull (IUT III page 127 checked against renders there)"
+    },
+    "content": "Model test: for finite extensions of Q_p with the spectral norm and every family of measures, the normalized log-volume (normalized at O) of the hull of the scalar orbit union of any region S equals that of pktHull S (inflation 0); for Haar measures and relatively compact S with nonzero projections it is the weighted sum of pktHull_muLog_hull.",
+    "explicit_hypotheses": [
+      "finite extensions L_s of Q_p with the spectral norm",
+      "S any subset (second statement: relatively compact, nonzero projections, Haar measures)"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "padicMuLog (pktHull orbitUnion) = padicMuLog (pktHull S).",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.scalHull_muLog_orbit",
+    "lean_module": "IUT.PaperIII.Corollary312.ScalarOrbitHull",
+    "covers": "The holomorphic hull of Remark 3.9.5 (i), page 127, in the model of PacketHull.lean (product of normed fields, hull pktHull), under the union over an orbit as in the statement of Corollary 3.12.",
+    "not_covered": "That (Ind2) of IUT III page 154 acts on the packet through unit scalars or through units of norm one; that the regions of Corollary 3.12 are among the sets S; the hull on the tensor packet itself (only the hull of the image under an identification with a product of fields); Corollary 3.12.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [
+      "whether the scalar group is an action the papers allow (open; it is not shown to be (Ind2))",
+      "the region is one the papers produce (not addressed)"
+    ],
+    "ambiguities": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.scalHull_muLog_orbit_formula"
+    ]
+  },
+  "IUT3.Rem3_9_5.i.frag.scal_hull_tensor": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_9_5.i",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 127",
+      "pages_read": "none reread for this module; the hull through IUT.PaperIII.Corollary312.PacketHull (IUT III page 127 checked against renders there)"
+    },
+    "content": "Model test: for a Q_p-algebra T and a Q_p-algebra isomorphism e of T with a product of normed fields (proper), multiplication by u in Z_p^x on T becomes the constant scalar (u, ..., u), so the hull of e(u . S) and of the image of the union over all u is pktHull (e(S)).",
+    "explicit_hypotheses": [
+      "T a Q_p-algebra",
+      "e : T equiv Pi L_s as Q_p-algebras",
+      "L_s normed Q_p-algebras, proper"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "pktHull (e '' (union over u of u . S)) = pktHull (e '' S).",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.scalHull_tensor_orbit",
+    "lean_module": "IUT.PaperIII.Corollary312.ScalarOrbitHull",
+    "covers": "The holomorphic hull of Remark 3.9.5 (i), page 127, in the model of PacketHull.lean (product of normed fields, hull pktHull), under the union over an orbit as in the statement of Corollary 3.12.",
+    "not_covered": "That (Ind2) of IUT III page 154 acts on the packet through unit scalars or through units of norm one; that the regions of Corollary 3.12 are among the sets S; the hull on the tensor packet itself (only the hull of the image under an identification with a product of fields); Corollary 3.12. Independent scalars on the tensor factors act only through their product.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [
+      "whether the scalar group is an action the papers allow (open; it is not shown to be (Ind2))",
+      "the region is one the papers produce (not addressed)"
+    ],
+    "ambiguities": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.scalHull_tensor_image",
+      "IUT.PaperIII.Corollary312.scalHull_tensor_smul"
+    ]
+  },
+  "IUT3.Prop3_9.iii.frag.admArFamily": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.iii",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 115 to 117",
+      "pages_read": "rendered and checked: IUT III pages 115, 117, 174; IUT IV page 13"
+    },
+    "content": "An inhabitant of AdmissiblePlaceFamily from arithmetic data: places Nat.Primes, at p the field Q_p with the Borel structure and the Haar measure normalized on Z_p, hull p^(k_p) Z_p, q-pilot region p^(j_p) Z_p, unit weights, for finitely supported k, j : Nat.Primes ->0 Z. The support fields follow from finite support (the local log-volume vanishes exactly where the exponent does); the measure fields come from PadicPosFiniteSet.",
+    "explicit_hypotheses": [
+      "k, j finitely supported integer exponents"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "Defines admArFamily k j : AdmissiblePlaceFamily over Nat.Primes.",
+    "definitions_required": [],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.admArFamily",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesArithmetic",
+    "covers": "Prop 3.9 (iii), page 117: zero log-volume at all but finitely many places, read as: the region is Z_p at all but finitely many primes.",
+    "not_covered": "The regions are fractional ideals chosen here, not regions the papers produce from initial Theta-data; only nonarchimedean places; the hull map is the identity on fractional ideals, not the hull of Remark 3.9.5.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "NOT_EXTRACTED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test"
+  },
+  "IUT3.Prop3_9.iii.frag.admArFamily_thetaLogVolume": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.iii",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 115 to 117",
+      "pages_read": "rendered and checked: IUT III pages 115, 117, 174; IUT IV page 13"
+    },
+    "content": "Through AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum, the global Theta-side log-volume of admArFamily k j is -sum_p k_p log p; through admQLogVolume_eq_finset_sum the q side is -sum_p j_p log p (a real number); the global comparison is equivalent to sum k_p log p <= sum j_p log p.",
+    "explicit_hypotheses": [
+      "k, j finitely supported integer exponents"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "globalThetaLogVolume = -(sum over supp k of k_p log p); globalQLogVolume = -(sum over supp j of j_p log p).",
+    "definitions_required": [],
+    "results_used": [
+      "IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum"
+    ],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.admArFamily_thetaLogVolume",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesArithmetic",
+    "covers": "Prop 3.9 (iii), page 117: the global log-volume as the sum of the local log-volumes.",
+    "not_covered": "The regions are fractional ideals chosen here, not regions the papers produce from initial Theta-data; only nonarchimedean places; the hull map is the identity on fractional ideals, not the hull of Remark 3.9.5.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test"
+  },
+  "IUT3.Cor3_12.Statement.frag.admArFamily_conclusion": {
+    "kind": "fragment",
+    "parent": "IUT3.Cor3_12.Statement",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 115 to 117",
+      "pages_read": "rendered and checked: IUT III pages 115, 117, 174; IUT IV page 13"
+    },
+    "content": "If k_p <= j_p at every prime, j >= 0 and j != 0, the sign condition holds and admConclusion_of_placewiseContainment gives the conclusion for the global numbers of admArFamily k j; its containment hypothesis is proved from p^(j_p) Z_p subset p^(k_p) Z_p. For k = delta_3, j = delta_2 the sign condition holds and the conclusion fails for every sign argument (admArExample_fails).",
+    "explicit_hypotheses": [
+      "k_p <= j_p for every prime p",
+      "j_p >= 0 for every p",
+      "j != 0"
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "There is a sign argument hneg with Conclusion (admPilotLogVolumes hneg); and a family where the conclusion fails.",
+    "definitions_required": [],
+    "results_used": [
+      "IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment"
+    ],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.admArFamily_conclusion",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesArithmetic",
+    "covers": "Cor 3.12, page 174: the sign condition |log(q)| > 0 and the form of the conclusion, for chosen regions.",
+    "not_covered": "The regions are fractional ideals chosen here, not regions the papers produce from initial Theta-data; only nonarchimedean places; the hull map is the identity on fractional ideals, not the hull of Remark 3.9.5. Not about Corollary 3.12 for the papers' regions.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test"
   }
 }

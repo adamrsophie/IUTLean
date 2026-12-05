@@ -92,7 +92,11 @@ volume bound does not give an inclusion `p^{c} · B ⊆ R` with `c = ½ (Σ_i δ
   (`locDiscCsEquiv`, with `K` and `L` in one universe), and `v_3(disc L) = 11`
   (`locDiscCs_split`; computed a second way by `locDiscCs_cross_check`).
 * Nothing here identifies the normalization used by the hull step of IUT III Corollary 3.12, or
-  says whether an allowance of IUT IV pays for the loss `−μ^log(R)`.
+  says whether an allowance of IUT IV pays for the loss `−μ^log(R)`, here. The mean of the
+  loss under the normalized weights of IUT III page 94, its bounds by levels and for a
+  procession, the case of at most one factor with positive different order (`R_I = (R_I)^∼`),
+  and the place of the loss in the proof of Proposition 1.4 (iii) (page 14) are in
+  `IUT.PaperIII.Corollary312.WeightedPacketCost`.
 -/
 
 open MeasureTheory IUT.PaperIV.LocalFields IUT.Audit.TensorOrderIndex

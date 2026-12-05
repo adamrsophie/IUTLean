@@ -20,7 +20,9 @@
 # the inventory, AssumptionsLedger.lean prints their elaborated types, and gen_ledger.py
 # renders docs/ASSUMPTIONS_LEDGER.md from them and from the hand-written
 # data/ledger/entries.json. It fails when an entry is missing or does not match the exported
-# signature (a hypothesis without a class, a class for a hypothesis that no longer exists).
+# signature (a hypothesis without a class, a class for a hypothesis that no longer exists), or
+# when the digests an entry records differ from the export (scripts/gen_ledger.py acknowledge
+# records them for named declarations; this script never does).
 set -u
 cd "$(dirname "$0")/.." || exit 2
 

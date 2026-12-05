@@ -13,7 +13,9 @@ for tensor packets in `IUT/PaperIV/LocalFields/Packets.lean`; their identificati
 log-volume of [AbsTopIII] is not formalized. For two factors, (iv) and the second inequality of
 (iii) are proved with the normalized Haar log-volume in
 `IUT/PaperIV/LocalFields/TensorLogShell.lean`, and the first inequality of (iii), with the
-additivity of page 14, in `IUT/PaperIV/LocalFields/TensorAdditivity.lean`. The log-volume `μ^log` of
+additivity of page 14, in `IUT/PaperIV/LocalFields/TensorAdditivity.lean`. For any finite
+number of factors, all clauses of (iii) are proved in the same model in
+`IUT/PaperIV/LocalFields/PacketPrincipalVolume.lean` (`ppv_prop1_4_iii`). The log-volume `μ^log` of
 [AbsTopIII], Proposition 5.7, on compact open subsets of `p`-adic fields and their tensor
 products, is not formalized. Its properties used in the proof enter here as real-number hypotheses:
 

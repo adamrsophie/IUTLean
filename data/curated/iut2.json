@@ -1384,7 +1384,11 @@
    "IUT2.Ex1_8.frag.ism_orbit_hull_box",
    "IUT2.Ex1_8.frag.ism_orbit_hull_logvolume",
    "IUT2.Ex1_8.frag.ism_orbit_additive_hull",
-   "IUT2.Ex1_8.frag.ism_orbit_scalar"
+   "IUT2.Ex1_8.frag.ism_orbit_scalar",
+   "IUT2.Ex1_8.frag.ism_rigid_scalar",
+   "IUT2.Ex1_8.frag.ism_rigid_level",
+   "IUT2.Ex1_8.frag.ism_rigid_family",
+   "IUT2.Ex1_8.frag.ism_rigid_candidate"
   ]
  },
  "IUT2.Rem1_10_2": {
@@ -7348,6 +7352,141 @@
    "the statement concerns this coordinate model only, not Corollary 3.12"
   ],
   "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_rigid_scalar": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39",
+   "pages_read": "rendered IUT II page 39"
+  },
+  "content": "A Z_p-linear automorphism f of a finite free Z_p-module that maps every open submodule (one containing p^n times the module) into itself is multiplication by a unit of Z_p; conversely a unit scalar maps every submodule onto itself; a submodule of finite index is open.",
+  "explicit_hypotheses": [
+   "Lambda a finite free Z_p-module",
+   "f : Lambda equiv Lambda Z_p-linear",
+   "f maps every submodule M with p^n Lambda in M into M"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "f = c * id for some c in Z_p^x.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmRigidity.ismRigid_scalar",
+  "lean_module": "IUT.PaperII.IsmRigidity",
+  "covers": "The linear algebra of the rigidity of Ism at one level, in every rank, unconditionally; the converse.",
+  "not_covered": "That log(O_F^x) is a finite free Z_p-module is not used and not proved; the finite level is treated in ismRigid_level_scalar. Open implies finite index is not proved.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.PaperII.IsmRigidity.ismRigid_frame_scalar",
+   "IUT.PaperII.IsmRigidity.ismRigid_unit_smul_image",
+   "IUT.PaperII.IsmRigidity.ismRigid_open_of_index"
+  ],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_rigid_level": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39",
+   "pages_read": "rendered IUT II page 39"
+  },
+  "content": "For a finite extension E of Q_p, a Z_p-linear map of E that maps log(O_E^x) onto itself and every open sublattice of log(O_E^x) into itself is multiplication by a unit of Z_p on all of E.",
+  "explicit_hypotheses": [
+   "E a finite extension of Q_p (variables of IsmFiniteLevel)",
+   "phi : E -> E Z_p-linear",
+   "phi maps ismLogLattice p k E top onto itself",
+   "phi maps every Z_p-submodule M of ismLogLattice p k E top with p^n ismLogLattice in M into M"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "phi = c * id on E for some c in Z_p^x.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmRigidity.ismRigid_level_scalar",
+  "lean_module": "IUT.PaperII.IsmRigidity",
+  "covers": "At one finite level, the conclusion of Steps 4 and 5 of the proof of Proposition 3.3 of the public draft Template Bounds and Recovery Obligations for IUT III, Corollary 3.12 by manchichi (pseudonym), version 1.0, self-dated 17 November 2026, not a refereed paper, reached through the bounds p* O_E in log(O_E^x) in p^(-b) O_E instead of the draft's Step 4, under the readings of IUT.PaperII.IsmFiniteLevel with base Q_p.",
+  "not_covered": "That every open sublattice is preserved by an element of the level group (local class field theory) is the hypothesis of IUT2.Ex1_8.frag.ism_rigid_family.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_rigid_family": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39",
+   "pages_read": "rendered IUT II page 39"
+  },
+  "content": "Under the existence theorem of local class field theory in lattice form (ismRigidClassFieldClaim), a map of an ambient field that agrees on every finite level F with an element of ismFiniteLevel p Q_p F (ismRigidFamily) is multiplication by one unit c in Z_p^x on every finite level.",
+  "explicit_hypotheses": [
+   "hCFT : ismRigidClassFieldClaim p Omega",
+   "hPhi : ismRigidFamily p Omega Phi"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "There is c in Z_p^x with Phi x = c * x for every x in every finite level.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmRigidity.ismRigid_family_scalar",
+  "lean_module": "IUT.PaperII.IsmRigidity",
+  "covers": "The forward direction of the rigidity of Ism (Proposition 3.3 of the public draft Template Bounds and Recovery Obligations for IUT III, Corollary 3.12 by manchichi (pseudonym), version 1.0, self-dated 17 November 2026, not a refereed paper, for k = Q_p; the paper argument is the draft's) under one reading of page 39, with local class field theory as a named hypothesis.",
+  "not_covered": "ismRigidClassFieldClaim is not proved (the draft argues it on paper through the existence theorem of local class field theory; not checked in Lean). The converse on the fields, the identification with O^{x mu}(G), the inverse limit, and the transport to (Ind2) of IUT III Theorem 3.11 through IUT III Proposition 1.2 (vi) are not proved. Nothing concerns (Ind1) or Corollary 3.12.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "obligations": [
+   "IUT.PaperII.IsmRigidity.ismRigidClassFieldClaim: every open sublattice of log(O_F^x) is the image of log(O_E^x) under the sum over the Q_p-automorphisms of a finite level E containing F that fix F (the existence theorem of local class field theory with log o N = Tr o log; a classical theorem, not a statement of IUT)"
+  ],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.PaperII.IsmRigidity.ismRigid_level_preserves"
+  ],
+  "scope": "model_test"
+ },
+ "IUT2.Ex1_8.frag.ism_rigid_candidate": {
+  "kind": "fragment",
+  "parent": "IUT2.Ex1_8",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory II",
+   "pdf_pages": "page 39",
+   "pages_read": "rendered IUT II page 39"
+  },
+  "content": "For s in Omega with s^2 = 2 (p = 5) and a finite level E with a finite set T of automorphisms and an intermediate field L whose trace image of log(O_L^x) is the image of ismWildDiagLattice 5 under (a, b) -> a + b s, no element of ismFiniteLevel 5 Q_5 E acts on Q_5(s) as candH.",
+  "explicit_hypotheses": [
+   "hp : p = 5",
+   "hs2 : s ^ 2 = 2",
+   "hE : the trace image of log(O_L^x) under T equals the image of ismWildDiagLattice p in the coordinates 1, s"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "No phi in ismFiniteLevel p Q_p E satisfies phi(a + b s) = a + 2 b s for all a, b.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperII.IsmRigidity.ismRigid_candH_not_restriction_five",
+  "lean_module": "IUT.PaperII.IsmRigidity",
+  "covers": "At a field level (not a coordinate model), candH is not the restriction of an element of the level group, given the trace lattice; 2 is not a square in Q_5 is proved.",
+  "not_covered": "The hypothesis hE (local class field theory for one sublattice of log(O_K^x) = 5 O_K, K = Q_5(sqrt 2)) is a paper argument, not checked in Lean, and so is the arithmetic of the level (cyclic of degree 5 over K, Galois closure of degree 50 over Q_5).",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "obligations": [
+   "hE: a finite level E, a finite set T of its automorphisms and an intermediate field L with sum over T of log(O_L^x) equal to {5(a + b sqrt 2) : a + b = 0 mod 5} (the existence theorem of local class field theory for this sublattice; a paper argument, not checked in Lean)"
+  ],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.PaperII.IsmRigidity.ismRigid_candH_not_restriction",
+   "IUT.PaperII.IsmRigidity.ismRigidCoord_injective",
+   "IUT.PaperII.IsmRigidity.ismRigid_two_not_square",
+   "IUT.PaperII.IsmRigidity.ismRigid_zmod_five_sq_ne_two"
+  ],
   "scope": "model_test"
  }
 }

@@ -60,6 +60,11 @@ those of `IUT.PaperII.IsmFiniteLevel`; this file uses its `ismLevelGroup`, `ismF
   `Ism(G_k) = ℤ_p^×`; the draft leaves open whether that realization is the one used in IUT III,
   Theorem 3.11. Page 39 names the image of the profinite integers in `ℤ_p^×` as a second example of
   a closed subgroup of `Ism`, and does not say whether `Ism` is larger.
+* `IUT.PaperII.IsmRigidity` checks this argument in Lean with the existence theorem of local
+  class field theory as an explicit hypothesis (`ismRigidClassFieldClaim`, not proved):
+  `ismRigid_scalar` (a finite free `ℤ_p`-module, unconditional), `ismRigid_level_scalar` (one
+  level, unconditional), `ismRigid_family_scalar` (all levels, conditional), and
+  `ismRigid_candH_not_restriction_five` (the candidate, conditional on the trace lattice).
 * A statement about an action is not a statement about IUT until the action is shown to be one
   the papers allow. Nothing here concerns Corollary 3.12.
 -/

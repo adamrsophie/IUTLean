@@ -109,6 +109,12 @@ and `labelAverage` of `LabelAverage.lean` is `wPktProcAvg` over `𝔽_l^⋇`
 (`wPktProcAvg_eq_labelAverage`). The abstract layer takes the per-label values as free inputs;
 here they are the weighted log-volumes of real packets.
 
+*Product form of the weights.* In `IUT.PaperIII.Corollary312.WeightedPacketCost`:
+`w_t · dim_t = Π_α ρ(v_α)` with `ρ(v) = f(v) / Σ_w f(w)` (`wPc_weight_dim`), so `wPktLogVol` is
+the mean, for these product weights, of the log-volumes divided by the dimension
+(`wPc_logVol_eq_mean`), and the mean of the index cost of `R_t` in `(R_t)^∼`
+(`wPc_logVol_integers_bound`).
+
 *Remark 3.1.1 (iv)* (`wPktEMeasure`, `wPkt_EMeasure_log`): the `𝓔`-weighted measure, defined on
 all subsets of `M_V` through `M_W` (the page's homeomorphism `M_{E*V} ≅ M_W` is used as the
 definition of the measure space), and the display of page 97 on direct product regions, for

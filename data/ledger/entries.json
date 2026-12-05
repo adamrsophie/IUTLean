@@ -27,12 +27,30 @@
    },
    "hred": {
     "class": "conclusion_form",
+    "kind": "earlier_theorem",
     "note": "display (8.9), which the authors derive from their Theorem 7.5.1 (their form of Corollary 3.12) and Claim 5.0.1; the decisive comparison of the chain enters here"
    },
    "hsmall": {
     "class": "claim",
     "note": "the small place estimate (8.7), with +1"
    }
+  },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hF": "a18482a4e2637bb1",
+    "hPi": "6326cef49708e1b6",
+    "hinf": "1704bca1b7166ba3",
+    "hl": "4931a94b55abd815",
+    "hlarge": "1839ab95f34a26eb",
+    "hlogB": "7e0198d3b03c0545",
+    "hred": "312cf476d11e4cf3",
+    "hsmall": "4d8b4c4d114d4c27"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "9fe59906db694fcf",
+   "unfolds": {}
   },
   "flags": [
    "conclusion_as_hypothesis",
@@ -62,6 +80,7 @@
    },
    "hinter": {
     "class": "conclusion_form",
+    "kind": "earlier_theorem",
     "note": "the first display of the proof, derived by the authors from their Theorem 7.5.1 (their form of Corollary 3.12) and further bounds"
    },
    "hl": {
@@ -80,6 +99,23 @@
     "class": "claim",
     "note": "the pilot relation below (3.3); proved only for pilot degrees given as data, not from an elliptic curve"
    }
+  },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hD": "38cd72ece92595ee",
+    "hP0": "62beebf4941b1407",
+    "hP1": "aa52baa5e19f9843",
+    "hinter": "4dbee3be7c4a8036",
+    "hl": "55c05dee1de5e1b7",
+    "hn": "b04ca81a9590d982",
+    "hq": "27c30043610a0f2d",
+    "hθ": "fa75d074d7f706ea"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "6f2f8775d091850d",
+   "unfolds": {}
   },
   "flags": [
    "conclusion_as_hypothesis",
@@ -104,6 +140,23 @@
     "note": "κ > 3/2"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.ABC.Variants.ABCWithExponent": "1931046368",
+    "IUT.Applications.ZhouExplicit.ZhouCorollary33": "3351503272"
+   },
+   "hypotheses": {
+    "h": "868dd22ee726d5b4",
+    "hκ": "8dd838bebb39ebee"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "edc740d49e467d4f",
+   "unfolds": {
+    "IUT.ABC.Variants.ABCWithExponent": "60914836645cb41f",
+    "IUT.Applications.ZhouExplicit.ZhouCorollary33": "3012ddf36f1fcee6"
+   }
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "Zhou I Corollary 3.3 itself, which rests on Theorem 3.2 (i) and through it on the author's version of Corollary 3.12.",
@@ -120,6 +173,22 @@
     "note": "Zhou I Theorem 3.2 (i) (ZhouTheorem32i), an external claim"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.Applications.ZhouExplicit.ZhouCorollary33": "3351503272",
+    "IUT.Applications.ZhouExplicit.ZhouTheorem32i": "2406944806"
+   },
+   "hypotheses": {
+    "h": "e837c367f2e2859c"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "112cac568c77748e",
+   "unfolds": {
+    "IUT.Applications.ZhouExplicit.ZhouCorollary33": "3012ddf36f1fcee6",
+    "IUT.Applications.ZhouExplicit.ZhouTheorem32i": "630805b6d085def9"
+   }
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "Zhou I Theorem 3.2 (i).",
@@ -134,6 +203,22 @@
    "h": {
     "class": "claim",
     "note": "(3-2-eq4) of Zhou I for log N ≥ 680 (ZhouNLevelBound 680)"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.Applications.ZhouExplicit.ZhouNLevelBound": "2604339519",
+    "IUT.Applications.ZhouExplicit.ZhouTheorem32i": "2406944806"
+   },
+   "hypotheses": {
+    "h": "1dc5c426d3ddc586"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "a57a38aa7db53234",
+   "unfolds": {
+    "IUT.Applications.ZhouExplicit.ZhouNLevelBound": "4ecc848e78e7c5cb",
+    "IUT.Applications.ZhouExplicit.ZhouTheorem32i": "630805b6d085def9"
    }
   },
   "flags": [],
@@ -177,12 +262,36 @@
    },
    "hmodel": {
     "class": "conclusion_form",
+    "kind": "earlier_theorem",
     "note": "Zhou I Proposition 1.9 in numerical form, the author's version of IUT III Corollary 3.12; the decisive comparison enters here"
    },
    "hq": {
     "class": "side",
     "note": "2l divides e_p v_p"
    }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.Applications.ZhouExplicit.zhouA": "1311139267",
+    "IUT.Applications.ZhouExplicit.zhouB": "3399203325",
+    "IUT.Applications.ZhouExplicit.zhouLemma14Bound": "948241815",
+    "IUT.Applications.ZhouExplicit.zhouLogVolumeQ": "1734505887"
+   },
+   "hypotheses": {
+    "hP": "6504a68b953d689b",
+    "harc": "8708ab09d4cbdcdc",
+    "hd": "737f51667a6300f3",
+    "hdint": "1bca5a33175674ff",
+    "he": "9578a6d5df1474ea",
+    "hloc": "05b4ca0e88b14833",
+    "hm": "f79a8d89bc76618d",
+    "hmodel": "0cf0d0ec8a67ce14",
+    "hq": "2cc009b3c3d282bd"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "08bd5c16cdaa6936",
+   "unfolds": {}
   },
   "flags": [
    "conclusion_as_hypothesis",
@@ -211,6 +320,18 @@
     "note": "l ≥ 5"
    }
   },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hRl": "b19c168002571353",
+    "hcor": "22bc0e540854eaad",
+    "hl": "4931a94b55abd815"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "5c21e9b966ff1317",
+   "unfolds": {}
+  },
   "flags": [
    "free_reals"
   ],
@@ -237,6 +358,26 @@
     "note": "the support of K is {∞} only, a choice of this lemma"
    }
   },
+  "digest": {
+   "definitions": {
+    "Challenge.rad": "162724413",
+    "IUT.CompactlyBounded.CompactlyBoundedSubset.cbArch": "3203115731",
+    "IUT.CompactlyBounded.CompactlyBoundedSubset.cbSupport": "1483792090",
+    "IUT.CompactlyBounded.cbDegreeAtMostStatement": "347314165"
+   },
+   "hypotheses": {
+    "#5": "fdf76d05291d6177",
+    "h": "0b03a70b9acc10d7",
+    "hV": "ee5f3793381953ce"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "dd5c7e96e1f578b9",
+   "unfolds": {
+    "IUT.CompactlyBounded.CompactlyBoundedSubset": "01d05aa14e2b05a9",
+    "IUT.CompactlyBounded.cbDegreeAtMostStatement": "912436c8a4930826"
+   }
+  },
   "flags": [
    "model_test"
   ],
@@ -257,6 +398,22 @@
     "note": "VojtaLineMinusThreePointsBoundedDegree, the instance (P, C) of GenEll Theorem 2.1 (i) and of IUT IV Corollary 2.3; open"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.CompactlyBounded.genEllTheorem2_1iiStatement": "1261932471",
+    "IUT.VojtaNumberField.VojtaLineMinusThreePointsBoundedDegree": "2313403654"
+   },
+   "hypotheses": {
+    "h": "c1ea0aea00b37991"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "e265f0ad153b10be",
+   "unfolds": {
+    "IUT.CompactlyBounded.genEllTheorem2_1iiStatement": "82dbeb7d57bcb5aa",
+    "IUT.VojtaNumberField.VojtaLineMinusThreePointsBoundedDegree": "302887b62967aad6"
+   }
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "The bounded degree Vojta statement for the projective line minus three points.",
@@ -271,6 +428,22 @@
    "h": {
     "class": "claim",
     "note": "genEllTheorem2_1iiStatement {2}, open"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.CompactlyBounded.genEllTheorem2_1iiStatement": "1261932471",
+    "IUT.CompactlyBounded.iutIVCor2_3ReducedFormStatement": "1295091732"
+   },
+   "hypotheses": {
+    "h": "fa64e74a520235fe"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "1b4c1c5d3cb57e2d",
+   "unfolds": {
+    "IUT.CompactlyBounded.genEllTheorem2_1iiStatement": "82dbeb7d57bcb5aa",
+    "IUT.CompactlyBounded.iutIVCor2_3ReducedFormStatement": "fbd4fe5dda940929"
    }
   },
   "flags": [
@@ -295,6 +468,23 @@
     "note": "Thm5_4Claim, Theorem 5.4 of the explicit estimates paper"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.ABC.Variants.ABCWithExponent": "1931046368",
+    "IUT.ExplicitEstimates.Thm5_4Claim": "3325422016"
+   },
+   "hypotheses": {
+    "#3": "fdf76d05291d6177",
+    "h": "988743f242a21d0b"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "ab0db8dc66a3d70a",
+   "unfolds": {
+    "IUT.ABC.Variants.ABCWithExponent": "60914836645cb41f",
+    "IUT.ExplicitEstimates.Thm5_4Claim": "f3a32492bc7c06fd"
+   }
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "Thm5_4Claim itself, a claim of the explicit estimates paper that rests on IUT.",
@@ -313,6 +503,23 @@
    "h": {
     "class": "claim",
     "note": "Thm5_3iiRationalClaim, the case L = ℚ of Theorem 5.3 (ii) of the explicit estimates paper"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.ABC.Variants.ABCWithExponent": "1931046368",
+    "IUT.ExplicitEstimates.Thm5_3iiRationalClaim": "1428602108"
+   },
+   "hypotheses": {
+    "#3": "fdf76d05291d6177",
+    "h": "b337042d4ec6c972"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "bb19d9aa5081940e",
+   "unfolds": {
+    "IUT.ABC.Variants.ABCWithExponent": "60914836645cb41f",
+    "IUT.ExplicitEstimates.Thm5_3iiRationalClaim": "6242ea3a23cb8389"
    }
   },
   "flags": [],
@@ -355,6 +562,28 @@
     "note": "ε ≤ 1"
    }
   },
+  "digest": {
+   "definitions": {
+    "Challenge.rad": "162724413",
+    "IUT.ExplicitEstimates.Thm5_3iiRationalClaim": "1428602108",
+    "IUT.ExplicitEstimates.hOne": "3393723987"
+   },
+   "hypotheses": {
+    "h": "b337042d4ec6c972",
+    "ha": "fb3ab186ce0d634d",
+    "hab": "df9906e598c3d075",
+    "habc": "e77acb327454a4c5",
+    "hb": "c72d494dddac889a",
+    "hε0": "fdf76d05291d6177",
+    "hε1": "0ffc0b5cbde757e8"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "c785364b63f8162b",
+   "unfolds": {
+    "IUT.ExplicitEstimates.Thm5_3iiRationalClaim": "6242ea3a23cb8389"
+   }
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "Thm5_3iiRationalClaim itself.",
@@ -395,6 +624,27 @@
     "note": "ε ≤ 1"
    }
   },
+  "digest": {
+   "definitions": {
+    "Challenge.rad": "162724413",
+    "IUT.ExplicitEstimates.Thm5_4Claim": "3325422016"
+   },
+   "hypotheses": {
+    "h": "988743f242a21d0b",
+    "ha": "fb3ab186ce0d634d",
+    "hab": "df9906e598c3d075",
+    "habc": "e77acb327454a4c5",
+    "hb": "c72d494dddac889a",
+    "hε0": "fdf76d05291d6177",
+    "hε1": "0ffc0b5cbde757e8"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "f51f08c2401ebc07",
+   "unfolds": {
+    "IUT.ExplicitEstimates.Thm5_4Claim": "f3a32492bc7c06fd"
+   }
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "Thm5_4Claim itself.",
@@ -415,6 +665,25 @@
     "note": "Lemma5_7Claim, elementary and proved in the paper, not proved here"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.ExplicitEstimates.Cor5_8Statement": "3149529353",
+    "IUT.ExplicitEstimates.Lemma5_7Claim": "2355974888",
+    "IUT.ExplicitEstimates.Thm5_3iiRationalClaim": "1428602108"
+   },
+   "hypotheses": {
+    "h53": "b337042d4ec6c972",
+    "h57": "ce4f74c47fa93a23"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "c14608cb22fef1c1",
+   "unfolds": {
+    "IUT.ExplicitEstimates.Cor5_8Statement": "332913ad9e260363",
+    "IUT.ExplicitEstimates.Lemma5_7Claim": "ef06f1b1fdd29aa2",
+    "IUT.ExplicitEstimates.Thm5_3iiRationalClaim": "6242ea3a23cb8389"
+   }
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "Theorem 5.3 (ii) of the explicit estimates paper; Lemma 5.7 could be proved in Lean.",
@@ -426,6 +695,14 @@
  },
  "IUT.PaperI.Capsule": {
   "binders": {},
+  "digest": {
+   "definitions": {},
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "81b9a5e7f4bac7b3",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {
    "IUT.PaperI.Capsule": "a structure of data with no proposition field: every finite index type with a family of objects is a term; no declaration of the library builds one with the constructor."
@@ -439,6 +716,21 @@
  },
  "IUT.PaperI.Capsule.capsuleFullPolyMorphism": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperI.Capsule.Hom.app": "1196306861",
+    "IUT.PaperI.Capsule.Hom.ι": "1560397602",
+    "IUT.PaperI.Capsule.index": "4285203532",
+    "IUT.PaperI.Capsule.obj": "166715459"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "1dd856bc1d712aa4",
+   "unfolds": {
+    "IUT.PaperI.Capsule": "5dc414dac9cf73f8"
+   }
+  },
   "flags": [],
   "inhabitation": {
    "IUT.PaperI.Capsule": "a structure of data with no proposition field: every finite index type with a family of objects is a term; no declaration of the library builds one with the constructor."
@@ -452,6 +744,17 @@
  },
  "IUT.PaperI.IsPolyAut": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperI.IsPolyIso": "3739908081",
+    "IUT.PaperI.PolyMorphism": "2814834613"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "b555cc4503078905",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None for the definition itself; the categories of IUT I are not formalized.",
@@ -463,6 +766,16 @@
  },
  "IUT.PaperI.IsPolyIso": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperI.PolyMorphism": "2814834613"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "13e30f9fae058c09",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None for the definition itself; the categories of IUT I are not formalized.",
@@ -474,6 +787,14 @@
  },
  "IUT.PaperI.PolyMorphism": {
   "binders": {},
+  "digest": {
+   "definitions": {},
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "65b0f6cce398d2f7",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None for the definition itself; the categories of IUT I are not formalized.",
@@ -485,6 +806,16 @@
  },
  "IUT.PaperI.PolyMorphism.comp": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperI.PolyMorphism": "2814834613"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "146869b639d842dc",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None for the definition itself; the categories of IUT I are not formalized.",
@@ -496,6 +827,16 @@
  },
  "IUT.PaperI.fullPolyIso": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperI.PolyMorphism": "2814834613"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "1aa98841cd5cdee2",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None for the definition itself; the categories of IUT I are not formalized.",
@@ -528,27 +869,63 @@
     "note": "support condition of page 117 for the q-pilot family"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.qPilot": "1143393911",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.μ": "1586712403",
+    "IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero": "2266729571"
+   },
+   "hypotheses": {
+    "admHullFinite": "a5b550ed0341447b",
+    "admHullPos": "b4db769e15b711f2",
+    "admHullSupport": "7944099950cc169a",
+    "admQPos": "cc835535c25c2b6d",
+    "admQSupport": "9c7ebcb19d750206"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "3365eeab98df7376",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero": "75dec303d625dea7"
+   }
+  },
   "flags": [
    "no_paper_instance"
   ],
   "inhabitation": {
-   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers."
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ and by admArFamily (the primes, the fractional ideals p^k ℤ_p of ℚ_p with the Haar measure normalized on ℤ_p), all model tests; no family is built from objects of the papers."
   },
   "missing_implication": "A family built from the regions of the papers: the support condition for the hulls, which per the records is not argued on the pages read, finiteness of each hull (page 175, compactness) and the construction of every region from initial Θ-data.",
   "page_hypotheses": [
    "(per record IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily, pages 115 to 117) the support condition of Proposition 3.9 (iii), page 117."
   ],
-  "paper_objects": "None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. The only terms are the model families of AdmissiblePlacesExample on intervals of ℝ.",
+  "paper_objects": "None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. The only terms are the model families of AdmissiblePlacesExample on intervals of ℝ and admArFamily of AdmissiblePlacesArithmetic (fractional ideals of ℚ_p at every prime), all model tests.",
   "summary": "Families over the places on which the global log-volume of page 117 is a finite sum of real numbers: a ComparisonSetting and a weight at each place with five proof fields; no field relates the q-pilot regions to the hulls."
  },
  "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admSettings": "587687592",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.μ": "1586712403",
+    "IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero": "2266729571"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "f308415c2e82c33c",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "18b00569dc7aff27"
+   }
+  },
   "flags": [
    "model_test",
    "no_paper_instance"
   ],
   "inhabitation": {
-   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers."
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ and by admArFamily (the primes, the fractional ideals p^k ℤ_p of ℚ_p with the Haar measure normalized on ℤ_p), all model tests; no family is built from objects of the papers."
   },
   "missing_implication": "Not applicable; it shows that conclusion_globalPilotLogVolumes_of_not_almostAllZero cannot be applied to an admissible family.",
   "page_hypotheses": [
@@ -561,6 +938,7 @@
   "binders": {
    "hcont": {
     "class": "conclusion_form",
+    "kind": "stronger_form",
     "note": "PlacewiseContainment, containment at every place: stronger than the global inequality that Step (xi-f) asserts (example_global_not_placewise)"
    },
    "hneg": {
@@ -568,28 +946,68 @@
     "note": "the global q-side log-volume is negative, |log(q)| > 0"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admPilotLogVolumes": "23795960",
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admSettings": "587687592",
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admWeights": "2469223595",
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402",
+    "IUT.PaperIII.Corollary312.PlacewiseContainment": "3880260818",
+    "IUT.PaperIII.Corollary312.globalQLogVolume": "2018542007"
+   },
+   "hypotheses": {
+    "hcont": "bf5f64460bfeab72",
+    "hneg": "0810385769b92cd8"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "410226dc6babc640",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "18b00569dc7aff27",
+    "IUT.PaperIII.Corollary312.Conclusion": "206e29f6a72f9656",
+    "IUT.PaperIII.Corollary312.PlacewiseContainment": "f3fae17e9801998a"
+   }
+  },
   "flags": [
    "conclusion_as_hypothesis",
    "no_paper_instance"
   ],
   "inhabitation": {
-   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers."
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ and by admArFamily (the primes, the fractional ideals p^k ℤ_p of ℚ_p with the Haar measure normalized on ℤ_p), all model tests; no family is built from objects of the papers."
   },
   "joint": "jointly satisfied by admExTwoPlace with q-pilot region [0, 1/2] at both places (admExTwoPlace_conclusion).",
   "missing_implication": "Placewise containment for regions of the papers, which the text does not assert: per the record, Step (xi-f), page 184, asserts only the global numerical inequality. Also a family built from the regions of the papers, with the support condition for the hulls and finiteness of each hull.",
   "page_hypotheses": [
    "(per record IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment, pages 115 to 117, 174) |log(q)| > 0, page 174."
   ],
-  "paper_objects": "None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. The only terms are the model families of AdmissiblePlacesExample on intervals of ℝ.",
+  "paper_objects": "None in Lean. An instance would take, at each place, the q-pilot region, the possible images and the hull of Corollary 3.12 with the normalized log-volume of Proposition 3.9 (i), with the support condition of page 117 for both families; none of these is constructed in the library. The only terms are the model families of AdmissiblePlacesExample on intervals of ℝ and admArFamily of AdmissiblePlacesArithmetic (fractional ideals of ℚ_p at every prime), all model tests.",
   "summary": "The bridge from places on an admissible family: placewise containment gives the conclusion for the global numbers, for every sign argument; the other hypotheses of conclusion_of_placewiseContainment are fields of the family."
  },
  "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admSettings": "587687592",
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admWeights": "2469223595",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.μ": "1586712403",
+    "IUT.PaperIII.Corollary312.PlaceWeights.placeWeight": "759415492",
+    "IUT.PaperIII.Corollary312.globalThetaLogVolume": "3540744441",
+    "IUT.PaperIII.Corollary312.logVolume": "3259658758"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "e6e345f2288b3f8d",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "18b00569dc7aff27"
+   }
+  },
   "flags": [
    "no_paper_instance"
   ],
   "inhabitation": {
-   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ (model tests); no family is built from objects of the papers."
+   "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily": "inhabited by the model families admExTwoPlace (two places) and admExNat (ℕ) on intervals of ℝ and by admArFamily (the primes, the fractional ideals p^k ℤ_p of ℚ_p with the Haar measure normalized on ℤ_p), all model tests; no family is built from objects of the papers."
   },
   "missing_implication": "The local log-volumes of Proposition 3.9 (i) and a family built from the regions of the papers.",
   "page_hypotheses": [
@@ -600,6 +1018,20 @@
  },
  "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullSupport": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExSetting": "2484321403",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.qPilot": "1143393911",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.μ": "1586712403",
+    "IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero": "2266729571"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "e383ccd06390e1ff",
+   "unfolds": {}
+  },
   "flags": [
    "model_test"
   ],
@@ -613,6 +1045,22 @@
  },
  "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_fails": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admPilotLogVolumes": "23795960",
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admSettings": "587687592",
+    "IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admWeights": "2469223595",
+    "IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace": "2372023742",
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402",
+    "IUT.PaperIII.Corollary312.GlobalLogVolumeComparison": "3242957986",
+    "IUT.PaperIII.Corollary312.globalQLogVolume": "2018542007"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "3b0cb7965d6314fd",
+   "unfolds": {}
+  },
   "flags": [
    "model_test"
   ],
@@ -635,6 +1083,19 @@
     "note": "the union of the possible images lies in the hull domain; per the module, the paper does not say that this union is a direct product region; a choice"
    }
   },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "isHullMap": "bf51f144612df4e9",
+    "union_mem": "d04b66d923bb2a3c"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "7a194092f1271cc4",
+   "unfolds": {
+    "IUT.PaperIII.Remark3_9_5.IsHullMap": "4a46d4155d22219c"
+   }
+  },
   "flags": [
    "no_paper_instance"
   ],
@@ -650,6 +1111,19 @@
  },
  "IUT.PaperIII.Corollary312.ComparisonSetting.Containment": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.qPilot": "1143393911"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "b27605c8f0559956",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting": "3388195a9855d8d8"
+   }
+  },
   "flags": [
    "no_paper_instance"
   ],
@@ -665,6 +1139,19 @@
  },
  "IUT.PaperIII.Corollary312.ComparisonSetting.LogVolumeComparison": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.qLogVolume": "299446314",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.thetaLogVolume": "703655877"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "6917da6bc3a19c96",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting": "3388195a9855d8d8"
+   }
+  },
   "flags": [
    "no_paper_instance"
   ],
@@ -693,6 +1180,27 @@
     "note": "μ(hull) ≠ 0, so −|log(Θ)| ≠ −∞, the value set ℝ ∪ {+∞}"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.LogVolumeComparison": "4031760465",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.qPilot": "1143393911",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.toPilotLogVolumes": "1893535629",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.μ": "1586712403",
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402"
+   },
+   "hypotheses": {
+    "hq0": "a9b01b50c1c9ca06",
+    "hq1": "bb70c852ceb4bb25",
+    "hΘ": "f3fb5ddbe7f8c65f"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "7ffa424854cb4aa2",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting": "3388195a9855d8d8"
+   }
+  },
   "flags": [
    "no_paper_instance"
   ],
@@ -711,6 +1219,7 @@
   "binders": {
    "hcont": {
     "class": "conclusion_form",
+    "kind": "stronger_form",
     "note": "Containment: the q-pilot region lies in the hull of the union of the possible images, which implies LogVolumeComparison, the inequality of the conclusion (logVolumeComparison_of_containment)"
    },
    "hfin": {
@@ -724,6 +1233,30 @@
    "hq1": {
     "class": "side",
     "note": "μ(q-pilot) < 1, the sign condition of page 174"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.Containment": "2071182987",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.qPilot": "1143393911",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.toPilotLogVolumes": "1893535629",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.μ": "1586712403",
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402"
+   },
+   "hypotheses": {
+    "hcont": "c0216a1e8fc0f981",
+    "hfin": "32f498b5fed30160",
+    "hq0": "a9b01b50c1c9ca06",
+    "hq1": "bb70c852ceb4bb25"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "9d9494592327f7ae",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting": "3388195a9855d8d8",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.Containment": "4a5d8919010e56c8",
+    "IUT.PaperIII.Corollary312.Conclusion": "206e29f6a72f9656"
    }
   },
   "flags": [
@@ -745,7 +1278,25 @@
   "binders": {
    "h": {
     "class": "conclusion_form",
+    "kind": "stronger_form",
     "note": "Containment, the region form of the comparison; the conclusion LogVolumeComparison is the numerical form"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.Containment": "2071182987",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.LogVolumeComparison": "4031760465"
+   },
+   "hypotheses": {
+    "h": "c0216a1e8fc0f981"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "56b053575282d685",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting": "3388195a9855d8d8",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.Containment": "4a5d8919010e56c8",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.LogVolumeComparison": "f6449f227e84cf41"
    }
   },
   "flags": [
@@ -764,6 +1315,20 @@
  },
  "IUT.PaperIII.Corollary312.IntervalExample.example_bridge_hypotheses": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.Containment": "2071182987",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.qPilot": "1143393911",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.μ": "1586712403",
+    "IUT.PaperIII.Corollary312.IntervalExample.setting": "1864049428"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "727c114eef3c0827",
+   "unfolds": {}
+  },
   "flags": [
    "model_test"
   ],
@@ -777,6 +1342,23 @@
  },
  "IUT.PaperIII.Corollary312.IntervalExample.example_comparison_fails": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.Containment": "2071182987",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.LogVolumeComparison": "4031760465",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.qPilot": "1143393911",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.toPilotLogVolumes": "1893535629",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.μ": "1586712403",
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402",
+    "IUT.PaperIII.Corollary312.IntervalExample.setting": "1864049428"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "241b46bc2b532d5d",
+   "unfolds": {}
+  },
   "flags": [
    "model_test"
   ],
@@ -790,6 +1372,20 @@
  },
  "IUT.PaperIII.Corollary312.IntervalExample.example_union_matters": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.Containment": "2071182987",
+    "IUT.PaperIII.Corollary312.IntervalExample.hull": "1350479038",
+    "IUT.PaperIII.Corollary312.IntervalExample.intervalImage": "627706942",
+    "IUT.PaperIII.Corollary312.IntervalExample.setting": "1864049428",
+    "IUT.PaperIII.Corollary312.logVolume": "3259658758"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "357f23d6eb49811f",
+   "unfolds": {}
+  },
   "flags": [
    "model_test"
   ],
@@ -805,7 +1401,7 @@
   "binders": {
    "isHullMap": {
     "class": "page",
-    "note": "the hull axioms (P1) to (P3)"
+    "note": "IsHullMap: the hull axioms (P1) to (P3) and ℍ ⊆ ℙ, φ(ℙ) ⊆ ℍ"
    },
    "logVol_mono": {
     "class": "regularity",
@@ -814,6 +1410,20 @@
    "union_mem": {
     "class": "regularity",
     "note": "the union of the possible images lies in the hull domain; a choice"
+   }
+  },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "isHullMap": "bf51f144612df4e9",
+    "logVol_mono": "bbff055931495593",
+    "union_mem": "d04b66d923bb2a3c"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "4d4b5e3d30133058",
+   "unfolds": {
+    "IUT.PaperIII.Remark3_9_5.IsHullMap": "4a46d4155d22219c"
    }
   },
   "flags": [
@@ -833,6 +1443,7 @@
   "binders": {
    "hcont": {
     "class": "conclusion_form",
+    "kind": "stronger_form",
     "note": "Containment, the region form of the comparison of the conclusion"
    },
    "hfin": {
@@ -846,6 +1457,29 @@
    "hq": {
     "class": "side",
     "note": "−|log(q)| ≠ −∞"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402",
+    "IUT.PaperIII.Corollary312.RegionComparison.Containment": "1689026306",
+    "IUT.PaperIII.Corollary312.RegionComparison.qLogVolume": "1604717998",
+    "IUT.PaperIII.Corollary312.RegionComparison.thetaLogVolume": "1787021544",
+    "IUT.PaperIII.Corollary312.RegionComparison.toPilotLogVolumes": "2823596735"
+   },
+   "hypotheses": {
+    "hcont": "c0216a1e8fc0f981",
+    "hfin": "c442e78712066a79",
+    "hneg": "35ed9092fabaa86f",
+    "hq": "5dfd0809edbce144"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "768c765694264624",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.Conclusion": "206e29f6a72f9656",
+    "IUT.PaperIII.Corollary312.RegionComparison": "56e9c7a45dfad994",
+    "IUT.PaperIII.Corollary312.RegionComparison.Containment": "935153535ea2de83"
    }
   },
   "flags": [
@@ -864,6 +1498,24 @@
  },
  "IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_conclusion": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.qPilot": "1143393911",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.μ": "1586712403",
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402",
+    "IUT.PaperIII.Corollary312.TwoPlaceExample.qPair": "1587631898",
+    "IUT.PaperIII.Corollary312.TwoPlaceExample.settings": "3103167063",
+    "IUT.PaperIII.Corollary312.globalPilotLogVolumes": "847845270",
+    "IUT.PaperIII.Corollary312.globalQLogVolume": "2018542007",
+    "IUT.PaperIII.Corollary312.unitPlaceWeights": "2324197423"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "e8359a9fc96389a1",
+   "unfolds": {}
+  },
   "flags": [
    "model_test"
   ],
@@ -877,6 +1529,21 @@
  },
  "IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_not_placewise": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.LogVolumeComparison": "4031760465",
+    "IUT.PaperIII.Corollary312.GlobalLogVolumeComparison": "3242957986",
+    "IUT.PaperIII.Corollary312.PlacewiseContainment": "3880260818",
+    "IUT.PaperIII.Corollary312.TwoPlaceExample.qPair": "1587631898",
+    "IUT.PaperIII.Corollary312.TwoPlaceExample.settings": "3103167063",
+    "IUT.PaperIII.Corollary312.unitPlaceWeights": "2324197423"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "64edaacd7835a533",
+   "unfolds": {}
+  },
   "flags": [
    "model_test"
   ],
@@ -893,6 +1560,22 @@
    "hfin": {
     "class": "claim",
     "note": "−|log(Θ)| ≠ +∞, the finiteness conjunct of the conclusion"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402",
+    "IUT.PaperIII.Corollary312.ConstantForm": "1699503898",
+    "IUT.PaperIII.Corollary312.PilotLogVolumes.negLogTheta": "4154586406"
+   },
+   "hypotheses": {
+    "hfin": "98608900d64bf528"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "231320732bb222d9",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.PilotLogVolumes": "940f4ca489b2f7ec"
    }
   },
   "flags": [
@@ -913,11 +1596,31 @@
   "binders": {
    "h": {
     "class": "conclusion_form",
+    "kind": "equivalent",
     "note": "ConstantForm: C_Θ ≥ −1 for every admissible C_Θ, the \"i.e.\" form of the inequality of the conclusion"
    },
    "hfin": {
     "class": "claim",
     "note": "finiteness of −|log(Θ)|, a conjunct of the conclusion"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402",
+    "IUT.PaperIII.Corollary312.ConstantForm": "1699503898",
+    "IUT.PaperIII.Corollary312.PilotLogVolumes.negLogTheta": "4154586406"
+   },
+   "hypotheses": {
+    "h": "4136a79649fe6381",
+    "hfin": "98608900d64bf528"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "f27010cca0c796f3",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.Conclusion": "206e29f6a72f9656",
+    "IUT.PaperIII.Corollary312.ConstantForm": "d28795bc66e0adbf",
+    "IUT.PaperIII.Corollary312.PilotLogVolumes": "940f4ca489b2f7ec"
    }
   },
   "flags": [
@@ -939,6 +1642,7 @@
   "binders": {
    "hcont": {
     "class": "conclusion_form",
+    "kind": "stronger_form",
     "note": "PlacewiseContainment, containment at every place: stronger than the global inequality that Step (xi-f) asserts (example_global_not_placewise)"
    },
    "hfin": {
@@ -966,6 +1670,37 @@
     "note": "support condition for the hull family; per the record not argued on the pages read, and without it the global value is 0 by convention (conclusion_globalPilotLogVolumes_of_not_almostAllZero)"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.qPilot": "1143393911",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.μ": "1586712403",
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402",
+    "IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero": "2266729571",
+    "IUT.PaperIII.Corollary312.PlacewiseContainment": "3880260818",
+    "IUT.PaperIII.Corollary312.globalPilotLogVolumes": "847845270",
+    "IUT.PaperIII.Corollary312.globalQLogVolume": "2018542007"
+   },
+   "hypotheses": {
+    "hcont": "f3a3684d78f6440d",
+    "hfin": "1b6e771e17455db7",
+    "hneg": "49a0d01cc95f836d",
+    "hq0": "1af8216fa858b758",
+    "hqs": "d6732bc6b4ce684b",
+    "hΘ0": "d6304fd2aadb305d",
+    "hΘs": "4c16d7246a9f0806"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "9957b2d6ffd12ad7",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting": "3388195a9855d8d8",
+    "IUT.PaperIII.Corollary312.Conclusion": "206e29f6a72f9656",
+    "IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero": "75dec303d625dea7",
+    "IUT.PaperIII.Corollary312.PlaceWeights": "66b1dd0217e83c6e",
+    "IUT.PaperIII.Corollary312.PlacewiseContainment": "f3fae17e9801998a"
+   }
+  },
   "flags": [
    "conclusion_as_hypothesis",
    "no_paper_instance"
@@ -986,6 +1721,7 @@
   "binders": {
    "hcont": {
     "class": "conclusion_form",
+    "kind": "stronger_form",
     "note": "ProcContainment, containment for every label, the region form of the comparison"
    },
    "hfin": {
@@ -1003,6 +1739,32 @@
    "hΘ": {
     "class": "regularity",
     "note": "each hull component has positive measure"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion": "127568798",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.qPilot": "1143393911",
+    "IUT.PaperIII.Corollary312.ComparisonSetting.μ": "1586712403",
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402",
+    "IUT.PaperIII.Corollary312.ProcContainment": "3150667121",
+    "IUT.PaperIII.Corollary312.procPilotLogVolumes": "1878745656",
+    "IUT.PaperIII.Corollary312.procQLogVolume": "4123363738"
+   },
+   "hypotheses": {
+    "hcont": "5158b6c244cb13b0",
+    "hfin": "21a780876cef7378",
+    "hneg": "36d0450c67212e3c",
+    "hq": "e997f65693838be0",
+    "hΘ": "26f74cfb86163194"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "e3d7c2c6e0c444d8",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.ComparisonSetting": "3388195a9855d8d8",
+    "IUT.PaperIII.Corollary312.Conclusion": "206e29f6a72f9656",
+    "IUT.PaperIII.Corollary312.ProcContainment": "8e99230631660004"
    }
   },
   "flags": [
@@ -1023,7 +1785,25 @@
   "binders": {
    "h": {
     "class": "conclusion_form",
+    "kind": "equivalent",
     "note": "Conclusion v, the conclusion of Corollary 3.12 for the given numbers; the lemma reformulates it"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402",
+    "IUT.PaperIII.Corollary312.ConstantForm": "1699503898"
+   },
+   "hypotheses": {
+    "h": "6ecf2771a3b7480d"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "07ccc2cbf187ba49",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.Conclusion": "206e29f6a72f9656",
+    "IUT.PaperIII.Corollary312.ConstantForm": "d28795bc66e0adbf",
+    "IUT.PaperIII.Corollary312.PilotLogVolumes": "940f4ca489b2f7ec"
    }
   },
   "flags": [
@@ -1048,6 +1828,22 @@
     "note": "−|log(Θ)| = +∞, the degenerate case the lemma isolates"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.ConstantForm": "1699503898",
+    "IUT.PaperIII.Corollary312.PilotLogVolumes.negLogTheta": "4154586406"
+   },
+   "hypotheses": {
+    "h": "5d444add3308a092"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "c3afe8486685b980",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.ConstantForm": "d28795bc66e0adbf",
+    "IUT.PaperIII.Corollary312.PilotLogVolumes": "940f4ca489b2f7ec"
+   }
+  },
   "flags": [
    "free_reals",
    "no_paper_instance"
@@ -1064,6 +1860,18 @@
  },
  "IUT.PaperIII.Corollary312.globalLogVolume": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.weightedLocalLogVolume": "1189523652"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "f9d46e064b78593d",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.PlaceWeights": "66b1dd0217e83c6e"
+   }
+  },
   "flags": [
    "no_paper_instance"
   ],
@@ -1092,6 +1900,24 @@
     "note": "support condition of page 117 for R'"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero": "2266729571",
+    "IUT.PaperIII.Corollary312.globalLogVolume": "594775613"
+   },
+   "hypotheses": {
+    "h": "fe1cbf527e1f8bdb",
+    "hR": "8cbcbb2b133f323f",
+    "hR'": "2720b8c507e6fd96"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "fd12d19250875d5a",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero": "75dec303d625dea7",
+    "IUT.PaperIII.Corollary312.PlaceWeights": "66b1dd0217e83c6e"
+   }
+  },
   "flags": [
    "no_paper_instance"
   ],
@@ -1112,6 +1938,21 @@
     "note": "0 ≤ −|log(Θ)|, the case that the proof disposes of first"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.PilotLogVolumes.absLogQ": "4274002243",
+    "IUT.PaperIII.Corollary312.PilotLogVolumes.negLogTheta": "4154586406"
+   },
+   "hypotheses": {
+    "h": "05c3b880a143a9a6"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "00cc2a2654666c85",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.PilotLogVolumes": "940f4ca489b2f7ec"
+   }
+  },
   "flags": [
    "free_reals",
    "no_paper_instance"
@@ -1128,6 +1969,14 @@
  },
  "IUT.PaperIII.Corollary312.logVolume": {
   "binders": {},
+  "digest": {
+   "definitions": {},
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "ab4958accc4cd493",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "The normalization at the integral structure and the scaling rules of Proposition 3.9 (i).",
@@ -1139,6 +1988,20 @@
  },
  "IUT.PaperIII.Corollary312.stepXIf_inclusion_iff_inequality": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.PilotLogVolumes.absLogQ": "4274002243",
+    "IUT.PaperIII.Corollary312.PilotLogVolumes.negLogTheta": "4154586406",
+    "IUT.PaperIII.Corollary312.possibleLogVolumes": "2955756495"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "0bd22304005eb0cb",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.PilotLogVolumes": "940f4ca489b2f7ec"
+   }
+  },
   "flags": [
    "free_reals",
    "no_paper_instance"
@@ -1169,6 +2032,7 @@
    },
    "hcor": {
     "class": "conclusion_form",
+    "kind": "earlier_theorem",
     "note": "Conclusion v, the conclusion of IUT III Corollary 3.12; the final inequality is its arithmetic consequence"
    },
    "hd": {
@@ -1178,6 +2042,29 @@
    "hl": {
     "class": "page",
     "note": "l ≥ 7"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIII.Corollary312.Conclusion": "791695402",
+    "IUT.PaperIII.Corollary312.PilotLogVolumes.absLogQ": "4274002243",
+    "IUT.PaperIII.Corollary312.PilotLogVolumes.negLogTheta": "4154586406",
+    "IUT.PaperIV.Theorem1_10.constant": "803429513"
+   },
+   "hypotheses": {
+    "hD": "be9b68afa572f66c",
+    "hE": "586707e4259f1300",
+    "hbound": "a6d3d5dd37b51bdf",
+    "hcor": "6ecf2771a3b7480d",
+    "hd": "0f959d2fb7fe3128",
+    "hl": "2c866888e4fd5690"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "df563bdd3c3ac6fb",
+   "unfolds": {
+    "IUT.PaperIII.Corollary312.Conclusion": "206e29f6a72f9656",
+    "IUT.PaperIII.Corollary312.PilotLogVolumes": "940f4ca489b2f7ec"
    }
   },
   "flags": [
@@ -1197,6 +2084,14 @@
  },
  "IUT.PaperIV.Corollary2_3.BDle": {
   "binders": {},
+  "digest": {
+   "definitions": {},
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "e9b70b7b92e1a9c0",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None for the definition.",
@@ -1221,6 +2116,22 @@
     "note": "ε ≤ ε'"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Corollary2_3.BDle": "3109398546"
+   },
+   "hypotheses": {
+    "h": "ff4504195ab2cda3",
+    "hΛ": "cdba77deca7a2b7a",
+    "hεε'": "d444aeb5a2ef0006"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "e8b530faf109e716",
+   "unfolds": {
+    "IUT.PaperIV.Corollary2_3.BDle": "a476928a7a07f23c"
+   }
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "Not applicable; a general lemma.",
@@ -1235,6 +2146,20 @@
    "h": {
     "class": "page",
     "note": "f − g ≤ C outside a finite exceptional set"
+   }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Corollary2_3.BDle": "3109398546"
+   },
+   "hypotheses": {
+    "h": "d2c608fe5861ba7e"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "4127d0ee1b31d570",
+   "unfolds": {
+    "IUT.PaperIV.Corollary2_3.BDle": "a476928a7a07f23c"
    }
   },
   "flags": [],
@@ -1265,6 +2190,25 @@
     "note": "log-diff + log-cond ≥ 0 on S"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Corollary2_3.BDeq": "2093356056",
+    "IUT.PaperIV.Corollary2_3.BDle": "3109398546"
+   },
+   "hypotheses": {
+    "hC2": "a169c7629add8319",
+    "hi": "24a7fa1d218d2a50",
+    "hiii": "3f046b950426c304",
+    "hΛ": "cdba77deca7a2b7a"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "92d8bdaf7a76a5e5",
+   "unfolds": {
+    "IUT.PaperIV.Corollary2_3.BDeq": "ab82dcf61addadf2",
+    "IUT.PaperIV.Corollary2_3.BDle": "a476928a7a07f23c"
+   }
+  },
   "flags": [
    "free_reals"
   ],
@@ -1278,6 +2222,17 @@
  },
  "IUT.PaperIV.LocalFields.prop1_3Full": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.LocalFields.differentOrder": "810916453",
+    "IUT.PaperIV.LocalFields.towerAlgebra": "3293068099"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "207e40cd0b06c442",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None: the record states the whole proposition.",
@@ -1294,6 +2249,21 @@
     "note": "|I| ≥ 2"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.LocalFields.packetIdMap": "2469588796",
+    "IUT.PaperIV.LocalFields.packetIdZpTensor": "3063565867",
+    "IUT.PaperIV.LocalFields.psuitDiffSum": "2752208293",
+    "IUT.PaperIV.LocalFields.psuitHasOrder": "4058550352"
+   },
+   "hypotheses": {
+    "hI": "a5f1d10c34b8a63e"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "699203105277d06d",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None: the record states the whole proposition.",
@@ -1305,6 +2275,16 @@
  },
  "IUT.PaperIV.Proposition1_6.proposition1_6": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Proposition1_6.p": "3609095520"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "42e22747058c498c",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None.",
@@ -1325,6 +2305,21 @@
     "note": "n ≥ 1"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Proposition1_7.betaAvg": "3537174488",
+    "IUT.PaperIV.Proposition1_7.betaVec": "2502793499",
+    "IUT.PaperIV.Proposition1_7.lamProd": "614367226"
+   },
+   "hypotheses": {
+    "hlam": "b21f747388996d01",
+    "hn": "3480d6134d6785f3"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "cec4a776ead9455e",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None.",
@@ -1336,6 +2331,16 @@
  },
  "IUT.PaperIV.Proposition2_1.proposition2_1": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Proposition2_1.thetaA": "3565844815"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "d4cc31adefdc77c9",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None.",
@@ -1351,6 +2356,16 @@
     "class": "page",
     "note": "n ≥ 1"
    }
+  },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hn": "3480d6134d6785f3"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "d9058609aa34985a",
+   "unfolds": {}
   },
   "flags": [],
   "inhabitation": {},
@@ -1368,6 +2383,16 @@
     "note": "n ≥ 1"
    }
   },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hn": "3480d6134d6785f3"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "388fe1f26165bd5c",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None: an identity.",
@@ -1384,6 +2409,18 @@
     "note": "positive weights"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Proposition1_7.betaAvg": "3537174488"
+   },
+   "hypotheses": {
+    "hlam": "af99756c20c18473"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "b1ca8cd8c4173551",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None: an identity.",
@@ -1395,6 +2432,14 @@
  },
  "IUT.PaperIV.Theorem1_10.constant": {
   "binders": {},
+  "digest": {
+   "definitions": {},
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "21a3763447d622a6",
+   "unfolds": {}
+  },
   "flags": [
    "free_reals"
   ],
@@ -1434,8 +2479,27 @@
    },
    "hraw": {
     "class": "conclusion_form",
-    "note": "the first display of Step (viii) for X = C_Θ·|log(q)|, the summed local bounds of Steps (v) to (vii); the conclusion multiplied out"
+    "kind": "last_step_display",
+    "note": "the first display of Step (viii) for X = C_Θ·|log(q)|, the summed local bounds of Steps (v) to (vii); the conclusion follows from it by the bounds hL and habs and division by |log(q)|"
    }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Theorem1_10.constant": "803429513"
+   },
+   "hypotheses": {
+    "hE": "586707e4259f1300",
+    "hL": "e8db2ac3255a1b89",
+    "habs": "31aa3e2d8f964702",
+    "hl": "347817872cd4c21a",
+    "hq": "26a8f15a51420ed5",
+    "hqQ": "c9207e8490967cd1",
+    "hraw": "73b498c66c8013bb"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "32ae525815ffcebe",
+   "unfolds": {}
   },
   "flags": [
    "conclusion_as_hypothesis",
@@ -1455,6 +2519,16 @@
     "class": "page",
     "note": "l ≥ 7"
    }
+  },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hl": "2c866888e4fd5690"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "f39ec976defa2b13",
+   "unfolds": {}
   },
   "flags": [],
   "inhabitation": {},
@@ -1476,6 +2550,17 @@
     "note": "l ≥ 7"
    }
   },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hd": "0f959d2fb7fe3128",
+    "hl": "2c866888e4fd5690"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "6b3293fa474b3871",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None.",
@@ -1489,6 +2574,7 @@
   "binders": {
    "hC": {
     "class": "conclusion_form",
+    "kind": "earlier_theorem",
     "note": "−1 ≤ constant: Corollary 3.12 applied to the value of C_Θ of Step (viii); the whole of Corollary 3.12 and of Steps (i) to (viii) enters here"
    },
    "hD": {
@@ -1512,6 +2598,23 @@
     "note": "|log(q)| > 0"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Theorem1_10.constant": "803429513"
+   },
+   "hypotheses": {
+    "hC": "d671b6aa5e165bf6",
+    "hD": "be9b68afa572f66c",
+    "hE": "586707e4259f1300",
+    "hd": "0f959d2fb7fe3128",
+    "hl": "2c866888e4fd5690",
+    "hq": "26a8f15a51420ed5"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "73ac4f3891e5b697",
+   "unfolds": {}
+  },
   "flags": [
    "conclusion_as_hypothesis",
    "free_reals"
@@ -1528,6 +2631,7 @@
   "binders": {
    "h": {
     "class": "conclusion_form",
+    "kind": "stronger_form",
     "note": "the first line of the final inequality, so the theorem is monotonicity in D"
    },
    "hd": {
@@ -1542,6 +2646,19 @@
     "class": "claim",
     "note": "D_tpd ≤ D_F, the first display of Step (ii) (Proposition 1.3 (i))"
    }
+  },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "h": "89dee85a5608f691",
+    "hd": "9b194f8894fc0632",
+    "hl": "347817872cd4c21a",
+    "hstep_ii": "130fc261bfb2b606"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "b5fd892e31e750c4",
+   "unfolds": {}
   },
   "flags": [
    "conclusion_as_hypothesis",
@@ -1562,6 +2679,16 @@
     "note": "n ≥ 1"
    }
   },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hn": "3480d6134d6785f3"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "3a27293e3cf1189e",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None: an identity.",
@@ -1573,6 +2700,14 @@
  },
  "IUT.PaperIV.Theorem1_10.procession_average_l": {
   "binders": {},
+  "digest": {
+   "definitions": {},
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "14fe9ac34e1868ee",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None: an identity.",
@@ -1584,6 +2719,14 @@
  },
  "IUT.PaperIV.Theorem1_10.procession_sum": {
   "binders": {},
+  "digest": {
+   "definitions": {},
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "e41551e112acce6a",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None: an identity.",
@@ -1612,6 +2755,19 @@
     "note": "l ≥ 5"
    }
   },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hA": "7995d827cc9572ae",
+    "hC": "79288b854197c6cc",
+    "hT": "c03aebfa03890ad7",
+    "hl": "4931a94b55abd815"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "84a3d1a165ca2933",
+   "unfolds": {}
+  },
   "flags": [
    "free_reals"
   ],
@@ -1634,6 +2790,21 @@
     "note": "positive weights"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Proposition1_7.betaAvg": "3537174488",
+    "IUT.PaperIV.Proposition1_7.betaVec": "2502793499",
+    "IUT.PaperIV.Proposition1_7.lamProd": "614367226"
+   },
+   "hypotheses": {
+    "hl": "6183cbac6cd5a9c1",
+    "hlam": "af99756c20c18473"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "3624aee69510a725",
+   "unfolds": {}
+  },
   "flags": [
    "free_reals"
   ],
@@ -1652,6 +2823,16 @@
     "note": "l ≥ 5"
    }
   },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hl": "4931a94b55abd815"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "731a229843c25678",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None.",
@@ -1667,6 +2848,16 @@
     "class": "page",
     "note": "n ≥ 1"
    }
+  },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hn": "3480d6134d6785f3"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "ff2287f6564ab281",
+   "unfolds": {}
   },
   "flags": [],
   "inhabitation": {},
@@ -1692,6 +2883,18 @@
     "note": "η_prm ≥ 0"
    }
   },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "he": "5ccdfb827deb22be",
+    "hl": "4931a94b55abd815",
+    "hη": "d7225138b87d0c70"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "5645235fa0806654",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "None.",
@@ -1707,6 +2910,16 @@
     "class": "side",
     "note": "l > 0"
    }
+  },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hl": "347817872cd4c21a"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "2beda1d8eb450b68",
+   "unfolds": {}
   },
   "flags": [],
   "inhabitation": {},
@@ -1732,6 +2945,18 @@
     "note": "the absorption bound"
    }
   },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hE": "586707e4259f1300",
+    "hL": "e8db2ac3255a1b89",
+    "habs": "31aa3e2d8f964702"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "4382f569cbadea74",
+   "unfolds": {}
+  },
   "flags": [
    "free_reals"
   ],
@@ -1749,6 +2974,20 @@
     "class": "page",
     "note": "l odd"
    }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperII.Labels.FlStar": "1393225397",
+    "IUT.PaperII.Labels.lstar": "3429152404",
+    "IUT.PaperIV.Theorem1_10.stepsIVLabel": "364916766"
+   },
+   "hypotheses": {
+    "hl": "2a526e50727b7efe"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "2c67f58ad24bb5aa",
+   "unfolds": {}
   },
   "flags": [],
   "inhabitation": {},
@@ -1774,6 +3013,22 @@
     "note": "l* ≥ 1"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Proposition1_7.betaAvg": "3537174488",
+    "IUT.PaperIV.Proposition1_7.betaVec": "2502793499",
+    "IUT.PaperIV.Theorem1_10.stepsIVProcession": "3265449836"
+   },
+   "hypotheses": {
+    "hl": "6183cbac6cd5a9c1",
+    "hlam": "505896ca570f795e",
+    "hn": "3480d6134d6785f3"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "be839192d9ccf37c",
+   "unfolds": {}
+  },
   "flags": [
    "model_test",
    "free_reals"
@@ -1788,6 +3043,14 @@
  },
  "IUT.PaperIV.Theorem1_10.stepsIV_tensor_components": {
   "binders": {},
+  "digest": {
+   "definitions": {},
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "3938b3975b43238a",
+   "unfolds": {}
+  },
   "flags": [
    "model_test"
   ],
@@ -1813,6 +3076,18 @@
     "class": "regularity",
     "note": "positive real dimension"
    }
+  },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hB": "47fcdab60afdaada",
+    "hB0": "5febbaf4c2055be5",
+    "hd": "610f2d482acb16a3"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "834169c0ccfdef6a",
+   "unfolds": {}
   },
   "flags": [
    "model_test"
@@ -1840,6 +3115,21 @@
     "note": "l* ≥ 2"
    }
   },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Theorem1_10.stepsIVProcession": "3265449836",
+    "IUT.PaperIV.Theorem1_10.stepsVIIUnitBalls": "17668367"
+   },
+   "hypotheses": {
+    "hN": "09b091a5ecb50ca4",
+    "hlam": "505896ca570f795e",
+    "hn": "b04ca81a9590d982"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "46f0faefc4c4a990",
+   "unfolds": {}
+  },
   "flags": [
    "model_test"
   ],
@@ -1853,6 +3143,17 @@
  },
  "IUT.PaperIV.Theorem1_10.stepsVI_packet_container": {
   "binders": {},
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.LocalFields.packetNormalizationSet": "3366441005",
+    "IUT.Prerequisites.PadicVolume.padicPacketMuLog": "4143749003"
+   },
+   "hypotheses": {},
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "34c56533490bdab3",
+   "unfolds": {}
+  },
   "flags": [],
   "inhabitation": {},
   "missing_implication": "That the container contains the possible images of a Θ-pilot object; the tensor product over ℤ_p.",
@@ -1872,6 +3173,19 @@
     "class": "claim",
     "note": "every component is ≤ 0, standing for the log-volume bound of the possible images of Step (vi)"
    }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Theorem1_10.stepsIVProcession": "3265449836"
+   },
+   "hypotheses": {
+    "hlam": "505896ca570f795e",
+    "hx": "4d3e2fc7b40f9027"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "592aec034902df5f",
+   "unfolds": {}
   },
   "flags": [
    "free_reals"
@@ -1898,6 +3212,22 @@
     "class": "side",
     "note": "p > 2 (v_Q not distinguished, per the record)"
    }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.LocalFields.tensorLogLattice": "205862511",
+    "IUT.Prerequisites.PadicVolume.padicPacketMuLog": "4143749003",
+    "IUT.Prerequisites.PadicVolume.padicPacketNormalization": "2495102389"
+   },
+   "hypotheses": {
+    "he₁": "8ece9f0029830c19",
+    "he₂": "7624f2686eed4cac",
+    "hp2": "31034864a3f65eca"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "3e973919e4b217d5",
+   "unfolds": {}
   },
   "flags": [],
   "inhabitation": {},
@@ -1927,6 +3257,19 @@
     "note": "I* ⊆ I"
    }
   },
+  "digest": {
+   "definitions": {},
+   "hypotheses": {
+    "hL": "5dafcff5b77d5491",
+    "hR4": "1b67c91373bee35f",
+    "hcard": "0b15c15c5b3f3016",
+    "hsub": "501c5ee68a325042"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "4cfdfcb8a124b215",
+   "unfolds": {}
+  },
   "flags": [
    "free_reals"
   ],
@@ -1948,6 +3291,19 @@
     "class": "side",
     "note": "κ > 0"
    }
+  },
+  "digest": {
+   "definitions": {
+    "IUT.PaperIV.Proposition1_7.betaAvg": "3537174488"
+   },
+   "hypotheses": {
+    "hlam": "af99756c20c18473",
+    "hκ": "db670df776492922"
+   },
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "type": "4298bcdccf25dc9c",
+   "unfolds": {}
   },
   "flags": [],
   "inhabitation": {},

@@ -98,6 +98,14 @@ imposes none.
     `candH` is not the restriction of an element of the level group. So, under this reading of
     page 39, the statement that `candH` extends to every finite level does not hold. This
     concerns one reading of one definition and rests on a paper argument.
+  * checked in Lean in `IUT.PaperII.IsmRigidity`: at a field level whose trace lattice is the
+    sublattice above (the hypothesis `hE`, argued on paper and not proved), no element of the
+    level group acts on `ℚ_5(√2)` as `candH` (`ismRigid_candH_not_restriction_five`); and,
+    with the existence theorem of local class field theory as a named hypothesis
+    (`ismRigidClassFieldClaim`, not proved), every element of a family over all finite levels
+    acts on every level by one scalar of `ℤ_p^×` (`ismRigid_family_scalar`).
+    The hypothesis `hE` rests on a paper argument that is not checked in Lean; the rigidity
+    argument is Proposition 3.3 of the public draft cited in `IUT.PaperII.IsmWildLevel`.
 * Three obligations stay apart: whether an action is one the papers allow (the item above
   concerns one candidate under one reading), whether a region is one the papers produce, and
   whether a bound concerns the hull of the union over a whole orbit. A statement about an

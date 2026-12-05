@@ -95,7 +95,10 @@ finite extension of `ℚ_p` with its spectral norm the closed unit ball is the r
 
 ## Not proved
 
-* Nothing about tensor packets, `ℐ^ℚ(−)` itself, log-shells, or the archimedean places.
+* Nothing about tensor packets, `ℐ^ℚ(−)` itself, log-shells, or the archimedean places, here.
+  `pktHull_muLog_principal` is transported to a finite `ℚ_p`-algebra with a decomposition into
+  fields, a tensor packet in particular, in `IUT.PaperIV.LocalFields.PacketPrincipalVolume`
+  (`ppv_muLog_principal`); the hull itself is not transported.
 * Remark 3.9.5 (iii), (iv) (the sets `Φ(P)`, `Ξ(P)` of page 128).
 -/
 

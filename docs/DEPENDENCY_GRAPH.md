@@ -14,19 +14,19 @@ Citation edges distinguish where the citation occurs: in the statement, in the p
 | cites_in_context | 36 |
 | cites_in_proof | 132 |
 | cites_in_statement | 1996 |
-| depends_on | 1853 |
+| depends_on | 1863 |
 | depends_on_external | 893 |
-| formalized_by | 588 |
-| fragment_of | 572 |
-| lean_uses | 17258 |
+| formalized_by | 612 |
+| fragment_of | 596 |
+| lean_uses | 18046 |
 | part_of | 242 |
 
 | Node type | Count |
 |---|---|
-| external_lean_theorem | 452 |
+| external_lean_theorem | 467 |
 | external_reference | 61 |
-| fragment | 572 |
-| lean_declaration | 3803 |
+| fragment | 596 |
+| lean_declaration | 3941 |
 | statement | 670 |
 | unresolved_citation | 35 |
 
@@ -43,7 +43,7 @@ Citation edges distinguish where the citation occurs: in the statement, in the p
 
 ## Independent subtheories
 
-The graph of statement records (citations and curated edges, read without direction) has 49 connected components over 670 records; 47 of them are single statements that cite no indexed statement and are cited by none. The count covers 670 statement records; 572 fragments and 35 unresolved citation targets are left out. Component sizes: 620, 3.
+The graph of statement records (citations and curated edges, read without direction) has 49 connected components over 670 records; 47 of them are single statements that cite no indexed statement and are cited by none. The count covers 670 statement records; 596 fragments and 35 unresolved citation targets are left out. Component sizes: 620, 3.
 
 ## Citations to targets that are not records
 
@@ -212,6 +212,10 @@ Scope "whole statement" means that the record claims the declaration states its 
 | `IUT2.Ex1_8.frag.ism_orbit_scalar` | `IUT.PaperIII.Corollary312.IsmOrbitHull.orbScalar_orbitUnion` | fragment | `IUT2.Ex1_8` | yes |
 | `IUT2.Ex1_8.frag.ism_orbit_transport` | `IUT.PaperIII.Corollary312.IsmOrbitHull.orbTensor_split` | fragment | `IUT2.Ex1_8` | yes |
 | `IUT2.Ex1_8.frag.ism_ramified_level_K_sqrt5` | `IUT.PaperII.IsmFiniteLevel.ramDiag_extends_candH` | fragment | `IUT2.Ex1_8` | yes |
+| `IUT2.Ex1_8.frag.ism_rigid_candidate` | `IUT.PaperII.IsmRigidity.ismRigid_candH_not_restriction_five` | fragment | `IUT2.Ex1_8` | yes |
+| `IUT2.Ex1_8.frag.ism_rigid_family` | `IUT.PaperII.IsmRigidity.ismRigid_family_scalar` | fragment | `IUT2.Ex1_8` | yes |
+| `IUT2.Ex1_8.frag.ism_rigid_level` | `IUT.PaperII.IsmRigidity.ismRigid_level_scalar` | fragment | `IUT2.Ex1_8` | yes |
+| `IUT2.Ex1_8.frag.ism_rigid_scalar` | `IUT.PaperII.IsmRigidity.ismRigid_scalar` | fragment | `IUT2.Ex1_8` | yes |
 | `IUT2.Ex1_8.frag.ism_scalar_from_preimages` | `IUT.PaperII.IsmWildLevel.ismWild_scalar_of_preimage` | fragment | `IUT2.Ex1_8` | yes |
 | `IUT2.Ex1_8.frag.ism_trace_test` | `IUT.PaperII.IsmWildLevel.ismWild_trace_image` | fragment | `IUT2.Ex1_8` | yes |
 | `IUT2.Ex1_8.frag.ism_unramified_tower_lift` | `IUT.PaperII.IsmFiniteLevel.towerUnit_padic` | fragment | `IUT2.Ex1_8` | yes |
@@ -233,6 +237,7 @@ Scope "whole statement" means that the record claims the declaration states its 
 | `IUT3.Cor3_12.Statement.frag.LogVolumeComparison` | `IUT.PaperIII.Corollary312.ComparisonSetting.LogVolumeComparison` | fragment | `IUT3.Cor3_12.Statement` | yes |
 | `IUT3.Cor3_12.Statement.frag.RegionComparison` | `IUT.PaperIII.Corollary312.RegionComparison` | fragment | `IUT3.Cor3_12.Statement` | yes |
 | `IUT3.Cor3_12.Statement.frag.RegionComparison_conclusion_of_containment` | `IUT.PaperIII.Corollary312.RegionComparison.conclusion_of_containment` | fragment | `IUT3.Cor3_12.Statement` | yes |
+| `IUT3.Cor3_12.Statement.frag.admArFamily_conclusion` | `IUT.PaperIII.Corollary312.admArFamily_conclusion` | fragment | `IUT3.Cor3_12.Statement` | yes |
 | `IUT3.Cor3_12.Statement.frag.admConclusion_of_placewiseContainment` | `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment` | fragment | `IUT3.Cor3_12.Statement` | yes |
 | `IUT3.Cor3_12.Statement.frag.admExTwoPlace_fails` | `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExTwoPlace_fails` | fragment | `IUT3.Cor3_12.Statement` | yes |
 | `IUT3.Cor3_12.Statement.frag.conclusion_iff` | `IUT.PaperIII.Corollary312.ComparisonSetting.conclusion_iff` | fragment | `IUT3.Cor3_12.Statement` | yes |
@@ -277,11 +282,14 @@ Scope "whole statement" means that the record claims the declaration states its 
 | `IUT3.Prop3_9.i.frag.wpkt_procession` | `IUT.PaperIII.Corollary312.wPkt_procLogVol_zpow_smul` | fragment | `IUT3.Prop3_9.i` | yes |
 | `IUT3.Prop3_9.ii.frag.wpkt_proc_average_layer` | `IUT.PaperIII.Corollary312.wPktProcAvg_eq_labelAverage` | fragment | `IUT3.Prop3_9.ii` | yes |
 | `IUT3.Prop3_9.iii.frag.AdmissiblePlaceFamily` | `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily` | fragment | `IUT3.Prop3_9.iii` | yes |
+| `IUT3.Prop3_9.iii.frag.admArFamily` | `IUT.PaperIII.Corollary312.admArFamily` | fragment | `IUT3.Prop3_9.iii` | yes |
+| `IUT3.Prop3_9.iii.frag.admArFamily_thetaLogVolume` | `IUT.PaperIII.Corollary312.admArFamily_thetaLogVolume` | fragment | `IUT3.Prop3_9.iii` | yes |
 | `IUT3.Prop3_9.iii.frag.admArtifact_hypothesis_false` | `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admArtifact_hypothesis_false` | fragment | `IUT3.Prop3_9.iii` | yes |
 | `IUT3.Prop3_9.iii.frag.admExamples` | `IUT.PaperIII.Corollary312.AdmissiblePlacesExample.admExIndep_hullSupport` | fragment | `IUT3.Prop3_9.iii` | yes |
 | `IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum` | `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum` | fragment | `IUT3.Prop3_9.iii` | yes |
 | `IUT3.Prop3_9.iii.frag.globalLogVolume` | `IUT.PaperIII.Corollary312.globalLogVolume` | fragment | `IUT3.Prop3_9.iii` | yes |
 | `IUT3.Prop3_9.iii.frag.globalLogVolume_mono` | `IUT.PaperIII.Corollary312.globalLogVolume_mono` | fragment | `IUT3.Prop3_9.iii` | yes |
+| `IUT3.Rem3_1_1.frag.wpc_product_weights` | `IUT.PaperIII.Corollary312.wPc_weight_dim` | fragment | `IUT3.Rem3_1_1` | yes |
 | `IUT3.Rem3_1_1.frag.wpkt_e_weighted` | `IUT.PaperIII.Corollary312.wPkt_EMeasure_log` | fragment | `IUT3.Rem3_1_1` | yes |
 | `IUT3.Rem3_1_1.frag.wpkt_warning_model` | `IUT.PaperIII.Corollary312.wPkt_warning_iff` | fragment | `IUT3.Rem3_1_1` | yes |
 | `IUT3.Rem3_1_1.frag.wpkt_weight` | `IUT.PaperIII.Corollary312.wPktWeight` | fragment | `IUT3.Rem3_1_1` | yes |
@@ -296,6 +304,10 @@ Scope "whole statement" means that the record claims the declaration states its 
 | `IUT3.Rem3_9_5.i.frag.pkt_isLeast_spectral` | `IUT.PaperIII.Corollary312.pktHull_isLeast_spectral` | fragment | `IUT3.Rem3_9_5.i` | yes |
 | `IUT3.Rem3_9_5.i.frag.pkt_union` | `IUT.PaperIII.Corollary312.pktHull_union_strict_padic` | fragment | `IUT3.Rem3_9_5.i` | yes |
 | `IUT3.Rem3_9_5.i.frag.pkt_vs_dhHull` | `IUT.PaperIII.Corollary312.pktHull_eq_dhHull` | fragment | `IUT3.Rem3_9_5.i` | yes |
+| `IUT3.Rem3_9_5.i.frag.scal_hull_logvolume` | `IUT.PaperIII.Corollary312.scalHull_muLog_orbit` | fragment | `IUT3.Rem3_9_5.i` | yes |
+| `IUT3.Rem3_9_5.i.frag.scal_hull_orbit` | `IUT.PaperIII.Corollary312.scalHull_orbitUnion` | fragment | `IUT3.Rem3_9_5.i` | yes |
+| `IUT3.Rem3_9_5.i.frag.scal_hull_tensor` | `IUT.PaperIII.Corollary312.scalHull_tensor_orbit` | fragment | `IUT3.Rem3_9_5.i` | yes |
+| `IUT3.Rem3_9_5.i.frag.scal_hull_unit` | `IUT.PaperIII.Corollary312.scalHull_hull_smul` | fragment | `IUT3.Rem3_9_5.i` | yes |
 | `IUT3.Rem3_9_5.ii.frag.dhHull_isHullMap` | `IUT.Applications.DupuyHilado.dhHull_isHullMap` | fragment | `IUT3.Rem3_9_5.ii` | yes |
 | `IUT3.Rem3_9_5.ii.frag.eq_sInter` | `IUT.PaperIII.Remark3_9_5.IsHullMap.eq_sInter` | fragment | `IUT3.Rem3_9_5.ii` | yes |
 | `IUT3.Rem3_9_5.ii.frag.isHullMap_sInter` | `IUT.PaperIII.Remark3_9_5.isHullMap_sInter` | fragment | `IUT3.Rem3_9_5.ii` | yes |
@@ -492,6 +504,7 @@ Scope "whole statement" means that the record claims the declaration states its 
 | `IUT4.Prop1_3.frag.tower_transitivity` | `IUT.PaperIV.LocalFields.towerDifferentOrder_eq` | fragment | `IUT4.Prop1_3` | yes |
 | `IUT4.Prop1_4.frag.a_add_b_le` | `IUT.PaperIV.Proposition1_4.a_add_b_le` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_4.frag.a_sub_le` | `IUT.PaperIV.Proposition1_2.a_sub_le` | fragment | `IUT4.Prop1_4` | yes |
+| `IUT4.Prop1_4.frag.admArIdeal_logVolume` | `IUT.PaperIII.Corollary312.admArIdeal_logVolume` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_4.frag.b_add_le` | `IUT.PaperIV.Proposition1_2.b_add_le` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_4.frag.bridge_d_add_a` | `IUT.PaperIV.LocalFields.padicBridge_log_bounds_and_differentOrder` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_4.frag.dI_add_aI_ge` | `IUT.PaperIV.Proposition1_4.dI_add_aI_ge` | fragment | `IUT4.Prop1_4` | yes |
@@ -523,6 +536,10 @@ Scope "whole statement" means that the record claims the declaration states its 
 | `IUT4.Prop1_4.frag.pk_floor_step` | `IUT.PaperIV.LocalFields.packet_muLog_floor_smul_le` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_4.frag.pk_packet_normalization` | `IUT.PaperIV.LocalFields.packet_muLog_normalization_tensor` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_4.frag.pk_pi_region` | `IUT.PaperIV.LocalFields.packet_muLog_pi_region` | fragment | `IUT4.Prop1_4` | yes |
+| `IUT4.Prop1_4.frag.ppv_iii` | `IUT.PaperIV.LocalFields.ppv_prop1_4_iii` | fragment | `IUT4.Prop1_4` | yes |
+| `IUT4.Prop1_4.frag.ppv_iii_second` | `IUT.PaperIV.LocalFields.ppv_prop1_4_iii_second` | fragment | `IUT4.Prop1_4` | yes |
+| `IUT4.Prop1_4.frag.ppv_muLog_hasOrder` | `IUT.PaperIV.LocalFields.ppv_muLog_hasOrder` | fragment | `IUT4.Prop1_4` | yes |
+| `IUT4.Prop1_4.frag.ppv_muLog_principal` | `IUT.PaperIV.LocalFields.ppv_muLog_principal` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_4.frag.tadd_additivity` | `IUT.PaperIV.LocalFields.tensorAdd_muLog_logLattice` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_4.frag.tadd_iii_first` | `IUT.PaperIV.LocalFields.tensorAdd_prop1_4_iii_lattice` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_4.frag.tam_A_lattices` | `IUT.PaperIV.LocalFields.tam_muLog_add` | fragment | `IUT4.Prop1_4` | yes |
@@ -558,6 +575,8 @@ Scope "whole statement" means that the record claims the declaration states its 
 | `IUT4.Prop1_4.frag.vb_logunit_bounds` | `IUT.PaperIV.LocalFields.volBridge_muLog_logUnit_bounds` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_4.frag.vb_logunit_eq_of_le` | `IUT.PaperIV.LocalFields.volBridge_muLog_logUnit_eq_of_le` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_4.frag.vb_packet_normalization` | `IUT.PaperIV.LocalFields.volBridge_packet_muLog_normalization` | fragment | `IUT4.Prop1_4` | yes |
+| `IUT4.Prop1_4.frag.wpc_index_one` | `IUT.PaperIII.Corollary312.wPc_index_one` | fragment | `IUT4.Prop1_4` | yes |
+| `IUT4.Prop1_4.frag.wpc_weighted_cost` | `IUT.PaperIII.Corollary312.wPc_logVol_integers_bound` | fragment | `IUT4.Prop1_4` | yes |
 | `IUT4.Prop1_5.frag.count_iii` | `IUT.PaperIV.Proposition1_5.count_iii` | fragment | `IUT4.Prop1_5` | yes |
 | `IUT4.Prop1_5.frag.crt_normSq` | `IUT.PaperIV.Proposition1_5.crt_normSq` | fragment | `IUT4.Prop1_5` | yes |
 | `IUT4.Prop1_5.frag.crt_pure` | `IUT.PaperIV.Proposition1_5.crt_pure` | fragment | `IUT4.Prop1_5` | yes |
@@ -603,6 +622,7 @@ Scope "whole statement" means that the record claims the declaration states its 
 | `IUT4.Thm1_10.StepIV.frag.label_bijective` | `IUT.PaperIV.Theorem1_10.stepsIVLabel_bijective` | fragment | `IUT4.Thm1_10.StepIV` | yes |
 | `IUT4.Thm1_10.StepIV.frag.procession_averaging` | `IUT.PaperIV.Theorem1_10.stepsIVProcession_stepV` | fragment | `IUT4.Thm1_10.StepIV` | yes |
 | `IUT4.Thm1_10.StepIV.frag.tensor_components` | `IUT.PaperIV.Theorem1_10.stepsIV_tensor_components` | fragment | `IUT4.Thm1_10.StepIV` | yes |
+| `IUT4.Thm1_10.StepIV.frag.wpc_procession_cost` | `IUT.PaperIII.Corollary312.wPc_stepsIVProcession_bound` | fragment | `IUT4.Thm1_10.StepIV` | yes |
 | `IUT4.Thm1_10.StepV.frag.betaAvg_affine` | `IUT.PaperIV.Theorem1_10.betaAvg_affine` | fragment | `IUT4.Thm1_10.StepV` | yes |
 | `IUT4.Thm1_10.StepV.frag.procession_average` | `IUT.PaperIV.Theorem1_10.procession_average` | fragment | `IUT4.Thm1_10.StepV` | yes |
 | `IUT4.Thm1_10.StepV.frag.procession_average_l` | `IUT.PaperIV.Theorem1_10.procession_average_l` | fragment | `IUT4.Thm1_10.StepV` | yes |
@@ -633,6 +653,10 @@ Scope "whole statement" means that the record claims the declaration states its 
 | `IUT4.Thm1_10.final.frag.final_estimate_two` | `IUT.PaperIV.Theorem1_10.final_estimate_two` | fragment | `IUT4.Thm1_10.final` | yes |
 | `IUT4.Thm1_10.final.frag.final_inequality` | `IUT.PaperIV.Theorem1_10.final_inequality` | fragment | `IUT4.Thm1_10.final` | yes |
 | `IUT4.Thm1_10.final.frag.final_inequality_F` | `IUT.PaperIV.Theorem1_10.final_inequality_F` | fragment | `IUT4.Thm1_10.final` | yes |
+| `IUT4.Thm1_10.final.frag.lr_bound` | `IUT.Audit.ScholzeStix.lossRel_iff_bound` | fragment | `IUT4.Thm1_10.final` | yes |
+| `IUT4.Thm1_10.final.frag.lr_constant` | `IUT.Audit.ScholzeStix.lossRel_iff_constant` | fragment | `IUT4.Thm1_10.final` | yes |
+| `IUT4.Thm1_10.final.frag.lr_effective` | `IUT.Audit.ScholzeStix.lossRel_iff` | fragment | `IUT4.Thm1_10.final` | yes |
+| `IUT4.Thm1_10.final.frag.lr_family` | `IUT.Audit.ScholzeStix.lossRel_family_bound` | fragment | `IUT4.Thm1_10.final` | yes |
 | `IUT4.Thm1_10.final.frag.of_cor312` | `IUT.PaperIII.Corollary312.thm1_10_final_of_cor312` | fragment | `IUT4.Thm1_10.final` | yes |
 | `IUT4.Thm1_10.frag.constant` | `IUT.PaperIV.Theorem1_10.constant` | fragment | `IUT4.Thm1_10` | yes |
 | `IUT4.Thm1_10.frag.lb_constant` | `IUT.Audit.ScholzeStix.lossBudget_iff_constant` | fragment | `IUT4.Thm1_10` | yes |
@@ -697,5 +721,5 @@ Scope "whole statement" means that the record claims the declaration states its 
 
 ## Lean declarations
 
-3803 declarations (plus 2234 internal auxiliary ones) in 121 modules: `Challenge.Defs`, `IUT`, `IUT.ABC.Elementary`, `IUT.ABC.Unconditional`, `IUT.ABC.Variants`, `IUT.Applications.ABC`, `IUT.Applications.ABCFormalConjectures`, `IUT.Applications.ABCSpecialization`, `IUT.Applications.CompactlyBounded`, `IUT.Applications.DifferentBridge`, `IUT.Applications.DupuyHilado`, `IUT.Applications.ExplicitEstimates`, `IUT.Applications.FermatCover`, `IUT.Applications.FermatDifferent`, `IUT.Applications.FermatDifferentGalois`, `IUT.Applications.HeightComparison`, `IUT.Applications.HeightExtension`, `IUT.Applications.VojtaNumberField`, `IUT.Applications.ZhouExplicit`, `IUT.Audit.LANA.EtaGoal`, `IUT.Audit.MochizukiResponses.LVEx`, `IUT.Audit.MochizukiResponses.LVExMeasure`, `IUT.Audit.MochizukiResponses.SSIdEx`, `IUT.Audit.MochizukiResponses.ToyModels`, `IUT.Audit.ScholzeStix.Blurring`, `IUT.Audit.ScholzeStix.Diagram`, `IUT.Audit.ScholzeStix.LossBudget`, `IUT.Audit.ScholzeStix.Reduction`, `IUT.Audit.ScholzeStix.Section1_3`, `IUT.Audit.TensorOrderIndex`, `IUT.Audit.TensorOrderIndexAllowance`, `IUT.Audit.TensorOrderIndexMany`, `IUT.Audit.TensorOrderIndexMixed`, `IUT.Countermodels.Basic`, `IUT.Countermodels.CombinedIndeterminacies`, `IUT.Countermodels.HaarNormalization`, `IUT.Countermodels.HullDegree`, `IUT.Countermodels.HullTransport`, `IUT.Countermodels.JointWitness`, `IUT.Countermodels.LevelMismatch`, `IUT.Countermodels.MultiplicativeAdditive`, `IUT.Countermodels.ReconstructionComparison`, `IUT.Foundations.GrothendieckUniverse`, `IUT.PaperI.InitialThetaData`, `IUT.PaperI.PolyMorphism`, `IUT.PaperI.Temperoid`, `IUT.PaperII.IsmFiniteLevel`, `IUT.PaperII.IsmWildLevel`, `IUT.PaperII.Labels`, `IUT.PaperIII.Corollary312.AdmissiblePlaces`, `IUT.PaperIII.Corollary312.Comparison`, `IUT.PaperIII.Corollary312.Indeterminacy`, `IUT.PaperIII.Corollary312.IsmOrbitHull`, `IUT.PaperIII.Corollary312.LabelAverage`, `IUT.PaperIII.Corollary312.Numerical`, `IUT.PaperIII.Corollary312.PacketHull`, `IUT.PaperIII.Corollary312.Places`, `IUT.PaperIII.Corollary312.UpperSemiCompatibility`, `IUT.PaperIII.Corollary312.WeightedPacket`, `IUT.PaperIII.Remark3_9_5.HullOperator`, `IUT.PaperIV.ArithmeticDivisor`, `IUT.PaperIV.Corollary2_2.Arithmetic`, `IUT.PaperIV.Corollary2_2.PrimeSelection`, `IUT.PaperIV.Corollary2_3`, `IUT.PaperIV.Definition1_9`, `IUT.PaperIV.DegreePullback`, `IUT.PaperIV.FreyReduction`, `IUT.PaperIV.LegendreFrey`, `IUT.PaperIV.LocalFields.Bridge`, `IUT.PaperIV.LocalFields.Different`, `IUT.PaperIV.LocalFields.DifferentBound`, `IUT.PaperIV.LocalFields.LocalDiscriminant`, `IUT.PaperIV.LocalFields.LocalDiscriminantCubic`, `IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit`, `IUT.PaperIV.LocalFields.LocalDiscriminantExample`, `IUT.PaperIV.LocalFields.Logarithm`, `IUT.PaperIV.LocalFields.PacketIdentifications`, `IUT.PaperIV.LocalFields.PacketSuitable`, `IUT.PaperIV.LocalFields.Packets`, `IUT.PaperIV.LocalFields.Padic`, `IUT.PaperIV.LocalFields.Proposition1_3Full`, `IUT.PaperIV.LocalFields.Tame`, `IUT.PaperIV.LocalFields.TensorAdditivity`, `IUT.PaperIV.LocalFields.TensorAdditivityMany`, `IUT.PaperIV.LocalFields.TensorDifferent`, `IUT.PaperIV.LocalFields.TensorDifferentMany`, `IUT.PaperIV.LocalFields.TensorIndex`, `IUT.PaperIV.LocalFields.TensorLogShell`, `IUT.PaperIV.LocalFields.TensorLogShellMany`, `IUT.PaperIV.LocalFields.Tower`, `IUT.PaperIV.LocalFields.UnitVolume`, `IUT.PaperIV.LocalFields.VolumeBridge`, `IUT.PaperIV.Proposition1_2`, `IUT.PaperIV.Proposition1_3`, `IUT.PaperIV.Proposition1_4`, `IUT.PaperIV.Proposition1_5`, `IUT.PaperIV.Proposition1_5Full`, `IUT.PaperIV.Proposition1_5Many`, `IUT.PaperIV.Proposition1_6`, `IUT.PaperIV.Proposition1_7`, `IUT.PaperIV.Proposition2_1`, `IUT.PaperIV.Species`, `IUT.PaperIV.SpeciesAbsoluteness`, `IUT.PaperIV.SpeciesExamples`, `IUT.PaperIV.Theorem1_10.Arithmetic`, `IUT.PaperIV.Theorem1_10.ElementaryFacts`, `IUT.PaperIV.Theorem1_10.StepII`, `IUT.PaperIV.Theorem1_10.StepIII`, `IUT.PaperIV.Theorem1_10.StepV`, `IUT.PaperIV.Theorem1_10.StepVIII`, `IUT.PaperIV.Theorem1_10.StepsIVtoVII`, `IUT.Prerequisites.Anabelioid`, `IUT.Prerequisites.Frobenioid`, `IUT.Prerequisites.PadicLog`, `IUT.Prerequisites.PadicVolume`, `IUT.Prerequisites.PadicVolumeDomain`, `IUT.Prerequisites.PositiveRationalsZhatUnits`, `IUT.Prerequisites.ProductFormula`, `IUT.Prerequisites.SemiGraph`, `IUT.Prerequisites.ThetaFunction`, `Solution`. Direct project references per declaration are in `data/dependency_graph.json` (edge kind `lean_uses`).
+3941 declarations (plus 2291 internal auxiliary ones) in 127 modules: `Challenge.Defs`, `IUT`, `IUT.ABC.Elementary`, `IUT.ABC.Unconditional`, `IUT.ABC.Variants`, `IUT.Applications.ABC`, `IUT.Applications.ABCFormalConjectures`, `IUT.Applications.ABCSpecialization`, `IUT.Applications.CompactlyBounded`, `IUT.Applications.DifferentBridge`, `IUT.Applications.DupuyHilado`, `IUT.Applications.ExplicitEstimates`, `IUT.Applications.FermatCover`, `IUT.Applications.FermatDifferent`, `IUT.Applications.FermatDifferentGalois`, `IUT.Applications.HeightComparison`, `IUT.Applications.HeightExtension`, `IUT.Applications.VojtaNumberField`, `IUT.Applications.ZhouExplicit`, `IUT.Audit.LANA.EtaGoal`, `IUT.Audit.MochizukiResponses.LVEx`, `IUT.Audit.MochizukiResponses.LVExMeasure`, `IUT.Audit.MochizukiResponses.SSIdEx`, `IUT.Audit.MochizukiResponses.ToyModels`, `IUT.Audit.ScholzeStix.Blurring`, `IUT.Audit.ScholzeStix.Diagram`, `IUT.Audit.ScholzeStix.LossBudget`, `IUT.Audit.ScholzeStix.LossBudgetRelative`, `IUT.Audit.ScholzeStix.Reduction`, `IUT.Audit.ScholzeStix.Section1_3`, `IUT.Audit.TensorOrderIndex`, `IUT.Audit.TensorOrderIndexAllowance`, `IUT.Audit.TensorOrderIndexMany`, `IUT.Audit.TensorOrderIndexMixed`, `IUT.Countermodels.Basic`, `IUT.Countermodels.CombinedIndeterminacies`, `IUT.Countermodels.HaarNormalization`, `IUT.Countermodels.HullDegree`, `IUT.Countermodels.HullTransport`, `IUT.Countermodels.JointWitness`, `IUT.Countermodels.LevelMismatch`, `IUT.Countermodels.MultiplicativeAdditive`, `IUT.Countermodels.ReconstructionComparison`, `IUT.Foundations.GrothendieckUniverse`, `IUT.PaperI.InitialThetaData`, `IUT.PaperI.PolyMorphism`, `IUT.PaperI.Temperoid`, `IUT.PaperII.IsmFiniteLevel`, `IUT.PaperII.IsmRigidity`, `IUT.PaperII.IsmWildLevel`, `IUT.PaperII.Labels`, `IUT.PaperIII.Corollary312.AdmissiblePlaces`, `IUT.PaperIII.Corollary312.AdmissiblePlacesArithmetic`, `IUT.PaperIII.Corollary312.Comparison`, `IUT.PaperIII.Corollary312.Indeterminacy`, `IUT.PaperIII.Corollary312.IsmOrbitHull`, `IUT.PaperIII.Corollary312.LabelAverage`, `IUT.PaperIII.Corollary312.Numerical`, `IUT.PaperIII.Corollary312.PacketHull`, `IUT.PaperIII.Corollary312.Places`, `IUT.PaperIII.Corollary312.ScalarOrbitHull`, `IUT.PaperIII.Corollary312.UpperSemiCompatibility`, `IUT.PaperIII.Corollary312.WeightedPacket`, `IUT.PaperIII.Corollary312.WeightedPacketCost`, `IUT.PaperIII.Remark3_9_5.HullOperator`, `IUT.PaperIV.ArithmeticDivisor`, `IUT.PaperIV.Corollary2_2.Arithmetic`, `IUT.PaperIV.Corollary2_2.PrimeSelection`, `IUT.PaperIV.Corollary2_3`, `IUT.PaperIV.Definition1_9`, `IUT.PaperIV.DegreePullback`, `IUT.PaperIV.FreyReduction`, `IUT.PaperIV.LegendreFrey`, `IUT.PaperIV.LocalFields.Bridge`, `IUT.PaperIV.LocalFields.Different`, `IUT.PaperIV.LocalFields.DifferentBound`, `IUT.PaperIV.LocalFields.LocalDiscriminant`, `IUT.PaperIV.LocalFields.LocalDiscriminantCubic`, `IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit`, `IUT.PaperIV.LocalFields.LocalDiscriminantExample`, `IUT.PaperIV.LocalFields.Logarithm`, `IUT.PaperIV.LocalFields.PacketIdentifications`, `IUT.PaperIV.LocalFields.PacketPrincipalVolume`, `IUT.PaperIV.LocalFields.PacketSuitable`, `IUT.PaperIV.LocalFields.Packets`, `IUT.PaperIV.LocalFields.Padic`, `IUT.PaperIV.LocalFields.Proposition1_3Full`, `IUT.PaperIV.LocalFields.Tame`, `IUT.PaperIV.LocalFields.TensorAdditivity`, `IUT.PaperIV.LocalFields.TensorAdditivityMany`, `IUT.PaperIV.LocalFields.TensorDifferent`, `IUT.PaperIV.LocalFields.TensorDifferentMany`, `IUT.PaperIV.LocalFields.TensorIndex`, `IUT.PaperIV.LocalFields.TensorLogShell`, `IUT.PaperIV.LocalFields.TensorLogShellMany`, `IUT.PaperIV.LocalFields.Tower`, `IUT.PaperIV.LocalFields.UnitVolume`, `IUT.PaperIV.LocalFields.VolumeBridge`, `IUT.PaperIV.Proposition1_2`, `IUT.PaperIV.Proposition1_3`, `IUT.PaperIV.Proposition1_4`, `IUT.PaperIV.Proposition1_5`, `IUT.PaperIV.Proposition1_5Full`, `IUT.PaperIV.Proposition1_5Many`, `IUT.PaperIV.Proposition1_6`, `IUT.PaperIV.Proposition1_7`, `IUT.PaperIV.Proposition2_1`, `IUT.PaperIV.Species`, `IUT.PaperIV.SpeciesAbsoluteness`, `IUT.PaperIV.SpeciesExamples`, `IUT.PaperIV.Theorem1_10.Arithmetic`, `IUT.PaperIV.Theorem1_10.ElementaryFacts`, `IUT.PaperIV.Theorem1_10.StepII`, `IUT.PaperIV.Theorem1_10.StepIII`, `IUT.PaperIV.Theorem1_10.StepV`, `IUT.PaperIV.Theorem1_10.StepVIII`, `IUT.PaperIV.Theorem1_10.StepsIVtoVII`, `IUT.Prerequisites.Anabelioid`, `IUT.Prerequisites.Frobenioid`, `IUT.Prerequisites.PadicLog`, `IUT.Prerequisites.PadicVolume`, `IUT.Prerequisites.PadicVolumeDomain`, `IUT.Prerequisites.PositiveRationalsZhatUnits`, `IUT.Prerequisites.ProductFormula`, `IUT.Prerequisites.SemiGraph`, `IUT.Prerequisites.ThetaFunction`, `Solution`. Direct project references per declaration are in `data/dependency_graph.json` (edge kind `lean_uses`).
 

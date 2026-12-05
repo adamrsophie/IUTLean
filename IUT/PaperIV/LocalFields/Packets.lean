@@ -99,7 +99,8 @@ normalized at a set `Λ`; on a summand `A_j` it is the same construction with `d
 * IUT IV Proposition 1.4 (iii), (iv) for more than two factors, here (two factors:
   `TensorLogShell.lean`, `TensorAdditivity.lean`; 1.4 (ii): `UnitVolume.lean`). For any finite
   number of factors, (iv) and the first inequality of (iii) are proved in
-  `TensorLogShellMany.lean` and `TensorAdditivityMany.lean`. Proposition 1.1 is proved for two
+  `TensorLogShellMany.lean` and `TensorAdditivityMany.lean`, and the second inequality of (iii)
+  in `PacketPrincipalVolume.lean`. Proposition 1.1 is proved for two
   factors in `TensorDifferent.lean` and `TensorIndex.lean`, its inclusions for any finite number
   of factors in `TensorDifferentMany.lean`, and on the tensor product over `ℤ_p` in
   `PacketIdentifications.lean`.

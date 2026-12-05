@@ -29,8 +29,16 @@ For each declaration the object records:
 * `conclusion`: the type after the leading binders;
 * `conclusion_head`: the constant at the head of the conclusion, or null;
 * `propositions`: for each project definition whose type ends in `Prop` and that heads a
-  hypothesis or the conclusion, its signature and its body, so that a hypothesis written
-  with a named proposition (`S.Containment`, a `...Claim`) can be read unfolded;
+  hypothesis, a field of the declaration (structures and classes) whose type is a
+  proposition, or the conclusion, its signature and its body, so that a hypothesis written
+  with a named proposition (`S.Containment`, a `...Claim`, `IsHullMap`) can be read unfolded;
+* `structures`: for each project structure or class at the head of a leading binder, its
+  fields (name, type, `is_prop`, `head`), so that a change of the structure changes the
+  record;
+* `definitions`: for each project definition that occurs in the type, in the fields (a
+  structure or class) or in the body (a definition), but not those that occur only inside
+  the bodies of others, its name and `body_hash`, the structural hash (`Expr.hash`) of its
+  body, so that a change of its body changes the record;
 * `type_explicit`: the whole type printed with `pp.explicit`, so that every implicit argument
   and every instance argument of every application is shown;
 * `fields` (structures and classes only): the fields of the constructor after the parameters,
@@ -137,12 +145,40 @@ def fieldsOf (env : Environment) (n : Name) : MetaM (Option (Array Json)) := do
         ("head", toJson (headOf d.type))]
     return some out
 
+/-- The heads of the fields of a structure whose type is a proposition. -/
+def fieldPropHeads (env : Environment) (n : Name) : MetaM (Array String) := do
+  let some (.inductInfo ii) := env.find? n | return #[]
+  unless isStructure env n do return #[]
+  let [ctor] := ii.ctors | return #[]
+  let some cinfo := env.find? ctor | return #[]
+  forallTelescope cinfo.type fun xs _ => do
+    let mut hs : Array String := #[]
+    for x in xs[ii.numParams:] do
+      let t ← inferType x
+      if ← isProp t then
+        if let some h := headOf t then hs := hs.push h
+    return hs
+
 /-- Whether a module belongs to the project. -/
 def isProjectModule (m : Name) : Bool :=
   (`IUT).isPrefixOf m || (`Challenge).isPrefixOf m || m == `Solution
 
-/-- The project definitions whose type ends in `Prop` among the given heads, with their
-signature and body: what a hypothesis or a conclusion written with them unfolds to. -/
+/-- The fields of a structure as lines `name : type`, or none. -/
+def fieldsText (env : Environment) (n : Name) : MetaM (Option String) := do
+  let some (.inductInfo ii) := env.find? n | return none
+  unless isStructure env n do return none
+  let [ctor] := ii.ctors | return none
+  let some cinfo := env.find? ctor | return none
+  forallTelescope cinfo.type fun xs _ => do
+    let mut out : Array String := #[]
+    for x in xs[ii.numParams:] do
+      let d ← x.fvarId!.getDecl
+      out := out.push (d.userName.toString ++ " : " ++ (← pp d.type))
+    return some ("\n".intercalate out.toList)
+
+/-- The project definitions and structures whose type ends in `Prop` among the given heads,
+with their signature and body (the fields, for a structure, with `kind` "structure"): what a
+hypothesis or a conclusion written with them unfolds to. -/
 def propositionsOf (heads : Array String) : MetaM (Array Json) := do
   let env ← getEnv
   let mut out := #[]
@@ -151,14 +187,54 @@ def propositionsOf (heads : Array String) : MetaM (Array Json) := do
     if seen.contains h then continue
     seen := seen.push h
     let n := h.toName
-    let some (.defnInfo di) := env.find? n | continue
+    let some ci := env.find? n | continue
     let some idx := env.getModuleIdxFor? n | continue
     unless isProjectModule env.header.moduleNames[idx]! do continue
-    let endsInProp ← forallTelescope di.type fun _ body => return body.isProp
+    let endsInProp ← forallTelescope ci.type fun _ body => return body.isProp
     unless endsInProp do continue
+    let mut kind := "definition"
+    let mut value? : Option String := none
+    if let .defnInfo di := ci then
+      value? := some (← pp di.value)
+    else
+      kind := "structure"
+      value? ← fieldsText env n
+    let some value := value? | continue
     let sig ← withOptions readable do return toString (← PrettyPrinter.ppSignature n).fmt
-    out := out.push <| Json.mkObj [
-      ("name", toJson h), ("signature", toJson sig), ("value", toJson (← pp di.value))]
+    out := out.push <| Json.mkObj [("name", toJson h), ("kind", toJson kind),
+      ("signature", toJson sig), ("value", toJson value)]
+  return out
+
+/-- The project structures and classes among the given heads, with their fields. -/
+def structuresOf (heads : Array String) : MetaM (Array Json) := do
+  let env ← getEnv
+  let mut out := #[]
+  let mut seen : Array String := #[]
+  for h in heads do
+    if seen.contains h then continue
+    seen := seen.push h
+    let n := h.toName
+    let some idx := env.getModuleIdxFor? n | continue
+    unless isProjectModule env.header.moduleNames[idx]! do continue
+    let some fs ← fieldsOf env n | continue
+    out := out.push <| Json.mkObj [("name", toJson h), ("fields", Json.arr fs)]
+  return out
+
+/-- The project definitions (instances and `self` excepted) that occur in the given terms,
+with the structural hash of each body. -/
+def definitionsIn (self : Name) (es : Array Expr) : MetaM (Array Json) := do
+  let env ← getEnv
+  let mut out := #[]
+  let mut seen : Array Name := #[self]
+  for c in es.foldl (fun acc e => acc ++ e.getUsedConstants) #[] do
+    if seen.contains c then continue
+    seen := seen.push c
+    let some (.defnInfo di) := env.find? c | continue
+    let some idx := env.getModuleIdxFor? c | continue
+    unless isProjectModule env.header.moduleNames[idx]! do continue
+    if Meta.isInstanceCore env c then continue
+    out := out.push <| Json.mkObj [("name", toJson c.toString),
+      ("body_hash", toJson (toString di.value.hash))]
   return out
 
 /-- The record of one declaration. -/
@@ -179,7 +255,18 @@ def record (n : Name) : MetaM Json := do
       if ← isProp t then
         if let some h := headOf t then hs := hs.push h
     return hs
-  let props ← propositionsOf (propHeads ++ conclusionHead.toArray)
+  let props ← propositionsOf (propHeads ++ (← fieldPropHeads env n) ++ conclusionHead.toArray)
+  let binderHeads ← forallTelescope ci.type fun xs _ => do
+    let mut hs : Array String := #[]
+    for x in xs do
+      if let some h := headOf (← inferType x) then hs := hs.push h
+    return hs
+  let structs ← structuresOf binderHeads
+  let mut scanned : Array Expr := #[ci.type]
+  if let .defnInfo di := ci then scanned := scanned.push di.value
+  if let .inductInfo ii := ci then
+    for c in ii.ctors do
+      if let some cc := env.find? c then scanned := scanned.push cc.type
   let explicitType ← withOptions explicitOpts do return toString (← ppExpr ci.type)
   let axioms ← collectAxioms n
   let doc ← findDocString? env n
@@ -194,6 +281,8 @@ def record (n : Name) : MetaM Json := do
     ("conclusion", toJson conclusion),
     ("conclusion_head", toJson conclusionHead),
     ("propositions", Json.arr props),
+    ("structures", Json.arr structs),
+    ("definitions", Json.arr (← definitionsIn n scanned)),
     ("type_explicit", toJson explicitType),
     ("axioms", toJson ((axioms.map toString).qsort (· < ·))),
     ("doc", toJson doc)]

@@ -4155,8 +4155,8 @@
   "statement_status": "EXTRACTED",
   "proof_status": "BLOCKED_BY_EXTERNAL_THEOREM",
   "obligations": [
-   "The log-volume of [AbsTopIII], Proposition 5.7, is not read; mu^log is modeled as log(mu(A)/mu(R))/d for a Haar measure mu (IUT4.Prop1_4.frag.muLog_def), an interpretation. With it the normalization (i) is proved for one finite extension of Q_p on its ring of integers (IUT4.Prop1_4.frag.vb_field_normalization) for tensor packets of two factors on (R_E)~ (IUT4.Prop1_4.frag.vb_packet_normalization), and for tensor packets over Q_p of any finite number of factors (IUT4.Prop1_4.frag.pk_packet_normalization). The value (ii) is proved for every finite extension of Q_p, with the order of R_i^mu of page 13 (IUT4.Prop1_4.frag.uv_ii, IUT4.Prop1_4.frag.uv_card_torsion); the compatibility of the log-volume with log_p of [AbsTopIII], Proposition 5.7 is replaced by a counting argument inside k_i (IUT4.Prop1_4.frag.uv_kernel_count). For two factors, the second inequality of (iii) is proved for every I* (IUT4.Prop1_4.frag.tls_iii_second), its first inequality when p > 2 and e_1, e_2 <= p - 2 (IUT4.Prop1_4.frag.tls_iii_first) and, through the additivity of page 14 over the two tensor factors (IUT4.Prop1_4.frag.tadd_additivity), for every I* with e_i <= p - 2 for i not in I*, as printed (IUT4.Prop1_4.frag.tadd_iii_first), its last sentence (IUT4.Prop1_4.frag.tls_dI_aI), and (iv) (IUT4.Prop1_4.frag.tls_iv). For any finite number of factors, (i) (IUT4.Prop1_4.frag.tlsm_i), (iv) (IUT4.Prop1_4.frag.tlsm_iv), the additivity of page 14 (IUT4.Prop1_4.frag.tam_A_logLattice) and the first inequality of (iii) for every I* as printed (IUT4.Prop1_4.frag.tam_iii_first) are proved. Not formalized: the second inequality of (iii) and the inclusions of (iii) for more than two factors, and the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the tensor product over Q_p (the lattices are taken as their images).",
-   "The arithmetic fragments check the proof starting from supplied volume bounds; the per-index inequality d_i + a_i >= 1 (2 for p = 2) is proved for actual finite extensions of Q_p (IUT4.Prop1_4.frag.bridge_d_add_a). For two factors the containments of (iii) and (iv) are established (IUT4.Prop1_4.frag.tls_iii_second, IUT4.Prop1_4.frag.tls_iv); for any finite number of factors the containment of (iv) is established (IUT4.Prop1_4.frag.tlsm_iv), and those of (iii) are not."
+   "The log-volume of [AbsTopIII], Proposition 5.7, is not read; mu^log is modeled as log(mu(A)/mu(R))/d for a Haar measure mu (IUT4.Prop1_4.frag.muLog_def), an interpretation. With it the normalization (i) is proved for one finite extension of Q_p on its ring of integers (IUT4.Prop1_4.frag.vb_field_normalization) for tensor packets of two factors on (R_E)~ (IUT4.Prop1_4.frag.vb_packet_normalization), and for tensor packets over Q_p of any finite number of factors (IUT4.Prop1_4.frag.pk_packet_normalization). The value (ii) is proved for every finite extension of Q_p, with the order of R_i^mu of page 13 (IUT4.Prop1_4.frag.uv_ii, IUT4.Prop1_4.frag.uv_card_torsion); the compatibility of the log-volume with log_p of [AbsTopIII], Proposition 5.7 is replaced by a counting argument inside k_i (IUT4.Prop1_4.frag.uv_kernel_count). For two factors, the second inequality of (iii) is proved for every I* (IUT4.Prop1_4.frag.tls_iii_second), its first inequality when p > 2 and e_1, e_2 <= p - 2 (IUT4.Prop1_4.frag.tls_iii_first) and, through the additivity of page 14 over the two tensor factors (IUT4.Prop1_4.frag.tadd_additivity), for every I* with e_i <= p - 2 for i not in I*, as printed (IUT4.Prop1_4.frag.tadd_iii_first), its last sentence (IUT4.Prop1_4.frag.tls_dI_aI), and (iv) (IUT4.Prop1_4.frag.tls_iv). For any finite number of factors, (i) (IUT4.Prop1_4.frag.tlsm_i), (iv) (IUT4.Prop1_4.frag.tlsm_iv), the additivity of page 14 (IUT4.Prop1_4.frag.tam_A_logLattice) and the first inequality of (iii) for every I* as printed (IUT4.Prop1_4.frag.tam_iii_first) are proved. For any finite nonempty number of factors, the second inequality of (iii) is proved for every I* as printed (IUT4.Prop1_4.frag.ppv_iii_second), through the value mu^log(u (R_I)~) = -lambda log(p) for every u of order lambda in every field component (IUT4.Prop1_4.frag.ppv_muLog_hasOrder, transported from the product of fields), and all clauses of (iii), its inclusions included, are proved together (IUT4.Prop1_4.frag.ppv_iii). Not formalized: the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the tensor product over Q_p (the lattices are taken as their images), and the identification of the statements on PiTensorProduct over a two-element index type with the binary ones.",
+   "The arithmetic fragments check the proof starting from supplied volume bounds; the per-index inequality d_i + a_i >= 1 (2 for p = 2) is proved for actual finite extensions of Q_p (IUT4.Prop1_4.frag.bridge_d_add_a). For two factors the containments of (iii) and (iv) are established (IUT4.Prop1_4.frag.tls_iii_second, IUT4.Prop1_4.frag.tls_iv); for any finite number of factors the containment of (iv) is established (IUT4.Prop1_4.frag.tlsm_iv), and those of (iii) as well (IUT4.Prop1_4.frag.ppv_iii, through Proposition 1.2 (ii) for n factors)."
   ],
   "ambiguities": [
    "The first display of (iii) writes p^{lambda − d_I − a_I}; the render shows a floor, which accounts for the +1."
@@ -4230,7 +4230,14 @@
    "IUT4.Prop1_4.frag.mixed_normalization_pi",
    "IUT4.Prop1_4.frag.mixed_muLog",
    "IUT4.Prop1_4.frag.mixed_muLog_bound",
-   "IUT4.Prop1_4.frag.mixed_cubic_sum"
+   "IUT4.Prop1_4.frag.mixed_cubic_sum",
+   "IUT4.Prop1_4.frag.wpc_weighted_cost",
+   "IUT4.Prop1_4.frag.wpc_index_one",
+   "IUT4.Prop1_4.frag.ppv_muLog_principal",
+   "IUT4.Prop1_4.frag.ppv_muLog_hasOrder",
+   "IUT4.Prop1_4.frag.ppv_iii_second",
+   "IUT4.Prop1_4.frag.ppv_iii",
+   "IUT4.Prop1_4.frag.admArIdeal_logVolume"
   ]
  },
  "IUT4.Prop1_4.frag.ii_identity": {
@@ -5716,7 +5723,7 @@
   "external_dependencies": [],
   "lean_declaration": "IUT.PaperIV.LocalFields.tensorLog_prop1_4_iii_shift",
   "covers": "Page 13, Proposition 1.4 (iii), second inequality mu^log(p^{floor(lam - d_I - a_I) - b_I} (R_I)^~) <= (-lam + d_I + 1) log(p) + sum_{i in I*} {3 + log(e_i)}; proof on page 14.",
-  "not_covered": "two factors only; more than two factors (the induction on |I|) is not addressed; the first inequality is tls_iii_first; that (R_I)^~ is the normalization of R_I in its ring of fractions is proved for two factors in IUT.PaperIV.LocalFields.TensorIndex (IUT4.Prop1_1.frag.ti_normalization).",
+  "not_covered": "two factors only; more than two factors is IUT4.Prop1_4.frag.ppv_iii_second (on PiTensorProduct, without the induction on |I|); the first inequality is tls_iii_first; that (R_I)^~ is the normalization of R_I in its ring of fractions is proved for two factors in IUT.PaperIV.LocalFields.TensorIndex (IUT4.Prop1_1.frag.ti_normalization).",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -6172,7 +6179,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.tam_prop1_4_iii_first",
   "lean_module": "IUT.PaperIV.LocalFields.TensorAdditivityMany",
   "covers": "Page 13 (iii): \"Let I* ⊆ I be a subset such that for each i ∈ I \\ I*, it holds that p − 2 ≥ e_i (≥ 1). Then for any λ ∈ (1/e_{i†}) · Z, i† ∈ I, we have … inequalities μ^log(p^{⌊λ−𝔡_I−a_I⌋} · log_p(R_I^×)) ≤ (−λ + 𝔡_I + 1 + 4 · |I*|/p) · log(p)\"; proof on page 14.",
-  "not_covered": "the inclusions of (iii) and the second inequality μ^log(p^{⌊λ−𝔡_I−a_I⌋−b_I} · (R_I)^~) ≤ (−λ + 𝔡_I + 1) · log(p) + ∑_{i∈I*} {3 + log(e_i)} for n factors",
+  "not_covered": "the inclusions of (iii) and the second inequality μ^log(p^{⌊λ−𝔡_I−a_I⌋−b_I} · (R_I)^~) ≤ (−λ + 𝔡_I + 1) · log(p) + ∑_{i∈I*} {3 + log(e_i)} for n factors (proved, with the inclusions, in IUT4.Prop1_4.frag.ppv_iii and IUT4.Prop1_4.frag.ppv_iii_second)",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -8153,7 +8160,8 @@
   "fragments": [
    "IUT4.Thm1_10.StepIV.frag.label_bijective",
    "IUT4.Thm1_10.StepIV.frag.procession_averaging",
-   "IUT4.Thm1_10.StepIV.frag.tensor_components"
+   "IUT4.Thm1_10.StepIV.frag.tensor_components",
+   "IUT4.Thm1_10.StepIV.frag.wpc_procession_cost"
   ]
  },
  "IUT4.Thm1_10.StepIV.frag.label_bijective": {
@@ -9227,7 +9235,11 @@
    "IUT4.Thm1_10.final.frag.final_estimate_two",
    "IUT4.Thm1_10.final.frag.final_inequality",
    "IUT4.Thm1_10.final.frag.final_inequality_F",
-   "IUT4.Thm1_10.final.frag.of_cor312"
+   "IUT4.Thm1_10.final.frag.of_cor312",
+   "IUT4.Thm1_10.final.frag.lr_effective",
+   "IUT4.Thm1_10.final.frag.lr_bound",
+   "IUT4.Thm1_10.final.frag.lr_family",
+   "IUT4.Thm1_10.final.frag.lr_constant"
   ]
  },
  "IUT4.Thm1_10.final.frag.final_estimate_one": {
@@ -14411,5 +14423,464 @@
    "IUT.PaperIV.LocalFields.volBridge_tensor_formallyUnramified",
    "IUT.PaperIV.LocalFields.packet_equiv_pi_of_unramified"
   ]
+ },
+ "IUT4.Prop1_4.frag.wpc_weighted_cost": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 13 and 14",
+   "pages_read": "rendered and checked: IUT IV pages 13, 14, 27 and 28; IUT III page 94"
+  },
+  "content": "For the weighted log-volume of the tensor packets of WeightedPacket (normalized weights of IUT III page 94, real packets of fields K_v finite over F_v finite over Q_p) and the region prod_t R_t with R_t = tdManyIntegers of the summand: -wPktLogVol(prod_t R_t) = sum_t prod_alpha rho(t_alpha) C_t with C_t = -mu^log_t(R_t), and 0 <= -wPktLogVol(prod_t R_t) <= (log p / 2) (n sum_v rho(v) delta(v) - sum_t prod_alpha rho(t_alpha) max_alpha delta(t_alpha)), where delta(v) = v_p(disc b_v)/[K_v : Q_p] for integral bases b_v and n = |A|. Abstractly: for levels 0 = t_0 < ... < t_m containing every value of delta, n E delta - E max delta = sum_k (t_{k+1} - t_k)(n r_{k+1} - 1 + (1 - r_{k+1})^n) with tail masses r; for delta in {0, delta_*}, delta_* > 0, the mean cost is at most (L/2) delta_* (n r - 1 + (1 - r)^n) <= delta_* n (n - 1) r^2 L / 4.",
+  "explicit_hypotheses": [
+   "p prime; V, A nonempty finite",
+   "fields F v finite over Q_p, K v finite over F v and over Q_p",
+   "integral bases b_v of K_v (tOrdIdxIntegralBasis)",
+   "Haar measures mu t on the coordinate spaces of the summands",
+   "for the level forms: strictly increasing levels with t_0 = 0 containing every value of delta; for the two-level form: delta(v) in {0, delta_*}, delta_* > 0"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "0 <= -wPktLogVol p F K mu (fun t => tdManyIntegers p (fun alpha => K (t alpha))) <= Real.log p / 2 * (card A * sum_v wPcRho (wPktF p F) v * wPcDelta p K b v - wPcMean (wPcRho (wPktF p F)) (fun t => sup'_alpha wPcDelta p K b (t alpha))).",
+  "definitions_required": [
+   "IUT.PaperIII.Corollary312.wPcCost",
+   "IUT.PaperIII.Corollary312.wPcDelta",
+   "IUT.PaperIII.Corollary312.wPcTail"
+  ],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIII.Corollary312.wPc_logVol_integers_bound",
+  "lean_module": "IUT.PaperIII.Corollary312.WeightedPacketCost",
+  "covers": "Page 13, Proposition 1.4 (i): log-volume on tensor packets normalized by dividing by the degree, mu^log((R_E)^~) = 0; page 14: the proof of (iii) contains the term mu^log(R_I) and bounds it by mu^log((R_I)^~) = 0. Checked on the library's objects: the size of -mu^log(R_I), averaged with the product weights that the normalized weights of IUT III page 94 induce.",
+  "not_covered": "No formula here is printed on a page (model test). The places, fields, integral bases and levels are inputs; no family of the papers is instantiated; no dependence on l, on the height or on the place is bounded; nothing says the bound is small. Which normalization the hull step of IUT III Corollary 3.12 uses is not addressed.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.wPc_logVol_integers",
+   "IUT.PaperIII.Corollary312.wPcCost_bound",
+   "IUT.PaperIII.Corollary312.wPc_mean_cost_le",
+   "IUT.PaperIII.Corollary312.wPc_level_repr",
+   "IUT.PaperIII.Corollary312.wPc_gap_levels",
+   "IUT.PaperIII.Corollary312.wPc_mean_gap_levels",
+   "IUT.PaperIII.Corollary312.wPc_mean_cost_levels",
+   "IUT.PaperIII.Corollary312.wPc_mean_indicator",
+   "IUT.PaperIII.Corollary312.wPc_tail_quadratic",
+   "IUT.PaperIII.Corollary312.wPc_mean_cost_two_levels",
+   "IUT.PaperIII.Corollary312.wPc_logVol_integers_two_levels"
+  ],
+  "cor3_12_dependency": "independent"
+ },
+ "IUT4.Prop1_4.frag.wpc_index_one": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 13 and 14",
+   "pages_read": "rendered and checked: IUT IV pages 13, 14, 27 and 28"
+  },
+  "content": "For a nonempty finite family of finite extensions K_i of Q_p with integral bases b_i such that v_p(disc b_i) = 0 for every i other than one index i_0 (at most one factor with positive different order): the index of R_I = tdManyIntegers in (R_I)^~ = packetNormalizationSet is 1, the two sets are equal, mu^log(R_I) = 0 for every measure, and the image of the tensor product over Z_p of the rings of integers under packetIdMap is packetNormalizationSet, so every element of the packet integral over that ring lies in its image.",
+  "explicit_hypotheses": [
+   "p prime; iota finite with an element i_0",
+   "K i fields finite over Q_p with integral bases b i",
+   "(Algebra.discr Q_p (b i)).valuation = 0 for all i != i_0",
+   "for the Z_p form: Z_p-algebra structures on the K i compatible with Q_p"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "(tOrdManyRingGrp p K i0).relIndex (tOrdManyNormGrp p (PiTensorProduct Q_p K)) = 1 and tdManyIntegers p K = packetNormalizationSet p (PiTensorProduct Q_p K).",
+  "definitions_required": [],
+  "results_used": [
+   "IUT4.Prop1_4.frag.mixed_muLog_bound",
+   "IUT4.Prop1_1.frag.id_range",
+   "IUT4.Prop1_1.frag.id_normalization"
+  ],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIII.Corollary312.wPc_index_one",
+  "lean_module": "IUT.PaperIII.Corollary312.WeightedPacketCost",
+  "covers": "Page 13, Proposition 1.4 (i): the normalization (R_E)^~ with mu^log((R_E)^~) = 0; page 14: the term mu^log(R_I) <= 0 in the proof of (iii). Checked: when at most one factor has positive different order the term is 0 and R_I is already normal (an equality of sets through the index, not only of log-volumes).",
+  "not_covered": "No formula here is printed on a page (model test). That v_p(disc b_i) = 0 is equivalent to K_i/Q_p unramified is not proved here.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.wPc_muLog_integers_zero",
+   "IUT.PaperIII.Corollary312.wPc_zpTensor_normal"
+  ],
+  "cor3_12_dependency": "independent"
+ },
+ "IUT4.Thm1_10.StepIV.frag.wpc_procession_cost": {
+  "kind": "fragment",
+  "parent": "IUT4.Thm1_10.StepIV",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 27 and 28",
+   "pages_read": "rendered and checked: IUT IV pages 13, 14, 27 and 28"
+  },
+  "content": "The weighted average over collections of StepsIVtoVII (stepsIVCollectionAvg) with the weights lambda_v = [(F_mod)_v : Q_p] of Step (v) is the product-weight mean with rho(v) = f(v)/sum_w f(w). For the costs C of the summands of j + 1 factors, j = 1, ..., l*, and normalized different orders in {0, delta_*}, delta_* > 0, the procession-normalized value stepsIVProcession is at most delta_* r^2 (l* + 1)(l* + 2) log p / 12, r the rho-mass of the places with delta = delta_*. Abstractly: if c_j <= delta_* (j + 1) j r^2 L / 4 for j = 1, ..., J then (1/J) sum_j c_j <= delta_* r^2 (J + 1)(J + 2) L / 12.",
+  "explicit_hypotheses": [
+   "p prime; V nonempty finite; fields F v, K v as in WeightedPacket",
+   "integral bases b_v of K_v; every normalized different order is 0 or delta_* > 0",
+   "l* >= 1; Haar measures on the coordinate spaces of all summands"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "stepsIVProcession (fun v => wPktF p F v) lstar (fun j t => wPcCost p K (mu j) t) <= delta_* * r^2 * (lstar + 1) * (lstar + 2) * log p / 12.",
+  "definitions_required": [
+   "IUT.PaperIV.Theorem1_10.stepsIVProcession",
+   "IUT.PaperIV.Theorem1_10.stepsIVCollectionAvg"
+  ],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIII.Corollary312.wPc_stepsIVProcession_bound",
+  "lean_module": "IUT.PaperIII.Corollary312.WeightedPacketCost",
+  "covers": "Page 27: the tensor product of j + 1 copies of a direct sum over V(F_mod)_{v_Q}, the components for each collection {v_i}, the weighted average over collections and the average over j in {1, ..., l*}; page 28: lambda_e = [(F_mod)_v : Q_{v_Q}]. Checked: the size of the index cost of R_I under exactly this averaging, in the two-level case.",
+  "not_covered": "The cost is not a term of the bound of Step (v): page 28 bounds the container p^(...) (R_I)^~, measured from mu^log((R_I)^~) = 0, and contains no term mu^log(R_I); whether the term d_I pays for the cost is not established (IUT IV Proposition 1.2 (ii) not read). The capsule sizes j + 1 are the reading of StepsIVtoVII (IUT III Proposition 3.4 not read). No family of the papers is instantiated; nothing says the bound is small.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.wPc_collectionAvg_eq",
+   "IUT.PaperIII.Corollary312.wPc_procession_bound",
+   "IUT.PaperIII.Corollary312.wPc_sum_Icc_mul"
+  ],
+  "cor3_12_dependency": "setup_only"
+ },
+ "IUT4.Prop1_4.frag.ppv_muLog_principal": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13",
+   "pages_read": "rendered and checked: pages 9, 10, 13, 14"
+  },
+  "content": "Transport of the principal log-volume: for u in W with every component e(u)_j nonzero, the packet log-volume normalized at (R_W)^~ (the elements of W integral over Z_p) of u (R_W)^~ is (sum_j d_j log ||e(u)_j||) / sum_j d_j, ||.|| the spectral norm, with sum_j d_j = dim W (ppv_sum_finrank). Proved by transporting pktHull_muLog_principal on prod_j L_j through e (packet_muLog_transport; e maps (R_W)^~ onto the product of the unit balls, ppv_image_normalization, and u (R_W)^~ onto the box of radii ||e(u)_j||, ppv_image_principal).",
+  "explicit_hypotheses": [
+   "p a prime",
+   "W a commutative Q_p-algebra of finite dimension; e : W ≃ₐ[Q_p] prod_j L_j, the L_j (j in a finite type) fields of finite degree d_j over Q_p with compatible Z_p-algebra structures",
+   "mu an additive Haar measure on the coordinate space Q_p^(dim W)",
+   "u in W with e(u)_j ≠ 0 for every j"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "padicPacketMuLog p W mu (R_W)^~ (u (R_W)^~) = (sum_j d_j log ||e(u)_j||) / sum_j d_j",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIV.LocalFields.ppv_muLog_principal",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketPrincipalVolume",
+  "covers": "Page 13, Proposition 1.4 (i): the log-volume on tensor products obtained by decomposing them as direct sums of finite extensions of Q_p. The weighted formula is a computation in the library's model, not a display of the page.",
+  "not_covered": "the identification of padicPacketMuLog with the log-volume of [AbsTopIII], Proposition 5.7; regions other than u (R_W)^~",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [
+   "mu^log is the library's Haar model padicPacketMuLog, not the log-volume of [AbsTopIII], Proposition 5.7.",
+   "ord is read through the spectral norm; the K_i are abstract finite extensions of Q_p, not subfields of a fixed algebraic closure."
+  ],
+  "cor3_12_dependency": "independent",
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.ppv_image_normalization",
+   "IUT.PaperIV.LocalFields.ppv_image_principal",
+   "IUT.PaperIV.LocalFields.ppv_sum_finrank",
+   "IUT.PaperIV.LocalFields.ppv_muLog_orders"
+  ]
+ },
+ "IUT4.Prop1_4.frag.ppv_muLog_hasOrder": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13",
+   "pages_read": "rendered and checked: pages 9, 10, 13, 14"
+  },
+  "content": "For a nonzero finite formally unramified commutative Q_p-algebra W (a tensor packet, for example) and u of order lambda in every field component (psuitHasOrder p u lambda; lambda real), mu^log(u (R_W)^~) = -lambda log(p). On a packet: mu^log((tprod x) (R_I)^~) = log(prod_i ||x_i||) for nonzero x_i (ppv_muLog_tlsmShift).",
+  "explicit_hypotheses": [
+   "p a prime",
+   "W a nonzero commutative Q_p-algebra of finite dimension, formally unramified over Q_p",
+   "mu an additive Haar measure on the coordinate space Q_p^(dim W)",
+   "u in W of order lambda in every field component (psuitHasOrder p u lambda)"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "padicPacketMuLog p W mu (R_W)^~ (u (R_W)^~) = -(lambda log p)",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIV.LocalFields.ppv_muLog_hasOrder",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketPrincipalVolume",
+  "covers": "Page 13, Proposition 1.4 (i): the normalization mu^log((R_E)^~) = 0, mu^log(p (R_E)^~) = -log(p) on tensor products, extended in the model from p to every element of order lambda (page 9: p^lambda is some element with ord(p^lambda) = lambda).",
+  "not_covered": "the identification of padicPacketMuLog with the log-volume of [AbsTopIII], Proposition 5.7",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [
+   "mu^log is the library's Haar model padicPacketMuLog, not the log-volume of [AbsTopIII], Proposition 5.7.",
+   "ord is read through the spectral norm; the K_i are abstract finite extensions of Q_p, not subfields of a fixed algebraic closure."
+  ],
+  "cor3_12_dependency": "independent",
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.ppv_muLog_tlsmShift"
+  ]
+ },
+ "IUT4.Prop1_4.frag.ppv_iii_second": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 13 to 14",
+   "pages_read": "rendered and checked: pages 9, 10, 13, 14"
+  },
+  "content": "Proposition 1.4 (iii), second inequality, for any finite nonempty index type: for I* ⊆ I with e_i <= p - 2 for i not in I*, every real lambda and z_i with ||z_i|| = p^(b_i): mu^log(p^k ((tprod z) (R_I)^~)) <= (-lambda + d_I + 1) log(p) + sum over I* of (3 + log e_i), k = floor(lambda - d_I - a_I). Also (ppv_prop1_4_iii_second_order, any finite index type) mu^log(u (R_I)^~) <= the same bound for every u of order k - b_I in every field component.",
+  "explicit_hypotheses": [
+   "p a prime",
+   "I a finite type with decidable equality; K : I -> Type a family of fields of finite degree over Q_p with compatible Z_p-algebra structures (IsScalarTower Z_p Q_p (K i)); R_i = integralClosure Z_p (K i)",
+   "mu an additive Haar measure on the coordinate space of PiTensorProduct Q_p K",
+   "P i a prime ideal of R_i lying over the maximal ideal of Z_p, for every i",
+   "I nonempty (for the tlsmShift form)",
+   "Istar a finset of I with e_i <= p - 2 for i not in Istar",
+   "lambda real",
+   "z_i with ||z_i|| = p^(b_i) for every i"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "mu^log(p^k (tprod z) (R_I)^~) <= (-lambda + d_I + 1) log(p) + sum_{i in Istar} (3 + log e_i)",
+  "definitions_required": [],
+  "results_used": [
+   "IUT4.Prop1_2"
+  ],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIV.LocalFields.ppv_prop1_4_iii_second",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketPrincipalVolume",
+  "covers": "Page 13, Proposition 1.4 (iii), second inequality: \"μ^log(p^{⌊λ − d_I − a_I⌋ − b_I} · (R_I)^~) ≤ (−λ + d_I + 1) · log(p) + Σ_{i ∈ I*} {3 + log(e_i)}\", with the chain of page 14.",
+  "not_covered": "the identification of padicPacketMuLog with the log-volume of [AbsTopIII], Proposition 5.7; the specialization, for a two-element I, to tensorLog_prop1_4_iii_shift on TensorProduct",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [
+   "mu^log is the library's Haar model padicPacketMuLog, not the log-volume of [AbsTopIII], Proposition 5.7.",
+   "ord is read through the spectral norm; the K_i are abstract finite extensions of Q_p, not subfields of a fixed algebraic closure."
+  ],
+  "cor3_12_dependency": "independent",
+  "scope": "any finite index type I; packet = PiTensorProduct Q_p K; R_I = tdManyIntegers, (R_I)^~ = packetNormalizationSet (elements integral over Z_p); log_p(R_I^x) = tlsmLattice; p^lambda (R_I)^~ = tlsmShift t with prod_i ||t_i|| = p^(-lambda) (spectral norms), or u (R_I)^~ for u of order lambda in every field component (psuitHasOrder); mu^log = padicPacketMuLog (Haar measure in coordinates, normalized at (R_I)^~, divided by the dimension); d_i = tensorLogDiffOrder, e_i = ramificationIdx of P_i, a_i, b_i = Proposition1_2.a, b; d_I, a_I, b_I = tlsmDiffSum, tlsmASum, tlsmBSum",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.ppv_prop1_4_iii_second_order",
+   "IUT.PaperIV.LocalFields.ppv_second_of_eq"
+  ]
+ },
+ "IUT4.Prop1_4.frag.ppv_iii": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 13 to 14",
+   "pages_read": "rendered and checked: pages 9, 10, 13, 14"
+  },
+  "content": "Proposition 1.4 (iii), all clauses together, for any finite nonempty index type: with k = floor(lambda - d_I - a_I), phi(p^lambda (R_I)^~) ⊆ p^k log_p(R_I^x) ⊆ p^k (p^(-b_I) (R_I)^~); mu^log(p^k log_p(R_I^x)) <= (-lambda + d_I + 1 + 4 |I*|/p) log(p); mu^log(p^k (p^(-b_I) (R_I)^~)) <= (-lambda + d_I + 1) log(p) + sum over I* of (3 + log e_i); d_I + a_I >= |I| if p > 2, d_I + a_I >= 2 |I| if p = 2.",
+  "explicit_hypotheses": [
+   "p a prime",
+   "I a finite type with decidable equality; K : I -> Type a family of fields of finite degree over Q_p with compatible Z_p-algebra structures (IsScalarTower Z_p Q_p (K i)); R_i = integralClosure Z_p (K i)",
+   "mu an additive Haar measure on the coordinate space of PiTensorProduct Q_p K",
+   "P i a prime ideal of R_i lying over the maximal ideal of Z_p, for every i",
+   "I nonempty",
+   "Istar a finset of I with e_i <= p - 2 for i not in Istar",
+   "phi : PiTensorProduct Q_p K ≃ₗ[Q_p] PiTensorProduct Q_p K with phi '' tlsmLattice = tlsmLattice",
+   "lambda real; t with prod_i ||t_i|| = p^(-lambda)",
+   "z_i with ||z_i|| = p^(b_i) for every i"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "the two inclusions, the two inequalities and the two lower bounds of d_I + a_I, as in the content",
+  "definitions_required": [],
+  "results_used": [
+   "IUT4.Prop1_2",
+   "IUT4.Prop1_1",
+   "IUT4.Prop1_3"
+  ],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIV.LocalFields.ppv_prop1_4_iii",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketPrincipalVolume",
+  "covers": "Page 13, Proposition 1.4 (iii), every display and sentence: the inclusions, the two inequalities and \"Moreover, d_I + a_I ≥ |I| if p > 2; d_I + a_I ≥ 2 · |I| if p = 2\"; proof on page 14.",
+  "not_covered": "the identification of padicPacketMuLog with the log-volume of [AbsTopIII], Proposition 5.7; the injectivity of the tensor product over Z_p of the log_p(R_i^x) into the packet (the lattice is taken as its image); lambda in (1/e_{i†}) Z is a special case of the real lambda used here; the specialization, for a two-element I, to the binary theorems",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [
+   "mu^log is the library's Haar model padicPacketMuLog, not the log-volume of [AbsTopIII], Proposition 5.7.",
+   "ord is read through the spectral norm; the K_i are abstract finite extensions of Q_p, not subfields of a fixed algebraic closure."
+  ],
+  "cor3_12_dependency": "independent",
+  "scope": "any finite index type I; packet = PiTensorProduct Q_p K; R_I = tdManyIntegers, (R_I)^~ = packetNormalizationSet (elements integral over Z_p); log_p(R_I^x) = tlsmLattice; p^lambda (R_I)^~ = tlsmShift t with prod_i ||t_i|| = p^(-lambda) (spectral norms), or u (R_I)^~ for u of order lambda in every field component (psuitHasOrder); mu^log = padicPacketMuLog (Haar measure in coordinates, normalized at (R_I)^~, divided by the dimension); d_i = tensorLogDiffOrder, e_i = ramificationIdx of P_i, a_i, b_i = Proposition1_2.a, b; d_I, a_I, b_I = tlsmDiffSum, tlsmASum, tlsmBSum"
+ },
+ "IUT4.Thm1_10.final.frag.lr_effective": {
+  "kind": "fragment",
+  "parent": "IUT4.Thm1_10.final",
+  "scope": "model_test",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 23, 29",
+   "pages_read": "none reread for this module; coefficients through IUT.Audit.ScholzeStix.LossBudget (IUT IV pages 23, 29 checked against renders there)"
+  },
+  "content": "Model test: with c_eff = c + 2lR/Q, for l > 0 and Q > 0 the pair -cQ/(2l) - R <= T <= A D - B Q/(2l) (A = (l+1)/4, B = l(l+1)/12) is satisfiable exactly when (B - c_eff) Q/(2l) <= A D; for any A, B the pair with (c, R) is the pair with (c_eff, 0).",
+  "explicit_hypotheses": [
+   "l > 0",
+   "Q > 0",
+   "c, R, D real"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "lossBudgetPair (A l) (B l) l Q D R c iff (B - c_eff) Q/(2l) <= A D.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossRel_iff",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudgetRelative",
+  "covers": "Model of the last step of Theorem 1.10 (page 23, the comparison with |log(q)| = log(q-frak)/(2l); page 29, q coefficient (l+1)/24 = B/(2l)), with an additive comparison loss R measured relative to Q.",
+  "not_covered": "Every object of the papers: c, R, T, Q and D are free real numbers; no operation of the papers (transport, normalization, hull, union over an orbit, procession average, sum over places) is shown to supply c or R; no relation between l, Q and the height.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossRelEff",
+   "IUT.Audit.ScholzeStix.lossRel_lower_iff",
+   "IUT.Audit.ScholzeStix.lossRelPair_iff_eff"
+  ]
+ },
+ "IUT4.Thm1_10.final.frag.lr_bound": {
+  "kind": "fragment",
+  "parent": "IUT4.Thm1_10.final",
+  "scope": "model_test",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 23, 29",
+   "pages_read": "none reread for this module; coefficients through IUT.Audit.ScholzeStix.LossBudget (IUT IV pages 23, 29 checked against renders there)"
+  },
+  "content": "Model test: for l > 0, Q > 0 and c_eff < B the pair is satisfiable exactly when Q/6 <= B/(B - c_eff) D; for eps > 0, D >= 0 and c_eff <= B eps/(1 + eps) it gives Q/6 <= (1 + eps) D.",
+  "explicit_hypotheses": [
+   "l > 0",
+   "Q > 0",
+   "c_eff < B (first statement)",
+   "eps > 0, D >= 0, c_eff <= B eps/(1+eps) (second)"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "pair iff Q/6 <= B/(B - c_eff) D; and Q/6 <= (1 + eps) D.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossRel_iff_bound",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudgetRelative",
+  "covers": "Model of the last step of Theorem 1.10 (page 23, the comparison with |log(q)| = log(q-frak)/(2l); page 29, q coefficient (l+1)/24 = B/(2l)), with an additive comparison loss R measured relative to Q.",
+  "not_covered": "Every object of the papers: c, R, T, Q and D are free real numbers; no operation of the papers (transport, normalization, hull, union over an orbit, procession average, sum over places) is shown to supply c or R; no relation between l, Q and the height.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossRel_bound_eps"
+  ]
+ },
+ "IUT4.Thm1_10.final.frag.lr_family": {
+  "kind": "fragment",
+  "parent": "IUT4.Thm1_10.final",
+  "scope": "model_test",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 23, 29",
+   "pages_read": "none reread for this module; coefficients through IUT.Audit.ScholzeStix.LossBudget (IUT IV pages 23, 29 checked against renders there)"
+  },
+  "content": "Model test along real l -> infinity: c_eff/B = c/B + 24 (R/(lQ)) (l/(l+1)); if c/B -> rho, R/(lQ) -> eta, Q > 0 eventually and rho + 24 eta < 1, then eventually c_eff < B, B/(B - c_eff) -> 1/(1 - rho - 24 eta), and for every kappa > 1/(1 - rho - 24 eta), eventually D >= 0 and the pair give Q/6 <= kappa D.",
+  "explicit_hypotheses": [
+   "c(l)/B(l) -> rho",
+   "R(l)/(l Q(l)) -> eta",
+   "eventually Q(l) > 0",
+   "rho + 24 eta < 1",
+   "kappa > 1/(1 - rho - 24 eta)",
+   "eventually D(l) >= 0 and the pair"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "eventually Q(l)/6 <= kappa D(l).",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossRel_family_bound",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudgetRelative",
+  "covers": "Model of the last step of Theorem 1.10 (page 23, the comparison with |log(q)| = log(q-frak)/(2l); page 29, q coefficient (l+1)/24 = B/(2l)), with an additive comparison loss R measured relative to Q.",
+  "not_covered": "Every object of the papers: c, R, T, Q and D are free real numbers; no operation of the papers (transport, normalization, hull, union over an orbit, procession average, sum over places) is shown to supply c or R; no relation between l, Q and the height.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossRel_eff_div_B",
+   "IUT.Audit.ScholzeStix.lossRel_tendsto_ratio",
+   "IUT.Audit.ScholzeStix.lossRel_eventually_lt",
+   "IUT.Audit.ScholzeStix.lossRel_tendsto_coeff"
+  ]
+ },
+ "IUT4.Thm1_10.final.frag.lr_constant": {
+  "kind": "fragment",
+  "parent": "IUT4.Thm1_10.final",
+  "scope": "model_test",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 23, 29",
+   "pages_read": "none reread for this module; coefficients through IUT.Audit.ScholzeStix.LossBudget (IUT IV pages 23, 29 checked against renders there)"
+  },
+  "content": "Model test: for l > 0, Q > 0, q = Q/(2l), D_IV = (1 + 12 d/l) D + 10 E, the pair at c = (l+1)/l with upper coefficient B and additive loss R (equivalently c = 1 with upper coefficient B - 1/l) holds exactly when -(1 + 2lR/Q) <= C_Theta; for R <= 0 it gives the hypothesis -1 <= C_Theta of final_inequality.",
+  "explicit_hypotheses": [
+   "l > 0",
+   "Q > 0",
+   "R <= 0 (last statement)"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "pair iff -(1 + 2lR/Q) <= constant l d D E Q (Q/(2l)).",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.Audit.ScholzeStix.lossRel_iff_constant",
+  "lean_module": "IUT.Audit.ScholzeStix.LossBudgetRelative",
+  "covers": "Model of the last step of Theorem 1.10 (page 23, the comparison with |log(q)| = log(q-frak)/(2l); page 29, q coefficient (l+1)/24 = B/(2l)), with an additive comparison loss R measured relative to Q. Page 23: the hypothesis C_Theta >= -1 of the final inequality.",
+  "not_covered": "Every object of the papers: c, R, T, Q and D are free real numbers; no operation of the papers (transport, normalization, hull, union over an orbit, procession average, sum over places) is shown to supply c or R; no relation between l, Q and the height. For R > 0 the condition is weaker than C_Theta >= -1 and does not feed final_inequality.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "lemmas": [
+   "IUT.Audit.ScholzeStix.lossRel_one_iff_constant",
+   "IUT.Audit.ScholzeStix.lossRel_constant_of_nonpos"
+  ]
+ },
+ "IUT4.Prop1_4.frag.admArIdeal_logVolume": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13",
+   "pages_read": "rendered and checked: IUT IV page 13; IUT III page 115"
+  },
+  "content": "On Q_p with the Borel structure and the Haar measure normalized by mu(Z_p) = 1, the fractional ideal p^k Z_p (built as padicPosFiniteSmul of padicUnitBallPF) has log-volume (logarithm of the measure) -k log p, and this agrees with padicPFMuLog normalized at Z_p.",
+  "explicit_hypotheses": [
+   "p a prime",
+   "k an integer",
+   "the Borel structure on Q_p"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "logVolume (addHaarMeasure (padicVolZp p)) (p^k Z_p) = -(k log p), and equals padicPFMuLog p mu Z_p (p^k Z_p).",
+  "definitions_required": [],
+  "results_used": [
+   "IUT4.Prop1_4.frag.padic_base"
+  ],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIII.Corollary312.admArIdeal_logVolume",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesArithmetic",
+  "covers": "Page 13, Proposition 1.4 (i): mu^log(R) = 0, mu^log(p R) = -log p, in dimension one; page 115, the integral structure has log-volume zero.",
+  "not_covered": "Dimension one only.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test"
  }
 }

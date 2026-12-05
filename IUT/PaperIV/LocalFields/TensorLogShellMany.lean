@@ -34,7 +34,9 @@ any number of factors (`tdMany_order_mul_mem_integers`) and Proposition 1.2 (i) 
 Not covered here: identity (A) of page 14 and the index of a tensor product of `n` lattices,
 hence the first inequality of Proposition 1.4 (iii) for `n` factors (these three are proved in
 `IUT.PaperIV.LocalFields.TensorAdditivityMany`: `tam_muLog_logLattice`, `tam_relIndex`,
-`tam_prop1_4_iii_first`); Proposition 1.4 (ii); the
+`tam_prop1_4_iii_first`); the second inequality of Proposition 1.4 (iii) for `n` factors (proved
+in `IUT.PaperIV.LocalFields.PacketPrincipalVolume`, `ppv_prop1_4_iii_second`);
+Proposition 1.4 (ii); the
 injectivity of `⊗_{ℤ_p} log_p(R_i^×)` into the packet (the lattice is taken as its image); and the
 identification of these statements, for a two-element `I`, with the binary `tensorLog_…`
 theorems.

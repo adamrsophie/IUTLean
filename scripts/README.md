@@ -159,8 +159,16 @@ and `data/lean_declarations.json`, the declarations to export and writes
 to `data/ledger/types.jsonl`; `gen_ledger.py` then renders `docs/ASSUMPTIONS_LEDGER.md` from
 these and from the hand-written `data/ledger/entries.json`. `gen_ledger.py --check` writes
 nothing and exits nonzero if `names.txt` or the document differ from what would be generated,
-or if an entry is missing, names a declaration that the selection no longer picks, or does not
-classify exactly the propositional hypotheses of the exported type.
+or if an entry is missing, names a declaration that the selection no longer picks, does not
+classify exactly the propositional hypotheses of the exported type, records no digest, or
+records a digest that differs from the export (the whole type, a classified hypothesis, a named
+proposition or a project structure the type unfolds through; the message names it).
+`gen_ledger.py digests [NAME ...]` prints the digests of the current export and writes
+nothing; `gen_ledger.py acknowledge NAME ...` records them in the entries of the named
+declarations only, after a person has reread those entries against the changed type. No
+command records a digest for a declaration that is not named on its command line.
+`Controls/ledger_guard_test.py` changes copies of the export in memory (a hypothesis type, the
+body of a named proposition, an added binder) and checks that `--check` would fail for each.
 
 ## Controls of the trust boundary (`Controls/`)
 
