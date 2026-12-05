@@ -57,6 +57,11 @@ comparison of the q-pilot region with the hull of the union of the possible imag
    dropped, or identified with the diagonal label. This file takes families indexed by
    `NonzeroLabel l` only: a family indexed by `|𝔽_l|` must first be turned into one indexed by
    `𝔽_l^⋇`, and no rule for doing so is assumed or provided here.
+   In the nested finite product-region calculation of `ProcessionNormalization.lean`,
+   evaluating the zero capsule equals the positive-capsule average exactly when the
+   positive-slot prefix sums cancel. Appending the zero capsule changes the average unless
+   that equality already holds. This does not identify the regions with those attached to
+   the diagonal label.
 
 ## What is still omitted
 

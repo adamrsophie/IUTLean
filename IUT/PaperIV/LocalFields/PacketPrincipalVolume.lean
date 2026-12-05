@@ -65,8 +65,8 @@ to the former for a two-element index type is not proved (the identification of
 
 * `μ^log` is the library's model `padicPacketMuLog`: the logarithm of a ratio of Haar measures
   in coordinates, normalized at `(R_I)^∼` and divided by the dimension, which satisfies the
-  normalization of page 13 (i) (`tlsm_prop1_4_i`). It is not the log-volume of [AbsTopIII],
-  Proposition 5.7, which is not formalized.
+  normalization of page 13 (i) (`tlsm_prop1_4_i`). The one-field comparison is proved
+  in `CompactOpenContent.lean`. The corresponding identification on packets is open.
 * The `K_i` are abstract finite extensions of `ℚ_p`, not subfields of `ℚ̄_p`; `ord` is read
   through the spectral norm; `𝔡_i`, `e_i` are taken at a prime `P_i` of `R_i` over `p` (a
   parameter); `R_I`, `(R_I)^∼`, `log_p(R_I^×)` are `tdManyIntegers`, `packetNormalizationSet`,
@@ -79,7 +79,8 @@ to the former for a two-element index type is not proved (the identification of
 
 ## Not proved
 
-* The identification of `padicPacketMuLog` with the log-volume of [AbsTopIII], Proposition 5.7.
+* The identification of `padicPacketMuLog` with the extension of [AbsTopIII], Proposition
+  5.7 (i)(a), to general compact open packet regions as in IUT IV, Proposition 1.4 (i).
 * The specialization of the `PiTensorProduct` statements to the binary `TensorProduct` ones.
 * The shift `μ^log(u · A) = μ^log(A) + μ^log(u · (R_W)^∼)` for every region `A` of positive
   finite measure (only `A = (R_W)^∼` is treated).

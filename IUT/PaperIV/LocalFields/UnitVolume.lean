@@ -73,10 +73,12 @@ the quotient group and no result of [AbsTopIII] is used.
 
 ## Not proved
 
-* The log-volume of [AbsTopIII] Proposition 5.7 itself, the quotient `R^{×μ}` with its induced
-  log-volume, and the compatibility of log-volumes with `log_p` cited on page 14: the statement
-  is proved for the Haar measure of `L` restricted to `R^×` and `log_p(R^×)`, which is the model of
-  `μ^log` used in `VolumeBridge.lean`.
+* The quotient `R^{×μ}` with its induced log-volume and the compatibility with `log_p`
+  cited on page 14 ([AbsTopIII], Proposition 5.7 (i)(c)). The statement here still
+  uses Haar measure of `L` restricted to `R^×` and `log_p(R^×)`. The one-field
+  comparison from the additive compact open content laws of (i)(a) is in
+  `CompactOpenContent.lean` (`haarContent_log_eq_padicMuLog`). It does not
+  identify the quotient volume.
 * Tensor packets: (ii) concerns one field `k_i`; the sums over `i ∈ I` used on page 14 for (iii)
   are not formalized here. For two factors, (iv), the second inequality of (iii) and the first
   inequality of (iii) when every `e_i ≤ p − 2` are proved in `TensorLogShell.lean`, without the

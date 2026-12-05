@@ -9,15 +9,17 @@ pages 13 and 14; the displays formalized here were checked against the renders.
 
 This file is not a formalization of Proposition 1.4. For one finite extension of `ℚ_p`, (ii) is
 proved with the normalized Haar log-volume in `IUT/PaperIV/LocalFields/UnitVolume.lean`, and (i)
-for tensor packets in `IUT/PaperIV/LocalFields/Packets.lean`; their identification with the
-log-volume of [AbsTopIII] is not formalized. For two factors, (iv) and the second inequality of
+for tensor packets in `IUT/PaperIV/LocalFields/Packets.lean`. The one-field comparison
+from the compact open content laws of [AbsTopIII], Proposition 5.7 (i)(a), is in
+`CompactOpenContent.lean`. Neither the quotient volume nor compatibility with the
+logarithm in (i)(c) is checked there. For two factors, (iv) and the second inequality of
 (iii) are proved with the normalized Haar log-volume in
 `IUT/PaperIV/LocalFields/TensorLogShell.lean`, and the first inequality of (iii), with the
 additivity of page 14, in `IUT/PaperIV/LocalFields/TensorAdditivity.lean`. For any finite
 number of factors, all clauses of (iii) are proved in the same model in
-`IUT/PaperIV/LocalFields/PacketPrincipalVolume.lean` (`ppv_prop1_4_iii`). The log-volume `μ^log` of
-[AbsTopIII], Proposition 5.7, on compact open subsets of `p`-adic fields and their tensor
-products, is not formalized. Its properties used in the proof enter here as real-number hypotheses:
+`IUT/PaperIV/LocalFields/PacketPrincipalVolume.lean` (`ppv_prop1_4_iii`). The packet identification with
+the extension of [AbsTopIII], Proposition 5.7, is not formalized. The properties of
+`μ^log` used in the proof enter here as real-number hypotheses:
 
 * `μ^log(p^k·M) = μ^log(M) - k·log(p)` (normalization of (i));
 * `μ^log(log_p(R_I^×)) = ∑_{i ∈ I} μ^log(log_p(R_i^×)) + μ^log(R_I)` (the paper's display);

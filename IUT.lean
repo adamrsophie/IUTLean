@@ -50,8 +50,11 @@ import IUT.PaperII.IsmWildLevel
 import IUT.PaperII.Labels
 import IUT.PaperIII.Corollary312.AdmissiblePlaces
 import IUT.PaperIII.Corollary312.AdmissiblePlacesArithmetic
+import IUT.PaperIII.Corollary312.AdmissiblePlacesIdealDegree
 import IUT.PaperIII.Corollary312.AdmissiblePlacesNumberField
 import IUT.PaperIII.Corollary312.Comparison
+import IUT.PaperIII.Corollary312.Ind1Equivariance
+import IUT.PaperIII.Corollary312.Ind2TensorTransport
 import IUT.PaperIII.Corollary312.Indeterminacy
 import IUT.PaperIII.Corollary312.IsmOrbitHull
 import IUT.PaperIII.Corollary312.IsmScalarOrbit
@@ -59,6 +62,7 @@ import IUT.PaperIII.Corollary312.LabelAverage
 import IUT.PaperIII.Corollary312.Numerical
 import IUT.PaperIII.Corollary312.PacketHull
 import IUT.PaperIII.Corollary312.Places
+import IUT.PaperIII.Corollary312.ProcessionNormalization
 import IUT.PaperIII.Corollary312.ScalarOrbitHull
 import IUT.PaperIII.Corollary312.UpperSemiCompatibility
 import IUT.PaperIII.Corollary312.WeightedPacket
@@ -73,6 +77,7 @@ import IUT.PaperIV.DegreePullback
 import IUT.PaperIV.FreyReduction
 import IUT.PaperIV.LegendreFrey
 import IUT.PaperIV.LocalFields.Bridge
+import IUT.PaperIV.LocalFields.CompactOpenContent
 import IUT.PaperIV.LocalFields.Different
 import IUT.PaperIV.LocalFields.DifferentBound
 import IUT.PaperIV.LocalFields.LocalDiscriminant

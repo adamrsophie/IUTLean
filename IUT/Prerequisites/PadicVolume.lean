@@ -79,8 +79,12 @@ Pages checked against rendered images: the same.
   values `μ^log(R_i) = 0` and `μ^log(p · R_i) = −log p`, "dividing by the degree". With `μ` a Haar
   measure on `k_i` and `d = [k_i : ℚ_p]`, the function `log (μ A / μ R_i) / d` has both values
   (`padicMuLog_unitBall`, `padicMuLog_p_smul_unitBall`); that it is the only function of the
-  form `α log μ + β` with them is elementary and not formalized. The paper's `μ^log` is the log-volume of [AbsTopIII], Proposition
-  5.7, which is not read here; that it is of this form is an interpretation, not a quotation.
+  form `α log μ + β` with them is elementary and not formalized here. The two
+  values alone do not establish the source comparison. The page of [AbsTopIII],
+  Proposition 5.7 (i)(a), is read for `IUT.PaperIV.LocalFields.CompactOpenContent`,
+  not for this file. Its compact open content laws give the one-field comparison
+  on nonempty compact opens after division by the degree, with content zero on
+  the empty set (`haarContent_log_eq_padicMuLog`).
 * *The ring of integers.* As in `Logarithm.lean`, `R_i` is modeled by the closed unit ball of a
   norm extending the `p`-adic norm, `p ^ λ · R_i` by the closed ball of radius `p ^ (−λ)`, and the
   ramification index by a positive integer `e` with `‖x‖ ^ e ≤ 1 / p` on the open unit disc

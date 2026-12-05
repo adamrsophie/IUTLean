@@ -16976,7 +16976,9 @@
    "IUT3.Rem3_1_1.frag.wpkt_weight",
    "IUT3.Rem3_1_1.frag.wpkt_weight_dim_sum",
    "IUT3.Rem3_1_1.frag.wpc_product_weights",
-   "IUT3.Rem3_1_1.frag.admNFWeights"
+   "IUT3.Rem3_1_1.frag.admNFWeights",
+   "IUT3.Rem3_1_1.frag.nfIdeal_sum_ramification_inertia",
+   "IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum"
   ],
   "has_proof_marker": false,
   "id": "IUT3.Rem3_1_1",
@@ -19975,7 +19977,8 @@
    "IUT4.Prop1_4.frag.ppv_muLog_hasOrder",
    "IUT4.Prop1_4.frag.ppv_iii_second",
    "IUT4.Prop1_4.frag.ppv_iii",
-   "IUT4.Prop1_4.frag.admArIdeal_logVolume"
+   "IUT4.Prop1_4.frag.admArIdeal_logVolume",
+   "IUT4.Prop1_4.frag.haar_content"
   ],
   "has_proof_marker": true,
   "id": "IUT4.Prop1_4",
@@ -19984,7 +19987,7 @@
   "lean_declaration": null,
   "number": "1.4",
   "obligations": [
-   "The log-volume of [AbsTopIII], Proposition 5.7, is not read; mu^log is modeled as log(mu(A)/mu(R))/d for a Haar measure mu (IUT4.Prop1_4.frag.muLog_def), an interpretation. With it the normalization (i) is proved for one finite extension of Q_p on its ring of integers (IUT4.Prop1_4.frag.vb_field_normalization) for tensor packets of two factors on (R_E)~ (IUT4.Prop1_4.frag.vb_packet_normalization), and for tensor packets over Q_p of any finite number of factors (IUT4.Prop1_4.frag.pk_packet_normalization). The value (ii) is proved for every finite extension of Q_p, with the order of R_i^mu of page 13 (IUT4.Prop1_4.frag.uv_ii, IUT4.Prop1_4.frag.uv_card_torsion); the compatibility of the log-volume with log_p of [AbsTopIII], Proposition 5.7 is replaced by a counting argument inside k_i (IUT4.Prop1_4.frag.uv_kernel_count). For two factors, the second inequality of (iii) is proved for every I* (IUT4.Prop1_4.frag.tls_iii_second), its first inequality when p > 2 and e_1, e_2 <= p - 2 (IUT4.Prop1_4.frag.tls_iii_first) and, through the additivity of page 14 over the two tensor factors (IUT4.Prop1_4.frag.tadd_additivity), for every I* with e_i <= p - 2 for i not in I*, as printed (IUT4.Prop1_4.frag.tadd_iii_first), its last sentence (IUT4.Prop1_4.frag.tls_dI_aI), and (iv) (IUT4.Prop1_4.frag.tls_iv). For any finite number of factors, (i) (IUT4.Prop1_4.frag.tlsm_i), (iv) (IUT4.Prop1_4.frag.tlsm_iv), the additivity of page 14 (IUT4.Prop1_4.frag.tam_A_logLattice) and the first inequality of (iii) for every I* as printed (IUT4.Prop1_4.frag.tam_iii_first) are proved. For any finite nonempty number of factors, the second inequality of (iii) is proved for every I* as printed (IUT4.Prop1_4.frag.ppv_iii_second), through the value mu^log(u (R_I)~) = -lambda log(p) for every u of order lambda in every field component (IUT4.Prop1_4.frag.ppv_muLog_hasOrder, transported from the product of fields), and all clauses of (iii), its inclusions included, are proved together (IUT4.Prop1_4.frag.ppv_iii). The packet log-lattice is identified with its abstract integral tensor (IUT4.Prop1_2.frag.log_lattice_identification). The identification of the statements on PiTensorProduct over a two-element index type with the binary ones remains open.",
+   "On one finite extension, the compact open content of [AbsTopIII], Proposition 5.7 (i)(a), gives the normalized Haar log-volume after division by the field degree (IUT4.Prop1_4.frag.haar_content). The packet source identification remains open. In the Haar model the normalization (i) is proved for one finite extension of Q_p on its ring of integers (IUT4.Prop1_4.frag.vb_field_normalization) for tensor packets of two factors on (R_E)~ (IUT4.Prop1_4.frag.vb_packet_normalization), and for tensor packets over Q_p of any finite number of factors (IUT4.Prop1_4.frag.pk_packet_normalization). The value (ii) is proved for every finite extension of Q_p, with the order of R_i^mu of page 13 (IUT4.Prop1_4.frag.uv_ii, IUT4.Prop1_4.frag.uv_card_torsion); the compatibility of the log-volume with log_p of [AbsTopIII], Proposition 5.7 is replaced by a counting argument inside k_i (IUT4.Prop1_4.frag.uv_kernel_count). For two factors, the second inequality of (iii) is proved for every I* (IUT4.Prop1_4.frag.tls_iii_second), its first inequality when p > 2 and e_1, e_2 <= p - 2 (IUT4.Prop1_4.frag.tls_iii_first) and, through the additivity of page 14 over the two tensor factors (IUT4.Prop1_4.frag.tadd_additivity), for every I* with e_i <= p - 2 for i not in I*, as printed (IUT4.Prop1_4.frag.tadd_iii_first), its last sentence (IUT4.Prop1_4.frag.tls_dI_aI), and (iv) (IUT4.Prop1_4.frag.tls_iv). For any finite number of factors, (i) (IUT4.Prop1_4.frag.tlsm_i), (iv) (IUT4.Prop1_4.frag.tlsm_iv), the additivity of page 14 (IUT4.Prop1_4.frag.tam_A_logLattice) and the first inequality of (iii) for every I* as printed (IUT4.Prop1_4.frag.tam_iii_first) are proved. For any finite nonempty number of factors, the second inequality of (iii) is proved for every I* as printed (IUT4.Prop1_4.frag.ppv_iii_second), through the value mu^log(u (R_I)~) = -lambda log(p) for every u of order lambda in every field component (IUT4.Prop1_4.frag.ppv_muLog_hasOrder, transported from the product of fields), and all clauses of (iii), its inclusions included, are proved together (IUT4.Prop1_4.frag.ppv_iii). The packet log-lattice is identified with its abstract integral tensor (IUT4.Prop1_2.frag.log_lattice_identification). The identification of the statements on PiTensorProduct over a two-element index type with the binary ones remains open.",
    "The arithmetic fragments check the proof starting from supplied volume bounds; the per-index inequality d_i + a_i >= 1 (2 for p = 2) is proved for actual finite extensions of Q_p (IUT4.Prop1_4.frag.bridge_d_add_a). For two factors the containments of (iii) and (iv) are established (IUT4.Prop1_4.frag.tls_iii_second, IUT4.Prop1_4.frag.tls_iv); for any finite number of factors the containment of (iv) is established (IUT4.Prop1_4.frag.tlsm_iv), and those of (iii) as well (IUT4.Prop1_4.frag.ppv_iii, through Proposition 1.2 (ii) for n factors)."
   ],
   "page_spans": [
@@ -32796,7 +32799,10 @@
    "IUT3.Prop3_9.i.frag.wpkt_logvol_def",
    "IUT3.Prop3_9.i.frag.wpkt_logvol_tests",
    "IUT3.Prop3_9.i.frag.wpkt_procession",
-   "IUT3.Prop3_9.i.frag.admNFRegion_log"
+   "IUT3.Prop3_9.i.frag.admNFRegion_log",
+   "IUT3.Prop3_9.i.frag.nfIdeal_log_absNorm_rat_prime",
+   "IUT3.Prop3_9.i.frag.pnorm_slot_shift",
+   "IUT3.Prop3_9.i.frag.pnorm_weighted_slot_shift"
   ],
   "id": "IUT3.Prop3_9.i",
   "implicit_hypotheses": [],
@@ -32844,7 +32850,8 @@
   ],
   "external_dependencies": [],
   "fragments": [
-   "IUT3.Prop3_9.ii.frag.wpkt_proc_average_layer"
+   "IUT3.Prop3_9.ii.frag.wpkt_proc_average_layer",
+   "IUT3.Prop3_9.ii.frag.pnorm_zero_capsule"
   ],
   "id": "IUT3.Prop3_9.ii",
   "implicit_hypotheses": [],
@@ -32905,7 +32912,10 @@
    "IUT3.Prop3_9.iii.frag.admArFamily_thetaLogVolume",
    "IUT3.Prop3_9.iii.frag.admNFFamily",
    "IUT3.Prop3_9.iii.frag.admNFFamily_theta",
-   "IUT3.Prop3_9.iii.frag.admNFDegree_le"
+   "IUT3.Prop3_9.iii.frag.admNFDegree_le",
+   "IUT3.Prop3_9.iii.frag.nfIdeal_log_absNorm",
+   "IUT3.Prop3_9.iii.frag.nfIdeal_admNFDegree",
+   "IUT3.Prop3_9.iii.frag.nfIdeal_admNFFamily_theta"
   ],
   "id": "IUT3.Prop3_9.iii",
   "implicit_hypotheses": [],
@@ -41064,6 +41074,83 @@
   "statement_status": "STATEMENT_FORMALIZED"
  },
  {
+  "conclusion": "For each represented rational prime the sum of local dimensions equals [K : Q].",
+  "content": "Verification of the single-label weight denominator in the finite-place family.",
+  "covers": "Full fibers justify the common denominator in the single-label identity-tower model associated with Remark 3.1.1 (ii).",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A finite index type embeds into the nonzero primes of the integers of a number field K, with supplied finite extensions of Q_p and compatible Z_p-algebra structures.",
+   "At every index the rational prime, residue degree, and local dimension match the prime of the global field.",
+   "The embedding contains every place of K over each represented rational prime."
+  ],
+  "id": "IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.nfIdeal_admNFLocalDegreeSum",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesIdealDegree",
+  "not_covered": "No construction of fields, general tower or labeled packets.",
+  "obligations": [
+   "`nfIdealLocalMatch` is assumed for the supplied fields. Its realization on actual finite-place completions is not checked in Lean."
+  ],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Rem3_1_1",
+  "pdf_page": 94,
+  "pdf_page_end": 94,
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 94"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The sum of the ramification index times the inertia degree over the fiber of (p) is [K : Q].",
+  "content": "Fundamental degree identity for all primes over a rational prime.",
+  "covers": "Arithmetic input to the denominator of the single-label identity-tower normalization associated with Remark 3.1.1 (ii).",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "K is a number field.",
+   "p is a rational prime."
+  ],
+  "id": "IUT3.Rem3_1_1.frag.nfIdeal_sum_ramification_inertia",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.nfIdeal_sum_ramification_inertia",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesIdealDegree",
+  "not_covered": "No identification with the degree of a completion and no construction of tensor packets.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Rem3_1_1",
+  "pdf_page": 94,
+  "pdf_page_end": 94,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 94"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
   "ambiguities": [
    "Which log-volume on a summand the weights of page 94 multiply (raw or divided by the degree) is not stated on the page; see WeightedPacket."
   ],
@@ -41342,6 +41429,14 @@
    "inherits the hypotheses of IUT3.Thm3_11"
   ],
   "external_dependencies": [],
+  "fragments": [
+   "IUT3.Thm3_11.i.Ind1.frag.packet_lattice",
+   "IUT3.Thm3_11.i.Ind1.frag.packet_hull",
+   "IUT3.Thm3_11.i.Ind1.frag.tensor_container",
+   "IUT3.Thm3_11.i.Ind1.frag.swap_hull",
+   "IUT3.Thm3_11.i.Ind1.frag.swap_container",
+   "IUT3.Thm3_11.i.Ind1.frag.swap_log_volume"
+  ],
   "id": "IUT3.Thm3_11.i.Ind1",
   "implicit_hypotheses": [],
   "kind": "Theorem",
@@ -41389,7 +41484,12 @@
    "IUT3.Thm3_11.i.Ind2.frag.ism_scalar_action_by_units",
    "IUT3.Thm3_11.i.Ind2.frag.ism_scalar_orbit_hull",
    "IUT3.Thm3_11.i.Ind2.frag.ism_scalar_orbit_volume",
-   "IUT3.Thm3_11.i.Ind2.frag.ism_scalar_orbit_conjugation"
+   "IUT3.Thm3_11.i.Ind2.frag.ism_scalar_orbit_conjugation",
+   "IUT3.Thm3_11.i.Ind2.frag.tensor_pure_action",
+   "IUT3.Thm3_11.i.Ind2.frag.tensor_block_scalar",
+   "IUT3.Thm3_11.i.Ind2.frag.tensor_split_scalar",
+   "IUT3.Thm3_11.i.Ind2.frag.tensor_orbit_hull",
+   "IUT3.Thm3_11.i.Ind2.frag.tensor_split_sign"
   ],
   "id": "IUT3.Thm3_11.i.Ind2",
   "implicit_hypotheses": [],
@@ -48808,6 +48908,55 @@
    "pages_read": "rendered pages 13 to 14",
    "paper": "Inter-universal Teichmuller Theory IV",
    "pdf_pages": "pages 13 to 14"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "c(A) is positive, its logarithm is the logarithm of the Haar ratio, and its logarithm divided by [L:Q_p] is padicMuLog at A.",
+  "content": "On one finite extension L of Q_p, the logarithm of local compact open content normalized to give the ring of integers volume one, divided by the field degree, is padicMuLog normalized at that ring.",
+  "covers": "One-field comparison underlying the degree division in Proposition 1.4 (i), page 13, using the defining compact open content laws of [AbsTopIII], Proposition 5.7 (i)(a), page 137. Real content includes zero at the empty set, and logarithms are taken only on nonempty sets.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p prime and L a finite extension of Q_p with compatible Z_p-algebra structure",
+   "the spectral norm, the Borel measurable structure, and an additive Haar measure on L",
+   "c a real function on compact opens, finitely additive on disjoint unions, invariant under additive translation, and equal to one on the ring of integers",
+   "A a nonempty compact open subset of L"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Prop1_4.frag.haar_content",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIV.LocalFields.haarContent_log_eq_padicMuLog",
+  "lean_module": "IUT.PaperIV.LocalFields.CompactOpenContent",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.haarContent_coset_partition",
+   "IUT.PaperIV.LocalFields.haarContent_haar_laws",
+   "IUT.PaperIV.LocalFields.haarContent_eq_haar"
+  ],
+  "not_covered": "The packet log-volume, the logarithm compatibility of [AbsTopIII], Proposition 5.7 (i)(c), the torsion quotient, and reconstruction.",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    13,
+    13
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 13,
+  "pdf_page_end": 13,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "renders of pages 9, 13 and 14",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13"
   },
   "statement_status": "STATEMENT_FORMALIZED"
  },
@@ -58746,6 +58895,42 @@
   "statement_status": "STATEMENT_FORMALIZED"
  },
  {
+  "conclusion": "The real logarithm of the absolute norm of the principal fractional ideal (p) in Q is +log p.",
+  "content": "Rational principal ideal sign check.",
+  "covers": "The positive-sign ideal norm used when comparing with the negative shift in the local volume model.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "p is a rational prime."
+  ],
+  "id": "IUT3.Prop3_9.i.frag.nfIdeal_log_absNorm_rat_prime",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.nfIdeal_log_absNorm_rat_prime",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesIdealDegree",
+  "not_covered": "The log-volume on the packets and the archimedean places.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    115,
+    115
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.i",
+  "pdf_page": 115,
+  "pdf_page_end": 115,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 115"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
   "ambiguities": [],
   "conclusion": "padicMuLog p mu Lambda (c . A) = padicMuLog p mu Lambda A + log|c|.",
   "content": "On one direct summand (a finite-dimensional normed Q_p-vector space of dimension d > 0), the normalized log-volume normalized at a set Lambda of positive finite measure satisfies mu^log(c . A) = mu^log(A) + log|c| for nonzero c in Q_p and A of positive finite measure; with c = p, multiplication by p adds -log p, and mu^log(Lambda) = 0.",
@@ -58840,6 +59025,94 @@
    "pages_read": "rendered and checked: IUT III pages 93, 94, 95, 96, 115, 116",
    "paper": "Inter-universal Teichmuller Theory III",
    "pdf_pages": "pages 115 and 116"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The other slots' total degrees cancel from the normalized shift.",
+  "content": "On a finite tuple sum divided by the product of the positive total slot degrees, adding one slot's determinant log to each tuple with multiplicity the product of the other local degrees shifts the result by the sum of that slot's determinant logs divided by its total degree.",
+  "covers": "Finite-sum test related to the normalized weights on page 94 and the packet-normalization on page 115.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A finite decidable slot type with a selected slot and one finite place type per slot",
+   "Natural-number degrees with positive total degree in each slot",
+   "Raw summand log-volumes and local determinant logs supplied as real data"
+  ],
+  "id": "IUT3.Prop3_9.i.frag.pnorm_slot_shift",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.pNorm_packetLog_slotShift",
+  "lean_module": "IUT.PaperIII.Corollary312.ProcessionNormalization",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.pNorm_blockLogDet",
+   "IUT.PaperIII.Corollary312.pNorm_packetLog_eq_haarSum"
+  ],
+  "not_covered": "Haar change of variables on the actual packet under arbitrary slot multipliers, the paper's regions, and the global arithmetic degree normalization.",
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ],
+   [
+    3,
+    115,
+    115
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.i",
+  "pdf_page": 94,
+  "pdf_page_end": 115,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "94, 115 (rendered)",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 94, 115"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The weighted shift is the sum over v of ell(v)/e(v), divided by the sum of f(v).",
+  "content": "For a common finite place set and two positive degree functions e and f, apply the page 94 tuple weights to the finite-sum single-slot shifts with local dimensions e(v)f(v).",
+  "covers": "Finite-sum test of the effect of the tuple weights of Remark 3.1.1 (ii) on the modeled slot shift.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A finite decidable slot type with a selected slot, and a finite nonempty common place type",
+   "Positive natural-number degree functions e and f",
+   "Local determinant logs supplied as real data"
+  ],
+  "id": "IUT3.Prop3_9.i.frag.pnorm_weighted_slot_shift",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.pNorm_weightedSlotShift",
+  "lean_module": "IUT.PaperIII.Corollary312.ProcessionNormalization",
+  "not_covered": "Identification of the modeled shifts with the log-volume shifts on the paper's objects.",
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ],
+   [
+    3,
+    115,
+    115
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.i",
+  "pdf_page": 94,
+  "pdf_page_end": 115,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "94, 115 (rendered)",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 94, 115"
   },
   "statement_status": "STATEMENT_FORMALIZED"
  },
@@ -59168,6 +59441,48 @@
    "pages_read": "rendered and checked: pages 93 to 97, 115 to 117, 127",
    "paper": "Inter-universal Teichmuller Theory III",
    "pdf_pages": "page 116"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The zero capsule's value is the zero slot marginal. The difference is the average of the positive-slot prefix sums. It is zero exactly when those prefix sums sum to zero.",
+  "content": "For the prefix capsules of one finite slot-scaled integral family, compare the zero capsule's normalized log-volume with the equal-weight average over the positive capsules.",
+  "covers": "Finite product-region test of the capsule average of Proposition 3.9 (ii) and the positive capsule labels discussed in Remark 3.9.3.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A finite place type and natural local degrees with positive total degree for each slot",
+   "Real local determinant logs shared across every capsule containing their slot",
+   "A positive number J of nonzero capsules"
+  ],
+  "id": "IUT3.Prop3_9.ii.frag.pnorm_zero_capsule",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.pNorm_labelZero_comparison",
+  "lean_module": "IUT.PaperIII.Corollary312.ProcessionNormalization",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.pNorm_capsuleLog_eq_prefix",
+   "IUT.PaperIII.Corollary312.pNorm_avg_withZero",
+   "IUT.PaperIII.Corollary312.pNorm_example"
+  ],
+  "not_covered": "Identification of the model's zero capsule with the paper's diagonal label or of the model regions with the regions of the paper.",
+  "page_spans": [
+   [
+    3,
+    116,
+    117
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.ii",
+  "pdf_page": 116,
+  "pdf_page_end": 117,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "102, 115 to 117, 119 to 121, 153, 173, 174, 181, 183 (rendered)",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 116 to 117"
   },
   "statement_status": "STATEMENT_FORMALIZED"
  },
@@ -59713,6 +60028,136 @@
   "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
   "source": {
    "pages_read": "rendered and checked: pages 94 to 97, 116, 117; text: pages 115, 118 to 120",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 117"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The model degree evaluated at the integer exponents of I equals log N(I) / [K : Q].",
+  "content": "Normalized ideal degree computed in the finite-place family.",
+  "covers": "Finite-place arithmetic comparison associated with the normalization question in the global sum.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A finite index type embeds into the nonzero primes of the integers of a number field K, with supplied finite extensions of Q_p and compatible Z_p-algebra structures.",
+   "At every index the rational prime, residue degree, and local dimension match the prime of the global field.",
+   "I is a nonzero fractional ideal of the integers of the number field K.",
+   "The embedding contains every prime with nonzero fractional-ideal exponent."
+  ],
+  "id": "IUT3.Prop3_9.iii.frag.nfIdeal_admNFDegree",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.nfIdeal_admNFDegree",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesIdealDegree",
+  "not_covered": "No identification with the arithmetic line bundle or its archimedean contribution on page 117.",
+  "obligations": [
+   "`nfIdealLocalMatch` is assumed for the supplied fields. Its realization on actual finite-place completions is not checked in Lean."
+  ],
+  "page_spans": [
+   [
+    3,
+    117,
+    117
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.iii",
+  "pdf_page": 117,
+  "pdf_page_end": 117,
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 117"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The theta-side log-volume is -log N(I) / [K : Q], coerced to EReal.",
+  "content": "Global theta-side volume of the supplied family computed using the absolute ideal norm.",
+  "covers": "Weighted finite-place sum on powers of maximal ideals in the supplied family.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A finite index type embeds into the nonzero primes of the integers of a number field K, with supplied finite extensions of Q_p and compatible Z_p-algebra structures.",
+   "At every index the rational prime, residue degree, and local dimension match the prime of the global field.",
+   "The embedding contains every place of K over each represented rational prime.",
+   "I is a nonzero fractional ideal of the integers of the number field K.",
+   "The embedding contains every prime with nonzero fractional-ideal exponent.",
+   "An arbitrary integer q-side exponent at each represented place."
+  ],
+  "id": "IUT3.Prop3_9.iii.frag.nfIdeal_admNFFamily_theta",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.nfIdeal_admNFFamily_theta",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesIdealDegree",
+  "not_covered": "No identification with the arithmetic line bundle or its archimedean contribution on page 117. Does not identify the supplied regions with extensions of a global ideal on completions.",
+  "obligations": [
+   "`nfIdealLocalMatch` is assumed for the supplied fields. Its realization on actual finite-place completions is not checked in Lean."
+  ],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ],
+   [
+    3,
+    115,
+    115
+   ],
+   [
+    3,
+    117,
+    117
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.iii",
+  "pdf_page": 94,
+  "pdf_page_end": 117,
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 94, 115, 117"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "log N(I) equals the finite sum of the inertia degree times the integer ideal exponent times log p.",
+  "content": "Finite-place expansion of the logarithm of the absolute norm.",
+  "covers": "An algebraic finite-sum comparison for ideal norms in the setting motivated by the global sum.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "I is a nonzero fractional ideal of the integers of the number field K."
+  ],
+  "id": "IUT3.Prop3_9.iii.frag.nfIdeal_log_absNorm",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.nfIdeal_log_absNorm",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesIdealDegree",
+  "not_covered": "No identification with the arithmetic line bundle or its archimedean contribution on page 117.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    117,
+    117
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.iii",
+  "pdf_page": 117,
+  "pdf_page_end": 117,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
    "paper": "Inter-universal Teichmuller Theory III",
    "pdf_pages": "page 117"
   },
@@ -66307,6 +66752,238 @@
   "statement_status": "STATEMENT_FORMALIZED"
  },
  {
+  "conclusion": "The induced tensor isomorphism commutes with taking the hull through the supplied splittings.",
+  "content": "The hull computed through the target splitting equals the image of the hull computed through the source splitting.",
+  "covers": "Model test motivated by the description of (Ind1) on page 154, not a check of a printed step.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A prime p, families of Q_p-algebra fields, an index bijection and factor isomorphisms",
+   "Source and target Q_p-algebra splittings into finite products of finite extensions of Q_p with spectral norms and compatible Z_p-algebras",
+   "Any subset of the source packet"
+  ],
+  "id": "IUT3.Thm3_11.i.Ind1.frag.packet_hull",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind1PacketEquiv_hull",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind1Equivariance",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.ind1Split_hull_equiv"
+  ],
+  "not_covered": "No identification of the modeled maps or region with the procession-induced action or the container in IUT III.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    154,
+    154
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind1",
+  "pdf_page": 154,
+  "pdf_page_end": 154,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 97, 98, 99, 154",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 154"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The image of tlsmLattice is the target tlsmLattice.",
+  "content": "Reindexing the tensor factors and applying the field isomorphisms maps the tensor of local unit logarithms onto the target lattice.",
+  "covers": "Model test motivated by the description of (Ind1) on page 154, not a check of a printed step.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A prime p and two indexed families of finite extensions of Q_p with compatible Z_p-algebras",
+   "An index bijection and a Q_p-algebra isomorphism from each corresponding source factor to its target"
+  ],
+  "id": "IUT3.Thm3_11.i.Ind1.frag.packet_lattice",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind1PacketEquiv_lattice",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind1Equivariance",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.ind1PacketEquiv_tprod"
+  ],
+  "not_covered": "No identification of the modeled maps or region with the procession-induced action or the container in IUT III.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    154,
+    154
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind1",
+  "pdf_page": 154,
+  "pdf_page_end": 154,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 97, 98, 99, 154",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 154"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "Each member of the first subgroup maps the container onto itself.",
+  "content": "A product of two equal factors is stable for the split swap group.",
+  "covers": "Model test motivated by the description of (Ind1) on page 154, not a check of a printed step.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A prime p, any base region, the split swap group, and a vertical family with container B × B for a subset B of Q_p"
+  ],
+  "id": "IUT3.Thm3_11.i.Ind1.frag.swap_container",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind1Split_containerStable",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind1Equivariance",
+  "not_covered": "No identification of the modeled maps or region with the procession-induced action or the container in IUT III.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    154,
+    154
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind1",
+  "pdf_page": 154,
+  "pdf_page_end": 154,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 97, 98, 99, 154",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 154"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The hull of the orbit union is O × O, and the base hull is O × pO. For any first subgroup containing the swap the orbit hull contains O × O and strictly contains the base hull.",
+  "content": "The split two-field coordinate swap gives the larger hull O × O from the region O × pO, which is its own hull.",
+  "covers": "Model test motivated by the description of (Ind1) on page 154, not a check of a printed step.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A prime p and the split product of two copies of Q_p",
+   "The first subgroup generated by the coordinate transposition and the trivial second subgroup"
+  ],
+  "id": "IUT3.Thm3_11.i.Ind1.frag.swap_hull",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind1Split_orbitHull",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind1Equivariance",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.ind1Split_region",
+   "IUT.PaperIII.Corollary312.ind1Split_swap_enlarges"
+  ],
+  "not_covered": "No identification of the modeled maps or region with the procession-induced action or the container in IUT III.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    154,
+    154
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind1",
+  "pdf_page": 154,
+  "pdf_page_end": 154,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 97, 98, 99, 154",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 154"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The normalized log-volume difference is log(p)/2, strictly positive.",
+  "content": "Normalized log-volumes of the base and orbit hulls are −log(p)/2 and zero.",
+  "covers": "Model test motivated by the description of (Ind1) on page 154, not a check of a printed step.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A prime p, the split swap orbit of O × pO, and the product of two copies of an additive Haar measure on Q_p"
+  ],
+  "id": "IUT3.Thm3_11.i.Ind1.frag.swap_log_volume",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind1Split_orbitLogVolume",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind1Equivariance",
+  "not_covered": "No identification of the modeled maps or region with the procession-induced action or the container in IUT III.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    154,
+    154
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind1",
+  "pdf_page": 154,
+  "pdf_page_end": 154,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 97, 98, 99, 154",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 154"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "Each member of the first subgroup maps the container onto itself.",
+  "content": "The integral log lattice is stable for a first subgroup acting by tensor factor permutations and field isomorphisms.",
+  "covers": "Model test motivated by the description of (Ind1) on page 154, not a check of a printed step.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A prime p and a family of finite extensions of Q_p with compatible Z_p-algebras",
+   "An orbit and a vertical family with log-lattice container",
+   "Each member of the first subgroup acts by a tensor permutation and factor field isomorphisms"
+  ],
+  "id": "IUT3.Thm3_11.i.Ind1.frag.tensor_container",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind1Packet_containerStable",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind1Equivariance",
+  "not_covered": "No identification of the modeled maps or region with the procession-induced action or the container in IUT III.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    154,
+    154
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind1",
+  "pdf_page": 154,
+  "pdf_page_end": 154,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 97, 98, 99, 154",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 154"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
   "conclusion": "There is a tuple of ℤ_p units whose coordinate action is the same permutation.",
   "content": "The restricted tuple of compatible families acts by unit multipliers.",
   "covers": "No printed sentence is checked on its original objects. Scalarity in the chosen model.",
@@ -66569,6 +67246,250 @@
    "pages_read": "rendered and checked: pages 32, 154, 155, 156",
    "paper": "Inter-universal Teichmuller Theory III",
    "pdf_pages": "page 154"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "The block projection of the packet image equals the block projection scaled by the product of the input units of that block.",
+  "content": "For each tuple of compatible families one can choose input units in Z_p so that each block projection of the action is multiplied by the product of the selected units.",
+  "covers": "Multilinear computation in the tensor-block model motivated by pages 92, 93 and 154.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "Prime p, a common field extension of Q_p with a compatible Z_p algebra structure, and finite intermediate fields indexed by labels and their input summands.",
+   "A finite label type and a compatible family at each input summand.",
+   "ismRigidClassFieldClaim on the common ambient field, the lattice form of local class field existence."
+  ],
+  "external_dependencies": [],
+  "id": "IUT3.Thm3_11.i.Ind2.frag.tensor_block_scalar",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind2PacketAction_block",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind2TensorTransport",
+  "not_covered": "The finite-level realization of the reconstructed summands, the compatible-family lifts, and the intertwining for the reconstructed packet action.",
+  "obligations": [
+   "ismRigidClassFieldClaim on the common ambient field, the lattice form of local class field existence."
+  ],
+  "page_spans": [
+   [
+    3,
+    92,
+    93
+   ],
+   [
+    3,
+    154,
+    155
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind2",
+  "pdf_page": 92,
+  "pdf_page_end": 155,
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 92, 93, 154, 155",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 92 to 93, 154 to 155"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "Both the hull and its normalized log-volume are unchanged by the modeled orbit union.",
+  "content": "The hull of the split orbit union and its normalized log-volume equal those of the split base region.",
+  "covers": "Orbit test for the finite block model motivated by pages 92, 93 and 154.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "Prime p, a common field extension of Q_p with a compatible Z_p algebra structure, and finite intermediate fields indexed by labels and their input summands.",
+   "Finite label and output types, proper normed output fields with measures, and a block-respecting algebra splitting.",
+   "An arbitrary region and an identity-containing set of linear automorphisms satisfying ind2Restricts.",
+   "ismRigidClassFieldClaim on the common ambient field, the lattice form of local class field existence."
+  ],
+  "external_dependencies": [],
+  "id": "IUT3.Thm3_11.i.Ind2.frag.tensor_orbit_hull",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind2Restricts_orbitHull",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind2TensorTransport",
+  "not_covered": "The finite-level realization of the reconstructed summands, the compatible-family lifts, and the intertwining for the reconstructed packet action. No comparison with the reconstructed regions or containers.",
+  "obligations": [
+   "ismRigidClassFieldClaim on the common ambient field, the lattice form of local class field existence.",
+   "ind2Restricts for the supplied set of packet automorphisms."
+  ],
+  "page_spans": [
+   [
+    3,
+    92,
+    93
+   ],
+   [
+    3,
+    154,
+    155
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind2",
+  "pdf_page": 92,
+  "pdf_page_end": 155,
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 92, 93, 154, 155",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 92 to 93, 154 to 155"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "The output is the pure tensor of the factorwise restricted images.",
+  "content": "The constructed linear automorphism on a pure tensor is the tensor of the products of compatible finite-level restrictions.",
+  "covers": "Finite tensor model motivated by the summand indexing on pages 92 and 154.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "Prime p, a common field extension of Q_p with a compatible Z_p algebra structure, and finite intermediate fields indexed by labels and their input summands.",
+   "A compatible family for each input summand and a pure tensor."
+  ],
+  "external_dependencies": [],
+  "id": "IUT3.Thm3_11.i.Ind2.frag.tensor_pure_action",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind2PacketAction_tprod",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind2TensorTransport",
+  "not_covered": "The finite-level realization of the reconstructed summands, the compatible-family lifts, and the intertwining for the reconstructed packet action.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    92,
+    93
+   ],
+   [
+    3,
+    154,
+    155
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind2",
+  "pdf_page": 92,
+  "pdf_page_end": 155,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 92, 93, 154, 155",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 92 to 93, 154 to 155"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "The split action is scalHullScalar with each coordinate equal to the product for its block.",
+  "content": "Through a supplied block-respecting algebra splitting, each output field has the scalar obtained from the single product of input units for its block.",
+  "covers": "Scalar transport across a supplied splitting in the finite model motivated by pages 92, 93 and 154.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "Prime p, a common field extension of Q_p with a compatible Z_p algebra structure, and finite intermediate fields indexed by labels and their input summands.",
+   "Finite label type and a supplied algebra equivalence onto a product of normed extensions of Q_p, with its coordinates factoring through the prescribed blocks.",
+   "A compatible family at each input summand.",
+   "ismRigidClassFieldClaim on the common ambient field, the lattice form of local class field existence."
+  ],
+  "external_dependencies": [],
+  "id": "IUT3.Thm3_11.i.Ind2.frag.tensor_split_scalar",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind2PacketAction_split",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind2TensorTransport",
+  "not_covered": "The finite-level realization of the reconstructed summands, the compatible-family lifts, and the intertwining for the reconstructed packet action.",
+  "obligations": [
+   "ismRigidClassFieldClaim on the common ambient field, the lattice form of local class field existence."
+  ],
+  "page_spans": [
+   [
+    3,
+    92,
+    93
+   ],
+   [
+    3,
+    154,
+    155
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind2",
+  "pdf_page": 92,
+  "pdf_page_end": 155,
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 92, 93, 154, 155",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 92 to 93, 154 to 155"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "A quadratic intermediate field and a splitting into two copies of it exist with the asserted separation of the two modeled actions.",
+  "content": "There is a one-block packet at p = 5 with two copies of a degree-two level, whose split sign flip comes from independent compatible families on the split coordinates but not from compatible families on the tensor factors.",
+  "covers": "Sharpness test for independent units on the split field coordinates of one modeled block.",
+  "curated_in": "iut3.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT3.Thm3_11.i.Ind2.frag.tensor_split_sign",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind2Sharpness_five",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind2TensorTransport",
+  "not_covered": "No identification of either action with reconstructed data.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    92,
+    93
+   ],
+   [
+    3,
+    154,
+    155
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind2",
+  "pdf_page": 92,
+  "pdf_page_end": 155,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 92, 93, 154, 155",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 92 to 93, 154 to 155"
   },
   "statement_status": "STATEMENT_FORMALIZED"
  },

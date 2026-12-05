@@ -72,6 +72,11 @@ statements take `K₁` and `K₂` in one universe.
    it has positive finite Haar measure, `μ^log((R_E)^∼) = 0` and `μ^log(p · (R_E)^∼) = −log p`,
    Proposition 1.4 (i) for `E` of cardinality two, on the object of page 9.
 
+The one-field comparison with the content laws of [AbsTopIII], Proposition 5.7
+(i)(a), is proved in `CompactOpenContent.lean` on nonempty compact opens, with
+content zero on the empty set and division by the degree
+(`haarContent_log_eq_padicMuLog`). This does not identify the packet volume.
+
 ## Not proved
 
 * That `(R_E)^∼` is a finitely generated `ℤ_p`-module spanning `K₁ ⊗ K₂` (a lattice); only

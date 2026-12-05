@@ -4161,7 +4161,7 @@
   "statement_status": "EXTRACTED",
   "proof_status": "BLOCKED_BY_EXTERNAL_THEOREM",
   "obligations": [
-   "The log-volume of [AbsTopIII], Proposition 5.7, is not read; mu^log is modeled as log(mu(A)/mu(R))/d for a Haar measure mu (IUT4.Prop1_4.frag.muLog_def), an interpretation. With it the normalization (i) is proved for one finite extension of Q_p on its ring of integers (IUT4.Prop1_4.frag.vb_field_normalization) for tensor packets of two factors on (R_E)~ (IUT4.Prop1_4.frag.vb_packet_normalization), and for tensor packets over Q_p of any finite number of factors (IUT4.Prop1_4.frag.pk_packet_normalization). The value (ii) is proved for every finite extension of Q_p, with the order of R_i^mu of page 13 (IUT4.Prop1_4.frag.uv_ii, IUT4.Prop1_4.frag.uv_card_torsion); the compatibility of the log-volume with log_p of [AbsTopIII], Proposition 5.7 is replaced by a counting argument inside k_i (IUT4.Prop1_4.frag.uv_kernel_count). For two factors, the second inequality of (iii) is proved for every I* (IUT4.Prop1_4.frag.tls_iii_second), its first inequality when p > 2 and e_1, e_2 <= p - 2 (IUT4.Prop1_4.frag.tls_iii_first) and, through the additivity of page 14 over the two tensor factors (IUT4.Prop1_4.frag.tadd_additivity), for every I* with e_i <= p - 2 for i not in I*, as printed (IUT4.Prop1_4.frag.tadd_iii_first), its last sentence (IUT4.Prop1_4.frag.tls_dI_aI), and (iv) (IUT4.Prop1_4.frag.tls_iv). For any finite number of factors, (i) (IUT4.Prop1_4.frag.tlsm_i), (iv) (IUT4.Prop1_4.frag.tlsm_iv), the additivity of page 14 (IUT4.Prop1_4.frag.tam_A_logLattice) and the first inequality of (iii) for every I* as printed (IUT4.Prop1_4.frag.tam_iii_first) are proved. For any finite nonempty number of factors, the second inequality of (iii) is proved for every I* as printed (IUT4.Prop1_4.frag.ppv_iii_second), through the value mu^log(u (R_I)~) = -lambda log(p) for every u of order lambda in every field component (IUT4.Prop1_4.frag.ppv_muLog_hasOrder, transported from the product of fields), and all clauses of (iii), its inclusions included, are proved together (IUT4.Prop1_4.frag.ppv_iii). The packet log-lattice is identified with its abstract integral tensor (IUT4.Prop1_2.frag.log_lattice_identification). The identification of the statements on PiTensorProduct over a two-element index type with the binary ones remains open.",
+   "On one finite extension, the compact open content of [AbsTopIII], Proposition 5.7 (i)(a), gives the normalized Haar log-volume after division by the field degree (IUT4.Prop1_4.frag.haar_content). The packet source identification remains open. In the Haar model the normalization (i) is proved for one finite extension of Q_p on its ring of integers (IUT4.Prop1_4.frag.vb_field_normalization) for tensor packets of two factors on (R_E)~ (IUT4.Prop1_4.frag.vb_packet_normalization), and for tensor packets over Q_p of any finite number of factors (IUT4.Prop1_4.frag.pk_packet_normalization). The value (ii) is proved for every finite extension of Q_p, with the order of R_i^mu of page 13 (IUT4.Prop1_4.frag.uv_ii, IUT4.Prop1_4.frag.uv_card_torsion); the compatibility of the log-volume with log_p of [AbsTopIII], Proposition 5.7 is replaced by a counting argument inside k_i (IUT4.Prop1_4.frag.uv_kernel_count). For two factors, the second inequality of (iii) is proved for every I* (IUT4.Prop1_4.frag.tls_iii_second), its first inequality when p > 2 and e_1, e_2 <= p - 2 (IUT4.Prop1_4.frag.tls_iii_first) and, through the additivity of page 14 over the two tensor factors (IUT4.Prop1_4.frag.tadd_additivity), for every I* with e_i <= p - 2 for i not in I*, as printed (IUT4.Prop1_4.frag.tadd_iii_first), its last sentence (IUT4.Prop1_4.frag.tls_dI_aI), and (iv) (IUT4.Prop1_4.frag.tls_iv). For any finite number of factors, (i) (IUT4.Prop1_4.frag.tlsm_i), (iv) (IUT4.Prop1_4.frag.tlsm_iv), the additivity of page 14 (IUT4.Prop1_4.frag.tam_A_logLattice) and the first inequality of (iii) for every I* as printed (IUT4.Prop1_4.frag.tam_iii_first) are proved. For any finite nonempty number of factors, the second inequality of (iii) is proved for every I* as printed (IUT4.Prop1_4.frag.ppv_iii_second), through the value mu^log(u (R_I)~) = -lambda log(p) for every u of order lambda in every field component (IUT4.Prop1_4.frag.ppv_muLog_hasOrder, transported from the product of fields), and all clauses of (iii), its inclusions included, are proved together (IUT4.Prop1_4.frag.ppv_iii). The packet log-lattice is identified with its abstract integral tensor (IUT4.Prop1_2.frag.log_lattice_identification). The identification of the statements on PiTensorProduct over a two-element index type with the binary ones remains open.",
    "The arithmetic fragments check the proof starting from supplied volume bounds; the per-index inequality d_i + a_i >= 1 (2 for p = 2) is proved for actual finite extensions of Q_p (IUT4.Prop1_4.frag.bridge_d_add_a). For two factors the containments of (iii) and (iv) are established (IUT4.Prop1_4.frag.tls_iii_second, IUT4.Prop1_4.frag.tls_iv); for any finite number of factors the containment of (iv) is established (IUT4.Prop1_4.frag.tlsm_iv), and those of (iii) as well (IUT4.Prop1_4.frag.ppv_iii, through Proposition 1.2 (ii) for n factors)."
   ],
   "ambiguities": [
@@ -4243,7 +4243,8 @@
    "IUT4.Prop1_4.frag.ppv_muLog_hasOrder",
    "IUT4.Prop1_4.frag.ppv_iii_second",
    "IUT4.Prop1_4.frag.ppv_iii",
-   "IUT4.Prop1_4.frag.admArIdeal_logVolume"
+   "IUT4.Prop1_4.frag.admArIdeal_logVolume",
+   "IUT4.Prop1_4.frag.haar_content"
   ]
  },
  "IUT4.Prop1_4.frag.ii_identity": {
@@ -14925,6 +14926,41 @@
    "IUT.PaperIV.LocalFields.logLatticeTensorMap_injective",
    "IUT.PaperIV.LocalFields.logLatticeEquiv",
    "IUT.PaperIV.LocalFields.logLattice_preserves_iff"
+  ]
+ },
+ "IUT4.Prop1_4.frag.haar_content": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13",
+   "pages_read": "renders of pages 9, 13 and 14"
+  },
+  "content": "On one finite extension L of Q_p, the logarithm of local compact open content normalized to give the ring of integers volume one, divided by the field degree, is padicMuLog normalized at that ring.",
+  "explicit_hypotheses": [
+   "p prime and L a finite extension of Q_p with compatible Z_p-algebra structure",
+   "the spectral norm, the Borel measurable structure, and an additive Haar measure on L",
+   "c a real function on compact opens, finitely additive on disjoint unions, invariant under additive translation, and equal to one on the ring of integers",
+   "A a nonempty compact open subset of L"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "c(A) is positive, its logarithm is the logarithm of the Haar ratio, and its logarithm divided by [L:Q_p] is padicMuLog at A.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIV.LocalFields.haarContent_log_eq_padicMuLog",
+  "lean_module": "IUT.PaperIV.LocalFields.CompactOpenContent",
+  "covers": "One-field comparison underlying the degree division in Proposition 1.4 (i), page 13, using the defining compact open content laws of [AbsTopIII], Proposition 5.7 (i)(a), page 137. Real content includes zero at the empty set, and logarithms are taken only on nonempty sets.",
+  "not_covered": "The packet log-volume, the logarithm compatibility of [AbsTopIII], Proposition 5.7 (i)(c), the torsion quotient, and reconstruction.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.haarContent_coset_partition",
+   "IUT.PaperIV.LocalFields.haarContent_haar_laws",
+   "IUT.PaperIV.LocalFields.haarContent_eq_haar"
   ]
  }
 }

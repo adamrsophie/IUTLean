@@ -23,8 +23,12 @@ already divided by the local degree is `[L_v : ℚ_p]/n`. The local raw logarith
 
 The identification of these input fields and regions with the finite-place completions of
 a number field and the extensions of a global fractional ideal to their integer rings.
-In particular, no equality with the norm of an actual global fractional ideal, no
-archimedean contribution, and no comparison of the regions of the papers is proved.
+The volume bridge assumes `nfIdealLocalMatch` for the supplied fields, all places over each
+represented prime, and coverage of the nonzero ideal's support.
+For supplied fields with matching arithmetic local data, `AdmissiblePlacesIdealDegree.lean`
+relates the weighted volume to the negative normalized log norm of a global fractional
+ideal. This leaves the completion and ideal-extension identifications open. No
+archimedean contribution or comparison of the regions of the papers is proved here.
 -/
 
 namespace IUT.PaperIII.Corollary312

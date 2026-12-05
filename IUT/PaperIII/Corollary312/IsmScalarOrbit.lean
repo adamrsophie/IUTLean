@@ -28,9 +28,12 @@ log-shells is a stable container for the modeled slot.
 
 * The source transport: that every allowed nonarchimedean summand action of Theorem 3.11 (i)
   restricts from an `ismRigidFamily` after the reconstruction of Proposition 1.2 (vi), and
-  that the induced maps on tensor packets intertwine with the modeled action. In particular,
-  direct summands of tensor factors in the source are not identified here with field factors
-  of a split tensor packet.
+  that the induced maps on tensor packets intertwine with the modeled action.
+  `Ind2TensorTransport.lean` supplies the finite-level factorwise tensor construction,
+  distinguishing the input summands from the output fields of each split block. It does
+  not identify the reconstructed summand or packet actions with that construction.
+  No source identification between the input summands and the split output fields
+  is asserted.
 * Stability of an arbitrary submodule for independent coordinate scalars, or that the
   image of an actual tensor log-shell under a splitting is a product of coordinate
   submodules. The only tensor transport here is conjugation through a supplied equivalence.

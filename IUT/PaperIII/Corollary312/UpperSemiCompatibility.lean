@@ -102,8 +102,12 @@ preservation by `ind1`, `ind2` (the abstract form of the invariance of Step (x))
 
 **Stability and the finite-level model.** In
 `IUT.PaperIII.Corollary312.IsmScalarOrbit`, under `ismRigidClassFieldClaim`, the modeled
-second slot preserves products of one-factor log-shells. The first conjunct is unchanged.
-This does not establish stability of the tensor log-shell for the paper's action.
+second slot preserves products of one-factor log-shells. The first conjunct now has a
+model instance for a log-lattice container and subgroup elements acting by explicit
+tensor-factor symmetries (`ind1Packet_containerStable`). The factorwise construction
+of `Ind2TensorTransport.lean` gives hull equality under `ismRigidClassFieldClaim` and
+assumed `ind2Restricts` through a block-respecting splitting, not container stability.
+Neither result establishes stability of the tensor log-shell for the paper's action.
 Proposition 1.2 (vi), page 32, asserts that the `Ism`-orbit of
 isomorphisms of mono-analytic log-shells is compatible with "the respective log-shells", which is
 the nonarchimedean (Ind2) of page 154 acting on one factor; it is not proved here. No page read

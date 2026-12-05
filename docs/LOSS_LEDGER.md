@@ -186,6 +186,8 @@ identification of any loss with `c` is an obligation that the library does not m
   the orbit under that condition; the gap from `S` to `pktHull S` stays.
   Under `ismRigidClassFieldClaim`, `ismScalar_orbitHull` applies this result to the orbit
   of tuples of compatible finite-level families. It does not remove the hull step itself.
+  The factorwise tensor model in `Ind2TensorTransport.lean` gives the same hull
+  equality through a block-respecting splitting, without removing the hull step itself.
 * **Allowance in IUT IV.** Step (v), pages 27 and 28: an upper bound for the log-volume of the
   holomorphic hull is obtained from the log-volume of the right-hand side of the inclusion of
   Proposition 1.4 (iii), the module `p^{⌊λ−𝔡_I−a_I⌋−b_I}·(R_I)^∼`. No separate term is
@@ -301,6 +303,9 @@ identification of any loss with `c` is an obligation that the library does not m
   normalized log-volume. The modeled second slot preserves products of coordinate
   submodules, including products of one-factor log-shells. The tensor-packet action
   in the source is not identified with this model.
+  In `Ind2TensorTransport.lean`, under `ismRigidClassFieldClaim` and the
+  assumed pure tensor restriction `ind2Restricts`, each block inherits one product of
+  input units and the modeled orbit leaves the hull and its normalized log-volume unchanged.
 * **Allowance in IUT IV.** Step (v), page 27: (Ind1) and (Ind2) "are taken into account by the
   arbitrary nature of the automorphism φ" of Proposition 1.4 (iii), and (Ind3) by considering
   upper bounds together with a nonpositive power of `p_{v_ℚ}`. Step (vi), page 29: the
