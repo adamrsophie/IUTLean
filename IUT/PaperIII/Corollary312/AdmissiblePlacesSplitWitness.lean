@@ -18,8 +18,12 @@ of the fiber suffices because the weights and the value do not depend on an orde
 ## Not proved
 
 No supplied field is identified with a completion of the number field, and no supplied
-local region is identified with the extension of the ideal to a completion. The packets,
-arithmetic line bundles, and archimedean terms of the papers are not constructed here.
+local region is identified with the extension of the ideal to a completion.
+`finitePlaceCompletionMatch_splitTheta` in `FinitePlaceCompletionMatch.lean` gives the
+separate instance using the two actual completions and their extended ideal carriers.
+The packets of page 93 and their integral structures, arithmetic line bundles, and the
+archimedean terms are not constructed. No identification of the regions or normalized
+Haar log-volume with those of the papers is made.
 -/
 
 namespace IUT.PaperIII.Corollary312

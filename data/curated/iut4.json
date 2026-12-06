@@ -4249,7 +4249,10 @@
    "IUT4.Prop1_4.frag.packet_compact_open_content",
    "IUT4.Prop1_4.frag.packet_content_transport",
    "IUT4.Prop1_4.frag.packet_content_rectangle",
-   "IUT4.Prop1_4.frag.packet_content_coordinate_test"
+   "IUT4.Prop1_4.frag.packet_content_coordinate_test",
+   "IUT4.Prop1_4.frag.unit_torsion_partition",
+   "IUT4.Prop1_4.frag.unit_torsion_content",
+   "IUT4.Prop1_4.frag.unit_torsion_subtraction"
   ]
  },
  "IUT4.Prop1_4.frag.ii_identity": {
@@ -5367,7 +5370,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.unitVol_measure_logUnit_mul_card",
   "lean_module": "IUT.PaperIV.LocalFields.UnitVolume",
   "covers": "Page 14, proof of (ii): mu^log(log_p(R_i^x)) = mu^log(R_i^{x mu}) and e f mu^log(R_i^{x mu}) = e f mu^log(R_i^x) - log |R_i^mu|.",
-  "not_covered": "The quotient R_i^{x mu} with its induced log-volume and the compatibility of [AbsTopIII] Proposition 5.7 (i) (c): replaced by the counting argument inside L.",
+  "not_covered": "This declaration counts inside L without constructing quotient content. For the separate one-field compact open quotient result, see `UnitTorsionQuotientContent.lean`. Unrestricted opens and reconstruction are not covered.",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -14956,7 +14959,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.haarContent_log_eq_padicMuLog",
   "lean_module": "IUT.PaperIV.LocalFields.CompactOpenContent",
   "covers": "One-field comparison underlying the degree division in Proposition 1.4 (i), page 13, using the defining compact open content laws of [AbsTopIII], Proposition 5.7 (i)(a), page 137. Real content includes zero at the empty set, and logarithms are taken only on nonempty sets.",
-  "not_covered": "The packet log-volume, the logarithm compatibility of [AbsTopIII], Proposition 5.7 (i)(c), the torsion quotient, and reconstruction.",
+  "not_covered": "No packet log-volume or reconstruction is identified. For the one-field logarithm comparison on nonempty compact open injectivity regions, see LogCompactOpenVolume.lean. For the separate one-field compact open quotient result, see `UnitTorsionQuotientContent.lean`. Unrestricted opens remain open.",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -14995,7 +14998,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.logContent_eq",
   "lean_module": "IUT.PaperIV.LocalFields.LogCompactOpenVolume",
   "covers": "The equality μₖˡᵒᵍ(A) = μₖˡᵒᵍ(logₖ(A)) of [AbsTopIII], Proposition 5.7 (i)(c), page 138, for nonempty compact opens in the integer units. The real content convention allows zero at the empty set. The degree-divided form uses the normalization of IUT IV Proposition 1.4 (i), page 13.",
-  "not_covered": "Unrestricted open subsets beyond the compact open domain, the induced volume on the torsion quotient used in the proof of Proposition 1.4 (ii), packet content, and reconstruction.",
+  "not_covered": "Unrestricted open subsets, packet content, and reconstruction are not covered. For the separate one-field compact open quotient result, see `UnitTorsionQuotientContent.lean`.",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -15030,7 +15033,7 @@
   "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_eq_haar",
   "lean_module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
   "covers": "Model for the compact open domain of Proposition 1.4 (i), page 13. The one-field laws in [AbsTopIII], Proposition 5.7 (i)(a), are imposed on the product. Common-level coset partitions are proved.",
-  "not_covered": "The source packet content laws and the source weights; the logarithm, torsion quotient and reconstruction. The source packet value is not shown to satisfy the three content laws on the product.",
+  "not_covered": "The source packet content laws and weights, logarithm compatibility and torsion quotients on packets, and reconstruction are not covered. The source packet value is not shown to satisfy the three content laws on the product. For the separate one-field compact open quotient result, see `UnitTorsionQuotientContent.lean`.",
   "statement_status": "STATEMENT_FORMALIZED",
   "proof_status": "KERNEL_VERIFIED",
   "obligations": [],
@@ -15128,5 +15131,121 @@
   "obligations": [],
   "ambiguities": [],
   "scope": "model_test"
+ },
+ "IUT4.Prop1_4.frag.unit_torsion_partition": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 13 to 14",
+   "pages_read": "renders of pages 13 and 14, and of [AbsTopIII] pages 137 to 139"
+  },
+  "content": "Every compact open of the torsion quotient of the integer units has a finite disjoint partition into compact opens with injective compact open lifts.",
+  "explicit_hypotheses": [
+   "p is prime and L is a finite extension of Q_p with a compatible Z_p-algebra structure",
+   "B is compact open in the quotient of the units of the integral closure of Z_p in L by their torsion subgroup, using the spectral topology"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "There is a finite set of pairwise disjoint compact opens with union B, each the image of a compact open on which the quotient map is injective.",
+  "definitions_required": [
+   "unitTqPartition"
+  ],
+  "results_used": [],
+  "external_dependencies": [
+   "[AbsTopIII], Proposition 5.7 (i)(c) and its proof, pages 138 to 139"
+  ],
+  "lean_declaration": "IUT.PaperIV.LocalFields.unitTq_hasPartition",
+  "lean_module": "IUT.PaperIV.LocalFields.UnitTorsionQuotientContent",
+  "covers": "Proof of Proposition 1.4 (ii), first observation across pages 13 and 14, for a supplied finite extension, with a disjoint partition refining the stated finite cover.",
+  "not_covered": "Field supply as a subfield of a fixed algebraic closure, unrestricted opens, reconstruction, and packet content or weights.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.unitTqHomeomorph_mk"
+  ]
+ },
+ "IUT4.Prop1_4.frag.unit_torsion_content": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 13 to 14",
+   "pages_read": "renders of pages 13 and 14, and of [AbsTopIII] pages 137 to 139"
+  },
+  "content": "The sum of real content on a chosen family of lifts agrees with the content of the descended logarithm image.",
+  "explicit_hypotheses": [
+   "p is prime and L is a finite extension of Q_p with a compatible Z_p-algebra structure",
+   "B is compact open in the torsion quotient of the integer units",
+   "c is real content on compact opens of L satisfying disjoint additivity, additive translation invariance, and normalization at the integer ring"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "The quotient content of B equals c of the descended logarithm image of B.",
+  "definitions_required": [
+   "unitTqContent",
+   "unitTqLogRegion"
+  ],
+  "results_used": [
+   "IUT4.Prop1_4.frag.log_content"
+  ],
+  "external_dependencies": [
+   "[AbsTopIII], Proposition 5.7 (i)(a), (i)(c), pages 137 to 139"
+  ],
+  "lean_declaration": "IUT.PaperIV.LocalFields.unitTqContent_eq_log",
+  "lean_module": "IUT.PaperIV.LocalFields.UnitTorsionQuotientContent",
+  "covers": "The descent and logarithm comparison in the proof of Proposition 1.4 (ii), page 14, for real content with the one-field compact open laws.",
+  "not_covered": "The real logarithm of content at the empty set, a theory on unrestricted opens, reconstruction, and source packet content or weights.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [
+   "The content is real valued with zero at the empty set. Log-volume uses the positive part of the domain."
+  ],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.unitTqContent_eq_sum",
+   "IUT.PaperIV.LocalFields.unitTqContent_add",
+   "IUT.PaperIV.LocalFields.unitTq_log_eq_padicMuLog"
+  ]
+ },
+ "IUT4.Prop1_4.frag.unit_torsion_subtraction": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 13 to 14",
+   "pages_read": "renders of pages 13 and 14, and of [AbsTopIII] pages 137 to 139"
+  },
+  "content": "The full torsion quotient has the normalized log-volume of the integer units minus the logarithm of the torsion order divided by the extension degree.",
+  "explicit_hypotheses": [
+   "p is prime and L is a finite extension of Q_p with a compatible Z_p-algebra structure",
+   "c is real content on compact opens of L satisfying disjoint additivity, additive translation invariance, and normalization at the integer ring"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "The degree-divided real logarithm of full quotient content is the degree-divided real logarithm of unit content less log of the torsion order over the degree.",
+  "definitions_required": [
+   "unitTqContent",
+   "unitTqFull",
+   "unitTqPull",
+   "unitTqAmbient"
+  ],
+  "results_used": [],
+  "external_dependencies": [
+   "[AbsTopIII], Proposition 5.7 (i)(a), (i)(c), pages 137 to 139"
+  ],
+  "lean_declaration": "IUT.PaperIV.LocalFields.unitTqFull_log",
+  "lean_module": "IUT.PaperIV.LocalFields.UnitTorsionQuotientContent",
+  "covers": "The subtraction step on page 14 for the quotient by the actual torsion subgroup, using the degree divisor of page 13 and leaving the torsion order as a cardinality.",
+  "not_covered": "The value of the unit content and the expansion of the torsion order are separate results. No unrestricted opens, reconstruction, or packet content or weights.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.unitTqContent_preimage"
+  ]
  }
 }

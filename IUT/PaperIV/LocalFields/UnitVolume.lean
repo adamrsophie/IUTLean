@@ -73,12 +73,12 @@ the quotient group and no result of [AbsTopIII] is used.
 
 ## Not proved
 
-* The quotient `R^{×μ}` with its induced log-volume and the compatibility with `log_p`
-  cited on page 14 ([AbsTopIII], Proposition 5.7 (i)(c)). The statement here still
-  uses Haar measure of `L` restricted to `R^×` and `log_p(R^×)`. The one-field
-  comparison from the additive compact open content laws of (i)(a) is in
-  `CompactOpenContent.lean` (`haarContent_log_eq_padicMuLog`). It does not
-  identify the quotient volume.
+* The counting proof here uses Haar measure of `L` restricted to `R^×` and
+  `log_p(R^×)`. `CompactOpenContent.lean` compares the one-field compact open content
+  laws with Haar, and `LogCompactOpenVolume.lean` proves compatibility on nonempty
+  compact open injectivity regions. `UnitTorsionQuotientContent.lean` constructs content
+  on compact opens of `R^{×μ}` and compares it with the descended logarithm image.
+  Unrestricted opens and reconstruction from the absolute Galois group remain open.
 * Tensor packets: (ii) concerns one field `k_i`; the sums over `i ∈ I` used on page 14 for (iii)
   are not formalized here. For two factors, (iv), the second inequality of (iii) and the first
   inequality of (iii) when every `e_i ≤ p − 2` are proved in `TensorLogShell.lean`, without the

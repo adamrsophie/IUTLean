@@ -56,7 +56,7 @@
   }
  },
  "curated_parts_and_steps": 242,
- "curated_records": 1178,
+ "curated_records": 1197,
  "definitions_typed_in_lean": 91,
  "external": {
   "by_paper": {
@@ -79,7 +79,7 @@
  "extracted_by_reading": 629,
  "extracted_statement_with_proof_status_not_extracted": 172,
  "formalized_in_full": 12,
- "fragments": 549,
+ "fragments": 568,
  "fragments_checked_conditional": 54,
  "fragments_checked_unconditional": 204,
  "lean_declarations_claimed_but_missing": [],
@@ -143,6 +143,10 @@
   "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
   "IUT.PaperIII.Corollary312.Comparison",
   "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+  "IUT.PaperIII.Corollary312.FinitePlaceCompletionDegree",
+  "IUT.PaperIII.Corollary312.FinitePlaceCompletionIdealExtension",
+  "IUT.PaperIII.Corollary312.FinitePlaceCompletionIntegers",
+  "IUT.PaperIII.Corollary312.FinitePlaceCompletionMatch",
   "IUT.PaperIII.Corollary312.Ind1Equivariance",
   "IUT.PaperIII.Corollary312.Ind2RestrictionWitness",
   "IUT.PaperIII.Corollary312.Ind2TensorTransport",
@@ -195,6 +199,7 @@
   "IUT.PaperIV.LocalFields.TensorLogShell",
   "IUT.PaperIV.LocalFields.TensorLogShellMany",
   "IUT.PaperIV.LocalFields.Tower",
+  "IUT.PaperIV.LocalFields.UnitTorsionQuotientContent",
   "IUT.PaperIV.LocalFields.UnitVolume",
   "IUT.PaperIV.LocalFields.VolumeBridge",
   "IUT.PaperIV.Proposition1_2",
@@ -271,6 +276,10 @@
   "IUT3.Prop1_2.vi.frag.ism_scalar_logshell_stability",
   "IUT3.Prop3_5.frag.padic_chain",
   "IUT3.Prop3_9.i.frag.admNFRegion_log",
+  "IUT3.Prop3_9.i.frag.finitePlaceCompletionMatch_carrier",
+  "IUT3.Prop3_9.i.frag.finitePlaceCompletion_extended_eq_zpow",
+  "IUT3.Prop3_9.i.frag.finitePlaceCompletion_map_other_prime",
+  "IUT3.Prop3_9.i.frag.finitePlaceCompletion_map_self_prime",
   "IUT3.Prop3_9.i.frag.nfIdeal_log_absNorm_rat_prime",
   "IUT3.Prop3_9.i.frag.pk_local_packet_normalization",
   "IUT3.Prop3_9.i.frag.pnorm_slot_shift",
@@ -287,6 +296,8 @@
   "IUT3.Prop3_9.iii.frag.admNFDegree_le",
   "IUT3.Prop3_9.iii.frag.admNFFamily",
   "IUT3.Prop3_9.iii.frag.admNFFamily_theta",
+  "IUT3.Prop3_9.iii.frag.finitePlaceCompletionMatch_splitTheta",
+  "IUT3.Prop3_9.iii.frag.finitePlaceCompletionMatch_theta",
   "IUT3.Prop3_9.iii.frag.nfIdeal_admNFDegree",
   "IUT3.Prop3_9.iii.frag.nfIdeal_admNFFamily_theta",
   "IUT3.Prop3_9.iii.frag.nfIdeal_log_absNorm",
@@ -294,7 +305,17 @@
   "IUT3.Prop3_9.iii.frag.splitWitness_theta",
   "IUT3.Rem3_1_1.frag.admNFWeights",
   "IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite",
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_degree",
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_degreeSum",
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_local",
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_ramification",
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_integerMatch",
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_residueDegree",
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_scalar",
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_spectral",
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionPrimeIdeal",
   "IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard",
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionValuationPrime",
   "IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum",
   "IUT3.Rem3_1_1.frag.nfIdeal_sum_ramification_inertia",
   "IUT3.Rem3_1_1.frag.splitWitness_degreeSum",
@@ -423,6 +444,9 @@
   "IUT4.Prop1_4.frag.ti_index_formula",
   "IUT4.Prop1_4.frag.tord_many_mulog",
   "IUT4.Prop1_4.frag.tord_mulog_galois",
+  "IUT4.Prop1_4.frag.unit_torsion_content",
+  "IUT4.Prop1_4.frag.unit_torsion_partition",
+  "IUT4.Prop1_4.frag.unit_torsion_subtraction",
   "IUT4.Prop1_4.frag.uv_m_zero",
   "IUT4.Prop1_4.frag.wpc_index_one",
   "IUT4.Prop1_4.frag.wpc_weighted_cost",
@@ -446,7 +470,7 @@
   "IUT4.ThmA.frag.cb_degree_one_iff_ratio_bounded",
   "IUT4.ThmA.frag.compactly_bounded_degree_one_abc"
  ],
- "model_tests": 206,
+ "model_tests": 225,
  "obligation_entries": 1009,
  "parents_with_checked_fragments": [
   "IUT1.Ex3_3",
@@ -500,7 +524,7 @@
  "proof_status": {
   "fragments": {
    "CONDITIONALLY_VERIFIED": 72,
-   "KERNEL_VERIFIED": 392,
+   "KERNEL_VERIFIED": 411,
    "NOT_EXTRACTED": 85
   },
   "full_statements": {
@@ -525,7 +549,7 @@
  "records_with_obligations": 688,
  "statement_status": {
   "fragments": {
-   "STATEMENT_FORMALIZED": 549
+   "STATEMENT_FORMALIZED": 568
   },
   "full_statements": {
    "BLOCKED_BY_MATHLIB": 30,

@@ -23,9 +23,9 @@ to send each ball onto a translate of the same ball at zero.
 
 ## Not proved
 
-No log-volume is defined here on unrestricted open sets, on the torsion quotient used
-on IUT IV page 14, or by reconstruction from the local absolute Galois group.
-There is no comparison on tensor packets.
+`UnitTorsionQuotientContent.lean` treats compact opens of the torsion quotient for one
+field under the same content laws. Unrestricted open sets and reconstruction from the
+local absolute Galois group remain open. There is no comparison on tensor packets.
 -/
 
 open MeasureTheory Measure Set Finset IUT.Prerequisites.PadicVolume

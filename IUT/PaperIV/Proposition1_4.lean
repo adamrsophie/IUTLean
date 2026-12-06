@@ -11,8 +11,11 @@ This file is not a formalization of Proposition 1.4. For one finite extension of
 proved with the normalized Haar log-volume in `IUT/PaperIV/LocalFields/UnitVolume.lean`, and (i)
 for tensor packets in `IUT/PaperIV/LocalFields/Packets.lean`. The one-field comparison
 from the compact open content laws of [AbsTopIII], Proposition 5.7 (i)(a), is in
-`CompactOpenContent.lean`. Neither the quotient volume nor compatibility with the
-logarithm in (i)(c) is checked there. For two factors, (iv) and the second inequality of
+`CompactOpenContent.lean`. For one field, `LogCompactOpenVolume.lean` checks compatibility
+on nonempty compact open injectivity regions, and `UnitTorsionQuotientContent.lean` treats
+compact opens of the torsion quotient under the field content laws. Unrestricted opens and
+reconstruction from the absolute Galois group remain open. For two factors, (iv) and
+the second inequality of
 (iii) are proved with the normalized Haar log-volume in
 `IUT/PaperIV/LocalFields/TensorLogShell.lean`, and the first inequality of (iii), with the
 additivity of page 14, in `IUT/PaperIV/LocalFields/TensorAdditivity.lean`. For any finite

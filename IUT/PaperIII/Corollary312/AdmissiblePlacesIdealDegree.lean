@@ -23,12 +23,15 @@ to cover the ideal support. For the theta-volume weights all represented fibers 
 
 ## Not proved
 
-The general comparison assumes the matches for supplied fields.
-The split example `splitWitness_localMatch` proves them for two supplied copies
-of the base field at 5. The matches are not proved for the completions of `K`. No Haar measure on those completions is constructed, and no extension of
-a global ideal to the completion is identified with a power of its maximal ideal. Regions
-other than powers of maximal ideals, the labels and processions, and the archimedean places
-are not included.
+The general comparison still assumes the matches for supplied fields.
+`splitWitness_localMatch` proves them for two supplied copies of the base field at 5.
+For actual completions, `FinitePlaceCompletionMatch.lean` proves the local data match and
+uses the normalized additive Haar measures of `admNFFamily`.
+`FinitePlaceCompletionIdealExtension.lean` gives the signed maximal ideal power formula
+for extended nonzero fractional ideals. Regions other than powers of maximal ideals,
+labels, processions, and archimedean places are not included. The packets of page 93
+and their integral structures, arithmetic line bundles, and identification of the regions
+and normalized Haar log-volume with those of the papers remain open.
 -/
 
 namespace IUT.PaperIII.Corollary312
@@ -149,8 +152,9 @@ variable {V : Type*} (prime : V → Nat.Primes) (L : V → Type*)
 
 /-- An assumed match of the supplied fields with finite-place data: residue characteristic,
 residue degree and dimension over `ℚ_p`. These are the numerical data of the local fields
-in the single-label identity-tower reading of IUT III, page 94. Their identification for
-actual completions is not checked in Lean here. -/
+in the single-label identity-tower reading of IUT III, page 94.
+`finitePlaceCompletionMatch_local` proves this match for the actual completions with the
+constructed scalar structures, not for arbitrary supplied fields. -/
 def nfIdealLocalMatch : Prop :=
   letI (v : V) := admAr_fact (prime v)
   ∀ v, prime v = nfIdealPrime K (place v) ∧

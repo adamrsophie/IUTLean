@@ -364,13 +364,22 @@ identification of any loss with `c` is an obligation that the library does not m
 * **Dependence.** On the local degrees and the place. Height: open.
 * **What the library proves.** The statements above; `globalLogVolume_mono` (placewise
   containment gives the global inequality on finite supports); `wPkt_warning_iff` (a
-  product measure reproduces unequal weights only when they are equal, in a model on
-  `ℝ × ℝ`).
+  product measure in the `ℝ × ℝ` model reproduces the weighted sum only when the
+  weights are equal). In a separate classical calculation, `finitePlaceCompletionMatch_theta`
+  evaluates the weighted log-volume of extended nonzero fractional ideal carriers in
+  actual finite-place completions. With full represented fibers and ideal-support
+  coverage the value is minus the logarithm of the absolute ideal norm divided by
+  the rational degree of the number field. The local additive Haar measures give the
+  rings of integers mass one. `finitePlaceCompletionMatch_splitTheta` gives `−log 5`
+  for `(5)` in the fourth cyclotomic field using both actual completions over 5.
 * **Allowance in IUT IV.** Step (viii), page 30: the local procession-normalized bounds of Steps
   (v), (vi), (vii) are summed over `v_ℚ ∈ 𝕍_ℚ`. Proposition 1.7, applied on page 28, was not
   read for this ledger.
 * **Open.** That the weights of the two sides agree, the finiteness of the supports of the
-  papers' regions, and a bound uniform in the family on any discrepancy.
+  papers' regions, and a bound uniform in the family on any discrepancy. The packets
+  of page 93 and their integral structures, the arithmetic line bundles, and the
+  identification of the extended ideal carriers and normalized Haar log-volume with
+  the regions and log-volumes of the papers remain open.
 
 ## What would close the ledger
 

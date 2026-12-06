@@ -21,14 +21,14 @@ already divided by the local degree is `[L_v : ℚ_p]/n`. The local raw logarith
 
 ## Not proved
 
-The identification of these input fields and regions with the finite-place completions of
-a number field and the extensions of a global fractional ideal to their integer rings.
-The volume bridge assumes `nfIdealLocalMatch` for the supplied fields, all places over each
-represented prime, and coverage of the nonzero ideal's support.
-For supplied fields with matching arithmetic local data, `AdmissiblePlacesIdealDegree.lean`
-relates the weighted volume to the negative normalized log norm of a global fractional
-ideal. This leaves the completion and ideal-extension identifications open. No
-archimedean contribution or comparison of the regions of the papers is proved here.
+The supplied fields and regions are not identified with actual completions or their
+extended ideals. The comparison in `AdmissiblePlacesIdealDegree.lean` still assumes
+`nfIdealLocalMatch` for supplied fields, full represented fibers, and coverage of the
+nonzero ideal's support. `FinitePlaceCompletionMatch.lean` proves the classical negative
+normalized log ideal norm formula on actual completion carriers with full fibers and
+ideal-support coverage. No archimedean contribution is computed. The packets of page 93
+and their integral structures, arithmetic line bundles, and identification of the regions
+and normalized Haar log-volume with those of the papers remain open.
 -/
 
 namespace IUT.PaperIII.Corollary312

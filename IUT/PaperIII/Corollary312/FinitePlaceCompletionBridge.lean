@@ -19,10 +19,13 @@ class in the completion.
 
 ## Not proved
 
-The valuation subring of the completion is not identified here with the integral closure of
-`ℤ_[p]` in the completion. That identification is a hypothesis of the comparison with
-`unitVolResidueDegree` in `nfIdealLocalMatch`. Finiteness does not give the dimension
-`eᵥ fᵥ`. No comparison of norms or extension of a fractional ideal is proved.
+`FinitePlaceCompletionIntegers.lean` compares the adic and spectral norms and identifies the
+valuation subring with the integral closure of `ℤ_[p]` in the actual completion.
+`FinitePlaceCompletionMatch.lean` proves the dimension `eᵥ fᵥ` and the local data match.
+`FinitePlaceCompletionIdealExtension.lean` proves the signed maximal ideal power formula
+for extended nonzero fractional ideals. The packets of page 93 and their integral
+structures, arithmetic line bundles, and identification of the regions and normalized
+Haar log-volume with those of the papers remain open.
 -/
 
 namespace IUT.PaperIII.Corollary312
@@ -145,11 +148,11 @@ theorem finitePlaceCompletionIntegerTower :
   exact IsScalarTower.of_algebraMap_eq fun _ => rfl
 
 /-- The integer-ring identification assumed by
-`finitePlaceCompletionResidueDegree_of_integerMatch`, not proved here. It is an
-input to comparing the residue-degree component of `nfIdealLocalMatch`. It
-requires equality inside the actual completion, not merely that
-the two rings have isomorphic fraction fields. No assertion about the papers' objects is
-assumed by the scalar or residue results. -/
+`finitePlaceCompletionResidueDegree_of_integerMatch` and proved by
+`finitePlaceCompletionNorm_integerMatch` in `FinitePlaceCompletionIntegers.lean`.
+It supplies the residue-degree comparison for `nfIdealLocalMatch` on actual completions.
+It is equality inside the actual completion, not merely an isomorphism of fraction fields.
+No assertion about the papers' objects is assumed by the scalar or residue results. -/
 def finitePlaceCompletionIntegerMatch : Prop :=
   letI := admAr_fact p
   letI := finitePlaceCompletionIntegerAlgebra p v h

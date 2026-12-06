@@ -55,6 +55,10 @@ import IUT.PaperIII.Corollary312.AdmissiblePlacesNumberField
 import IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness
 import IUT.PaperIII.Corollary312.Comparison
 import IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge
+import IUT.PaperIII.Corollary312.FinitePlaceCompletionDegree
+import IUT.PaperIII.Corollary312.FinitePlaceCompletionIdealExtension
+import IUT.PaperIII.Corollary312.FinitePlaceCompletionIntegers
+import IUT.PaperIII.Corollary312.FinitePlaceCompletionMatch
 import IUT.PaperIII.Corollary312.Ind1Equivariance
 import IUT.PaperIII.Corollary312.Ind2RestrictionWitness
 import IUT.PaperIII.Corollary312.Ind2TensorTransport
@@ -107,6 +111,7 @@ import IUT.PaperIV.LocalFields.TensorIndex
 import IUT.PaperIV.LocalFields.TensorLogShell
 import IUT.PaperIV.LocalFields.TensorLogShellMany
 import IUT.PaperIV.LocalFields.Tower
+import IUT.PaperIV.LocalFields.UnitTorsionQuotientContent
 import IUT.PaperIV.LocalFields.UnitVolume
 import IUT.PaperIV.LocalFields.VolumeBridge
 import IUT.PaperIV.Proposition1_2

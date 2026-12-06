@@ -2754,7 +2754,17 @@
       "IUT3.Rem3_1_1.frag.splitWitness_fullFiber",
       "IUT3.Rem3_1_1.frag.splitWitness_degreeSum",
       "IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite",
-      "IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard"
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_scalar",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_spectral",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_integerMatch",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_residueDegree",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionValuationPrime",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionPrimeIdeal",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_ramification",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_degree",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_local",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_degreeSum"
     ]
   },
   "IUT3.Rem3_1_1.frag.wpkt_e_weighted": {
@@ -4077,7 +4087,11 @@
       "IUT3.Prop3_9.i.frag.admNFRegion_log",
       "IUT3.Prop3_9.i.frag.nfIdeal_log_absNorm_rat_prime",
       "IUT3.Prop3_9.i.frag.pnorm_slot_shift",
-      "IUT3.Prop3_9.i.frag.pnorm_weighted_slot_shift"
+      "IUT3.Prop3_9.i.frag.pnorm_weighted_slot_shift",
+      "IUT3.Prop3_9.i.frag.finitePlaceCompletion_map_self_prime",
+      "IUT3.Prop3_9.i.frag.finitePlaceCompletion_map_other_prime",
+      "IUT3.Prop3_9.i.frag.finitePlaceCompletion_extended_eq_zpow",
+      "IUT3.Prop3_9.i.frag.finitePlaceCompletionMatch_carrier"
     ]
   },
   "IUT3.Prop3_9.i.frag.packet_normalization": {
@@ -4481,7 +4495,9 @@
       "IUT3.Prop3_9.iii.frag.nfIdeal_admNFDegree",
       "IUT3.Prop3_9.iii.frag.nfIdeal_admNFFamily_theta",
       "IUT3.Prop3_9.iii.frag.splitWitness_support",
-      "IUT3.Prop3_9.iii.frag.splitWitness_theta"
+      "IUT3.Prop3_9.iii.frag.splitWitness_theta",
+      "IUT3.Prop3_9.iii.frag.finitePlaceCompletionMatch_theta",
+      "IUT3.Prop3_9.iii.frag.finitePlaceCompletionMatch_splitTheta"
     ]
   },
   "IUT3.Prop3_9.iii.frag.globalLogVolume": {
@@ -9873,7 +9889,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.admNFWeights",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesNumberField",
     "covers": "Model of the single-label coefficient of Remark 3.1.1 (ii) in the identity intermediate tower.",
-    "not_covered": "The local fields and fractional ideals are chosen here. There is no identification with the completions and fractional ideals of a common number field or with the regions of the papers.",
+    "not_covered": "This declaration concerns supplied fields and regions. For actual completions and extended fractional ideal carriers, see finitePlaceCompletionMatch_carrier and finitePlaceCompletionMatch_theta. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "NOT_EXTRACTED",
     "obligations": [],
@@ -9905,7 +9921,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.admNFRegion_log",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesNumberField",
     "covers": "A raw local logarithm for the compact open ideal model contributing to the normalization of Proposition 3.9 (i).",
-    "not_covered": "The local fields and fractional ideals are chosen here. There is no identification with the completions and fractional ideals of a common number field or with the regions of the papers.",
+    "not_covered": "This declaration concerns supplied fields and regions. For actual completions and extended fractional ideal carriers, see finitePlaceCompletionMatch_carrier and finitePlaceCompletionMatch_theta. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": [],
@@ -9937,7 +9953,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.admNFFamily",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesNumberField",
     "covers": "Model of the domain and the finite support condition of Proposition 3.9 (i) and (iii).",
-    "not_covered": "The local fields and fractional ideals are chosen here. There is no identification with the completions and fractional ideals of a common number field or with the regions of the papers.",
+    "not_covered": "This declaration concerns supplied fields and regions. For actual completions and extended fractional ideal carriers, see finitePlaceCompletionMatch_carrier and finitePlaceCompletionMatch_theta. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "NOT_EXTRACTED",
     "obligations": [],
@@ -9968,7 +9984,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.admNFFamily_theta",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesNumberField",
     "covers": "Model of the finite sum in Proposition 3.9 (iii), with the identity-tower weights from Remark 3.1.1 (ii).",
-    "not_covered": "The local fields and fractional ideals are chosen here. There is no identification with the completions and fractional ideals of a common number field or with the regions of the papers.",
+    "not_covered": "This declaration concerns supplied fields and regions. For actual completions and extended fractional ideal carriers, see finitePlaceCompletionMatch_carrier and finitePlaceCompletionMatch_theta. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": [],
@@ -10000,7 +10016,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.admNFDegree_le",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesNumberField",
     "covers": "A comparison for model ideals using the weighted sum, not a comparison of the regions of the papers.",
-    "not_covered": "The local fields and fractional ideals are chosen here. There is no identification with the completions and fractional ideals of a common number field or with the regions of the papers.",
+    "not_covered": "This declaration concerns supplied fields and regions. For actual completions and extended fractional ideal carriers, see finitePlaceCompletionMatch_carrier and finitePlaceCompletionMatch_theta. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": [],
@@ -10034,7 +10050,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.admNFFamily_conclusion",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesNumberField",
     "covers": "Uses the sign requirement on page 174 in a comparison of model ideals only.",
-    "not_covered": "The local fields and fractional ideals are chosen here. There is no identification with the completions and fractional ideals of a common number field or with the regions of the papers.",
+    "not_covered": "This declaration concerns supplied fields and regions. For actual completions and extended fractional ideal carriers, see finitePlaceCompletionMatch_carrier and finitePlaceCompletionMatch_theta. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": [],
@@ -10207,7 +10223,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.nfIdeal_sum_ramification_inertia",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesIdealDegree",
     "covers": "Arithmetic input to the denominator of the single-label identity-tower normalization associated with Remark 3.1.1 (ii).",
-    "not_covered": "No identification with the degree of a completion and no construction of tensor packets.",
+    "not_covered": "The exact local degree is a separate result, finitePlaceCompletionMatch_degree. There is no construction of tensor packets.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": []
@@ -10279,7 +10295,7 @@
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "CONDITIONALLY_VERIFIED",
     "obligations": [
-      "`nfIdealLocalMatch` is assumed for the supplied fields. Its realization on actual finite-place completions is not checked in Lean."
+      "`nfIdealLocalMatch` is assumed for the supplied fields. `finitePlaceCompletionMatch_local` proves the separate instance for actual completions."
     ]
   },
   "IUT3.Prop3_9.iii.frag.nfIdeal_admNFDegree": {
@@ -10306,7 +10322,7 @@
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "CONDITIONALLY_VERIFIED",
     "obligations": [
-      "`nfIdealLocalMatch` is assumed for the supplied fields. Its realization on actual finite-place completions is not checked in Lean."
+      "`nfIdealLocalMatch` is assumed for the supplied fields. `finitePlaceCompletionMatch_local` proves the separate instance for actual completions."
     ]
   },
   "IUT3.Prop3_9.iii.frag.nfIdeal_admNFFamily_theta": {
@@ -10335,7 +10351,7 @@
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "CONDITIONALLY_VERIFIED",
     "obligations": [
-      "`nfIdealLocalMatch` is assumed for the supplied fields. Its realization on actual finite-place completions is not checked in Lean."
+      "`nfIdealLocalMatch` is assumed for the supplied fields. `finitePlaceCompletionMatch_local` proves the separate instance for actual completions."
     ]
   },
   "IUT3.Prop3_9.i.frag.pnorm_slot_shift": {
@@ -10494,7 +10510,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fiber_ef",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
     "covers": "Computes the global arithmetic inputs for the weight denominator in the single-label identity-tower setting.",
-    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "not_covered": "No identification with source packets or arithmetic line bundles. The supplied fields and regions are not identified with completions or their extended ideals. The distinct theorem finitePlaceCompletionMatch_splitTheta gives the same value for (5) using the two actual completions, without identifying either supplied field with a completion. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": []
@@ -10514,7 +10530,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fiber_card",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
     "covers": "Tests a full two-prime fiber in the setting motivated by the normalized weight.",
-    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "not_covered": "No identification with source packets or arithmetic line bundles. The supplied fields and regions are not identified with completions or their extended ideals. The distinct theorem finitePlaceCompletionMatch_splitTheta gives the same value for (5) using the two actual completions, without identifying either supplied field with a completion. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": [],
@@ -10537,7 +10553,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_residueDegree",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
     "covers": "Computes one local input of the numerical match for the supplied-field witness.",
-    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "not_covered": "No identification with source packets or arithmetic line bundles. The supplied fields and regions are not identified with completions or their extended ideals. The distinct theorem finitePlaceCompletionMatch_splitTheta gives the same value for (5) using the two actual completions, without identifying either supplied field with a completion. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": []
@@ -10557,7 +10573,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_localMatch",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
     "covers": "Discharges the arithmetic matching input for the normalized weight on this fiber.",
-    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "not_covered": "No identification with source packets or arithmetic line bundles. The supplied fields and regions are not identified with completions or their extended ideals. The distinct theorem finitePlaceCompletionMatch_splitTheta gives the same value for (5) using the two actual completions, without identifying either supplied field with a completion. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": []
@@ -10577,7 +10593,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fullFiber",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
     "covers": "Discharges full represented fiber coverage for this instance of the normalized weight.",
-    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "not_covered": "No identification with source packets or arithmetic line bundles. The supplied fields and regions are not identified with completions or their extended ideals. The distinct theorem finitePlaceCompletionMatch_splitTheta gives the same value for (5) using the two actual completions, without identifying either supplied field with a completion. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": []
@@ -10597,7 +10613,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_degreeSum",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
     "covers": "Verifies the denominator of the normalized weight in the single-label identity-tower setting.",
-    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "not_covered": "No identification with source packets or arithmetic line bundles. The supplied fields and regions are not identified with completions or their extended ideals. The distinct theorem finitePlaceCompletionMatch_splitTheta gives the same value for (5) using the two actual completions, without identifying either supplied field with a completion. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": []
@@ -10617,7 +10633,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_support",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
     "covers": "Discharges ideal support coverage for the finite global sum.",
-    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "not_covered": "No identification with source packets or arithmetic line bundles. The supplied fields and regions are not identified with completions or their extended ideals. The distinct theorem finitePlaceCompletionMatch_splitTheta gives the same value for (5) using the two actual completions, without identifying either supplied field with a completion. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": []
@@ -10639,7 +10655,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_theta",
     "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
     "covers": "Evaluates the finite weighted sum in the supplied-field setting motivated by Proposition 3.9.",
-    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "not_covered": "No identification with source packets or arithmetic line bundles. The supplied fields and regions are not identified with completions or their extended ideals. The distinct theorem finitePlaceCompletionMatch_splitTheta gives the same value for (5) using the two actual completions, without identifying either supplied field with a completion. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": []
@@ -10745,7 +10761,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionFinite",
     "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
     "covers": "Finiteness of a local field in the single-label identity-tower setting motivated by the local degrees in Remark 3.1.1 (ii).",
-    "not_covered": "Exact degree of the completion, selection of places, paper weights, and tensor packets.",
+    "not_covered": "This declaration proves finiteness. The exact degree is proved by finitePlaceCompletionMatch_degree. Selection of source places, source weights, and tensor packets are not identified. The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": []
@@ -10768,7 +10784,7 @@
     "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard",
     "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
     "covers": "Residue cardinality in the number-field input to the finite-place arithmetic setting associated with Remark 3.1.1 (ii).",
-    "not_covered": "Identification of the valuation subring with the integral closure of Z_p, matching of the local ramification index, and extension of fractional ideals.",
+    "not_covered": "Separate results prove the integer-ring and ramification matches (finitePlaceCompletionNorm_integerMatch and finitePlaceCompletionMatch_ramification) and the extension formula (finitePlaceCompletion_extended_eq_zpow). The packets of page 93 and their integral structures, the arithmetic line bundles, and the identification of the regions and normalized Haar log-volume with those of the papers remain open.",
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "obligations": [],
@@ -10778,5 +10794,399 @@
     "lemmas": [
       "IUT.PaperIII.Corollary312.finitePlaceCompletionResidueEquiv_mk"
     ]
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_scalar": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94 and 117"
+    },
+    "content": "The positively rescaled adic norm restricts to the usual p-adic norm under the constructed scalar map into the actual completion.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "The rational prime below v is p.",
+      "x belongs to the rational p-adic field."
+    ],
+    "conclusion": "The adic norm of the scalar image of x, raised to −log(p) / log(‖p‖_v), equals the p-adic norm of x.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionNorm_scalar",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionIntegers",
+    "covers": "Scalar normalization in an actual number-field completion, in the local-field setting motivated by Remark 3.1.1 (ii).",
+    "not_covered": "The weights, their selection of places, the exact degree of the completion, and log-volume comparisons from the papers.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_spectral": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94 and 117"
+    },
+    "content": "The spectral norm for the constructed scalar algebra on the actual completion is the positively rescaled adic norm.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "The rational prime below v is p.",
+      "x belongs to the actual completion at v."
+    ],
+    "conclusion": "The spectral norm of x equals ‖x‖_v raised to −log(p) / log(‖p‖_v).",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionNorm_spectral",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionIntegers",
+    "covers": "Comparison of two norms in the completion input to the local-field setting motivated by Remark 3.1.1 (ii).",
+    "not_covered": "A match with a supplied local field, the exact degree of the completion, source packets, and log-volume comparisons.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_integerMatch": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94 and 117"
+    },
+    "content": "The valuation subring and the integral closure of the p-adic integers have the same carrier inside the actual completion.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "The rational prime below v is p."
+    ],
+    "conclusion": "finitePlaceCompletionIntegerMatch holds for the constructed integer algebra.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionNorm_integerMatch",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionIntegers",
+    "covers": "The ring of integers of the actual completion in the local-field setting motivated by Remark 3.1.1 (ii).",
+    "not_covered": "Source packet integral structures, exact degree of the completion, and extension of fractional ideals.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_residueDegree": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94 and 117"
+    },
+    "content": "For the constructed scalar actions, the residue degree of the actual completion equals the global inertia degree at the place.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "The rational prime below v is p."
+    ],
+    "conclusion": "unitVolResidueDegree for the actual completion equals the inertia degree of v over ℤ.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionNorm_residueDegree",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionIntegers",
+    "covers": "The residue-degree component of the arithmetic local match in the setting motivated by Remark 3.1.1 (ii).",
+    "not_covered": "The global-to-local ramification-index match, exact degree of the completion, selection of places, and paper weights.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionValuationPrime": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94 and 117"
+    },
+    "content": "Compute the value of the rational prime in the actual adic completion.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "The rational prime below v is p."
+    ],
+    "conclusion": "The multiplicative valuation of p in K_v is exp(-e_v), where e_v is the global ramification index over the integers.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionValuationPrime",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionDegree",
+    "covers": "Adic valuation calculation for the local-field input associated with the weights of Remark 3.1.1 (ii).",
+    "not_covered": "Identification of the spectral norm, local dimension, and the source weights.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionPrimeIdeal": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94 and 117"
+    },
+    "content": "Compute the ideal generated by the rational prime in the completion's valuation subring.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "The rational prime below v is p."
+    ],
+    "conclusion": "The ideal generated by p is the e_vth power of the maximal ideal of the valuation subring of K_v.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionPrimeIdeal",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionDegree",
+    "covers": "Principal rational-prime ideal in the number-field input associated with Remark 3.1.1 (ii).",
+    "not_covered": "Comparison with the integral closure of the p-adic integers, extension of global fractional ideals, and the source weights.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Prop3_9.i.frag.finitePlaceCompletion_map_self_prime": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.i",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 115",
+      "pages_read": "rendered and checked: pages 94, 115, and 117"
+    },
+    "content": "Extension of a height-one prime into the valuation subring of its own completion.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers."
+    ],
+    "conclusion": "The ideal map sends v to the maximal ideal of the completion's valuation subring.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletion_map_self_prime",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionIdealExtension",
+    "covers": "Local arithmetic in the single-label setting motivated by the nonarchimedean normalization.",
+    "not_covered": "The integer-ring comparison and the source integral structures and regions.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Prop3_9.i.frag.finitePlaceCompletion_map_other_prime": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.i",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 115",
+      "pages_read": "rendered and checked: pages 94, 115, and 117"
+    },
+    "content": "Extension of a distinct height-one prime into the valuation subring of the completion at v.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "w is a height-one prime of the same ring and is distinct from v."
+    ],
+    "conclusion": "The ideal map sends w to the unit ideal of the completion's valuation subring.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletion_map_other_prime",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionIdealExtension",
+    "covers": "Local arithmetic in the single-label setting motivated by the nonarchimedean normalization.",
+    "not_covered": "The integer-ring comparison and the source integral structures and regions.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Prop3_9.i.frag.finitePlaceCompletion_extended_eq_zpow": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.i",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 115",
+      "pages_read": "rendered and checked: pages 94, 115, and 117"
+    },
+    "content": "Extension of a nonzero fractional ideal to the valuation subring of a finite-place completion.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "I is a nonzero fractional ideal of the ring of integers of K."
+    ],
+    "conclusion": "The extended fractional ideal is the integer power of the local maximal ideal given by the exponent of v in I.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletion_extended_eq_zpow",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionIdealExtension",
+    "covers": "Local ideal arithmetic, including negative exponents, in the single-label setting.",
+    "not_covered": "The integer-ring comparison and the source integral structures and regions.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_ramification": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 93, 94, 115, and 117"
+    },
+    "content": "Compare the local and global ramification indices in the actual adic completion.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "p is the rational prime below v."
+    ],
+    "conclusion": "The ramification index of the maximal ideal of the integral closure of the p-adic integers equals the global ramification index at v.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_ramification",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionMatch",
+    "covers": "Arithmetic input to the single-label identity-tower weights motivated by Remark 3.1.1 (ii).",
+    "not_covered": "No comparison with the packets, regions, arithmetic line bundles, or volume of the papers.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.finitePlaceCompletionRamification_of_integerMatch"
+    ]
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_degree": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 93, 94, 115, and 117"
+    },
+    "content": "Compute the p-adic dimension of the actual finite-place completion.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "p is the rational prime below v."
+    ],
+    "conclusion": "The local dimension equals the product of the global ramification index and inertia degree at v.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_degree",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionMatch",
+    "covers": "Arithmetic input to the single-label identity-tower weights motivated by Remark 3.1.1 (ii).",
+    "not_covered": "No comparison with the packets, regions, arithmetic line bundles, or volume of the papers.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.finitePlaceCompletionDegree_of_integerMatch"
+    ]
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_local": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 93, 94, 115, and 117"
+    },
+    "content": "Match the actual completions at places indexed by an embedding with the corresponding global data.",
+    "explicit_hypotheses": [
+      "K is a number field.",
+      "The indices embed into the height-one primes of the ring of integers of K."
+    ],
+    "conclusion": "The contracted prime, residue degree, and p-adic dimension satisfy nfIdealLocalMatch.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_local",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionMatch",
+    "covers": "Arithmetic input to the single-label identity-tower weights motivated by Remark 3.1.1 (ii).",
+    "not_covered": "No comparison with the packets, regions, arithmetic line bundles, or volume of the papers.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.finitePlaceCompletionLocalMatch"
+    ]
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_degreeSum": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 93, 94, 115, and 117"
+    },
+    "content": "Compute the sum of the local dimensions in each full represented fiber.",
+    "explicit_hypotheses": [
+      "K is a number field.",
+      "The indices embed into the height-one primes of the ring of integers of K.",
+      "The index type is finite.",
+      "The embedding covers each represented rational-prime fiber in full."
+    ],
+    "conclusion": "For each represented prime the local degree sum of the actual completions is the rational degree of K.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_degreeSum",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionMatch",
+    "covers": "Arithmetic input to the single-label identity-tower weights motivated by Remark 3.1.1 (ii).",
+    "not_covered": "No comparison with the packets, regions, arithmetic line bundles, or volume of the papers.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.finitePlaceCompletionLocalDegreeSum"
+    ]
+  },
+  "IUT3.Prop3_9.i.frag.finitePlaceCompletionMatch_carrier": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.i",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 115",
+      "pages_read": "rendered and checked: pages 93, 94, 115, and 117"
+    },
+    "content": "Identify the carrier of the actual extended fractional ideal with the admissible region.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "p is the rational prime below v.",
+      "I is a nonzero fractional ideal of the ring of integers of K."
+    ],
+    "conclusion": "The extended ideal carrier is admNFRegion at the signed exponent of v in I.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_carrier",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionMatch",
+    "covers": "Local fractional ideal regions with integer-ring normalization, motivated by Proposition 3.9 (i).",
+    "not_covered": "No comparison with the packets, regions, arithmetic line bundles, or volume of the papers.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.finitePlaceCompletion_extended_carrier"
+    ]
+  },
+  "IUT3.Prop3_9.iii.frag.finitePlaceCompletionMatch_theta": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.iii",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 117",
+      "pages_read": "rendered and checked: pages 93, 94, 115, and 117"
+    },
+    "content": "Compute the weighted log-volume of the actual extended fractional ideal carriers.",
+    "explicit_hypotheses": [
+      "K is a number field.",
+      "The indices embed into the height-one primes of the ring of integers of K.",
+      "The index type is finite.",
+      "The embedding covers each represented rational-prime fiber in full.",
+      "I is a nonzero fractional ideal of the ring of integers of K.",
+      "The embedding covers the support of I.",
+      "j assigns an arbitrary integer comparison exponent at each index."
+    ],
+    "conclusion": "With the weights and local measures of admNFFamily the global log-volume is the negative real log absolute ideal norm divided by the rational degree of K.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_theta",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionMatch",
+    "covers": "Finite-place calculation in the admissible family motivated by Proposition 3.9 (iii).",
+    "not_covered": "No comparison with the packets, regions, arithmetic line bundles, or volume of the papers.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.finitePlaceCompletion_extended_theta"
+    ]
+  },
+  "IUT3.Prop3_9.iii.frag.finitePlaceCompletionMatch_splitTheta": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.iii",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 117",
+      "pages_read": "rendered and checked: pages 93, 94, 115, and 117"
+    },
+    "content": "Evaluate the principal ideal (5) with both actual completions of the fourth cyclotomic field over 5.",
+    "explicit_hypotheses": [
+      "j assigns an arbitrary integer comparison exponent at each index."
+    ],
+    "conclusion": "The weighted global log-volume of the actual extension carriers is minus log 5.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_splitTheta",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionMatch",
+    "covers": "Finite-place calculation in the admissible family motivated by Proposition 3.9 (iii).",
+    "not_covered": "No comparison with the packets, regions, arithmetic line bundles, or volume of the papers.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
   }
 }

@@ -23,9 +23,10 @@ supplied content is assumed.
 
 ## Not proved
 
-* Proposition 5.7 (i)(c): for a nonempty compact open subset of the units on which the
-  local logarithm is injective, its log-volume equals that of its image under the logarithm.
-  The induced volume on the torsion quotient used in IUT IV, page 14, is also not constructed.
+* `LogCompactOpenVolume.lean` proves logarithm compatibility on nonempty compact open
+  subsets of the units of one field on which the logarithm is injective.
+  `UnitTorsionQuotientContent.lean` constructs the quotient content on compact opens
+  of the one-field torsion quotient. Unrestricted opens are not treated.
 * The packet assertion of IUT IV Proposition 1.4 (i): identification of the source
   log-volume on general compact open tensor packet regions with `padicPacketMuLog`.
 * Proposition 5.8 (iii): reconstruction of the compact open domain and the log-volume

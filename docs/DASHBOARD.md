@@ -19,7 +19,7 @@ A statement counts as formalized only when one Lean declaration states its entir
 | Statement records proved in full, conditionally (named hypotheses) | 0 |
 | Fragments checked in Lean, unconditionally | 204 |
 | Fragments checked in Lean, conditionally | 54 |
-| Model tests (fragments that test a model or an example, not a step of the papers; scope model_test) | 206 |
+| Model tests (fragments that test a model or an example, not a step of the papers; scope model_test) | 225 |
 | Records (statements and fragments) whose declaration is a definition, structure or other non-theorem typed in Lean (never counted as proved) | 91 |
 | Parents with at least one checked fragment (not counted as formalized) | 46 |
 | Obligation entries (items of the obligations lists, open claims and notes alike) | 1009 |
@@ -159,6 +159,10 @@ Each row is one Lean lemma that checks a piece of the parent named. The parent k
 | `IUT3.Prop3_5.frag.padic_chain` | `IUT3.Prop3_5` | `IUT.PaperIII.Corollary312.padic_logUnitIterateRegion_one` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Prop3_5.frag.padic_upper_semi` | `IUT3.Prop3_5` | `IUT.PaperIII.Corollary312.padicLogShell_contains_logUnitIterateRegion` | theorem | KERNEL_VERIFIED |  |
 | `IUT3.Prop3_9.i.frag.admNFRegion_log` | `IUT3.Prop3_9.i` | `IUT.PaperIII.Corollary312.admNFRegion_log` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Prop3_9.i.frag.finitePlaceCompletionMatch_carrier` | `IUT3.Prop3_9.i` | `IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_carrier` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Prop3_9.i.frag.finitePlaceCompletion_extended_eq_zpow` | `IUT3.Prop3_9.i` | `IUT.PaperIII.Corollary312.finitePlaceCompletion_extended_eq_zpow` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Prop3_9.i.frag.finitePlaceCompletion_map_other_prime` | `IUT3.Prop3_9.i` | `IUT.PaperIII.Corollary312.finitePlaceCompletion_map_other_prime` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Prop3_9.i.frag.finitePlaceCompletion_map_self_prime` | `IUT3.Prop3_9.i` | `IUT.PaperIII.Corollary312.finitePlaceCompletion_map_self_prime` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Prop3_9.i.frag.nfIdeal_log_absNorm_rat_prime` | `IUT3.Prop3_9.i` | `IUT.PaperIII.Corollary312.nfIdeal_log_absNorm_rat_prime` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Prop3_9.i.frag.packet_normalization` | `IUT3.Prop3_9.i` | `IUT.Prerequisites.PadicVolume.padicMuLog_smul` | theorem | KERNEL_VERIFIED |  |
 | `IUT3.Prop3_9.i.frag.pk_local_packet_normalization` | `IUT3.Prop3_9.i` | `IUT.PaperIV.LocalFields.packet_muLog_normalization` | theorem | KERNEL_VERIFIED | model test |
@@ -181,6 +185,8 @@ Each row is one Lean lemma that checks a piece of the parent named. The parent k
 | `IUT3.Prop3_9.iii.frag.admNFFamily_theta` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.admNFFamily_theta` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Prop3_9.iii.frag.admNFFamily` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.admNFFamily` | definition | NOT_EXTRACTED | model test |
 | `IUT3.Prop3_9.iii.frag.admThetaLogVolume_eq_real_sum` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum` | theorem | KERNEL_VERIFIED |  |
+| `IUT3.Prop3_9.iii.frag.finitePlaceCompletionMatch_splitTheta` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_splitTheta` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Prop3_9.iii.frag.finitePlaceCompletionMatch_theta` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_theta` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Prop3_9.iii.frag.globalLogVolume_mono` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.globalLogVolume_mono` | theorem | KERNEL_VERIFIED |  |
 | `IUT3.Prop3_9.iii.frag.globalLogVolume` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.globalLogVolume` | definition | NOT_EXTRACTED |  |
 | `IUT3.Prop3_9.iii.frag.nfIdeal_admNFDegree` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.nfIdeal_admNFDegree` | theorem | CONDITIONALLY_VERIFIED | model test |
@@ -190,7 +196,17 @@ Each row is one Lean lemma that checks a piece of the parent named. The parent k
 | `IUT3.Prop3_9.iii.frag.splitWitness_theta` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.splitWitness_theta` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Rem3_1_1.frag.admNFWeights` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.admNFWeights` | definition | NOT_EXTRACTED | model test |
 | `IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionFinite` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_degreeSum` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_degreeSum` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_degree` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_degree` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_local` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_local` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionMatch_ramification` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionMatch_ramification` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_integerMatch` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionNorm_integerMatch` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_residueDegree` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionNorm_residueDegree` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_scalar` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionNorm_scalar` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionNorm_spectral` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionNorm_spectral` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionPrimeIdeal` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionPrimeIdeal` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionValuationPrime` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionValuationPrime` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.nfIdeal_admNFLocalDegreeSum` | theorem | CONDITIONALLY_VERIFIED | model test |
 | `IUT3.Rem3_1_1.frag.nfIdeal_sum_ramification_inertia` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.nfIdeal_sum_ramification_inertia` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Rem3_1_1.frag.splitWitness_degreeSum` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.splitWitness_degreeSum` | theorem | KERNEL_VERIFIED | model test |
@@ -495,6 +511,9 @@ Each row is one Lean lemma that checks a piece of the parent named. The parent k
 | `IUT4.Prop1_4.frag.tlsm_iv` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.tlsm_prop1_4_iv` | theorem | KERNEL_VERIFIED |  |
 | `IUT4.Prop1_4.frag.tord_many_mulog` | `IUT4.Prop1_4` | `IUT.Audit.TensorOrderIndexMany.tOrdMany_muLog` | theorem | KERNEL_VERIFIED | model test |
 | `IUT4.Prop1_4.frag.tord_mulog_galois` | `IUT4.Prop1_4` | `IUT.Audit.TensorOrderIndex.tOrdIdx_muLog_galois` | theorem | KERNEL_VERIFIED | model test |
+| `IUT4.Prop1_4.frag.unit_torsion_content` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.unitTqContent_eq_log` | theorem | KERNEL_VERIFIED | model test |
+| `IUT4.Prop1_4.frag.unit_torsion_partition` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.unitTq_hasPartition` | theorem | KERNEL_VERIFIED | model test |
+| `IUT4.Prop1_4.frag.unit_torsion_subtraction` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.unitTqFull_log` | theorem | KERNEL_VERIFIED | model test |
 | `IUT4.Prop1_4.frag.uv_card_torsion` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.unitVol_card_torsion` | theorem | KERNEL_VERIFIED |  |
 | `IUT4.Prop1_4.frag.uv_ii_card` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.unitVol_muLog_logUnit_eq_card` | theorem | KERNEL_VERIFIED |  |
 | `IUT4.Prop1_4.frag.uv_ii_of_card` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.unitVol_muLog_logUnit_eq_of_card` | theorem | CONDITIONALLY_VERIFIED |  |
@@ -635,7 +654,7 @@ One table per kind of record, so that no table adds fragments to statements: ful
 
 | Status | IUT1 | IUT2 | IUT3 | IUT4 |
 |---|---|---|---|---|
-| STATEMENT_FORMALIZED | 30 | 33 | 137 | 349 |
+| STATEMENT_FORMALIZED | 30 | 33 | 153 | 352 |
 
 ## Proof status
 
@@ -667,7 +686,7 @@ One table per kind of record, so that no table adds fragments to statements: ful
 |---|---|---|---|---|
 | NOT_EXTRACTED | 27 | 1 | 20 | 37 |
 | CONDITIONALLY_VERIFIED | 0 | 3 | 31 | 38 |
-| KERNEL_VERIFIED | 3 | 29 | 86 | 274 |
+| KERNEL_VERIFIED | 3 | 29 | 102 | 277 |
 
 Statement status NOT_EXTRACTED means that the statement is not yet recorded to the standard of an extracted statement (content, hypotheses and conclusion from pages read); the record may already hold partial content. Proof status NOT_EXTRACTED means that no proof has been recorded to that standard, and it is also the proof status of a record whose Lean declaration is a definition. 172 statement records have a statement status other than NOT_EXTRACTED and proof status NOT_EXTRACTED.
 
@@ -842,7 +861,7 @@ None.
 
 ## Trust checks on the Lean library
 
-Modules checked: 142. Allowed axioms: Classical.choice, Quot.sound, propext.
+Modules checked: 147. Allowed axioms: Classical.choice, Quot.sound, propext.
 
 Unauthorized axioms:
 
