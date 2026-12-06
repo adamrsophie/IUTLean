@@ -24,7 +24,11 @@ The hull is taken after splitting and uses the spectral norms and the normalizat
 
 * The realization of the reconstructed summands at these finite levels, the compatible
   family lifts, and the pure tensor formula for the reconstructed packet automorphisms.
-  In particular, `ind2Restricts` is assumed for the supplied action.
+  In particular, `ind2Restricts` is assumed in the general hull theorem.
+  The quadratic example `ind2RestrictionWitness_five`
+  satisfies the restriction for identity and global negation, but not after
+  adjoining a single-output sign flip. It does not identify the reconstructed action or
+  discharge the class field premise of the general result.
 * The identification of actual packet containers and pilot regions in these coordinates.
   Hull invariance does not identify or establish stability of an actual container.
 -/

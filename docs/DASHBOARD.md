@@ -19,11 +19,11 @@ A statement counts as formalized only when one Lean declaration states its entir
 | Statement records proved in full, conditionally (named hypotheses) | 0 |
 | Fragments checked in Lean, unconditionally | 204 |
 | Fragments checked in Lean, conditionally | 54 |
-| Model tests (fragments that test a model or an example, not a step of the papers; scope model_test) | 186 |
+| Model tests (fragments that test a model or an example, not a step of the papers; scope model_test) | 206 |
 | Records (statements and fragments) whose declaration is a definition, structure or other non-theorem typed in Lean (never counted as proved) | 91 |
 | Parents with at least one checked fragment (not counted as formalized) | 46 |
-| Obligation entries (items of the obligations lists, open claims and notes alike) | 1008 |
-| Records with at least one obligation entry | 687 |
+| Obligation entries (items of the obligations lists, open claims and notes alike) | 1009 |
+| Records with at least one obligation entry | 688 |
 | Statement records with an ambiguity (status INTERPRETATION_AMBIGUOUS or a nonempty ambiguities list) | 348 |
 | Statement records with proof status BLOCKED_BY_EXTERNAL_THEOREM | 122 |
 | External bibliography keys cited by critical-path statements | 51 |
@@ -144,6 +144,9 @@ Each row is one Lean lemma that checks a piece of the parent named. The parent k
 | `IUT3.Cor3_12.StepX.frag.smul_hull_orbitUnion` | `IUT3.Cor3_12.StepX` | `IUT.PaperIII.Corollary312.IndeterminacyOrbit.smul_hull_orbitUnion` | theorem | CONDITIONALLY_VERIFIED |  |
 | `IUT3.Cor3_12.StepXI.f.frag.example_global_not_placewise` | `IUT3.Cor3_12.StepXI.f` | `IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_not_placewise` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Cor3_12.StepXI.f.frag.logVolumeComparison_of_containment` | `IUT3.Cor3_12.StepXI.f` | `IUT.PaperIII.Corollary312.ComparisonSetting.logVolumeComparison_of_containment` | theorem | CONDITIONALLY_VERIFIED |  |
+| `IUT3.Cor3_12.StepXI.f.frag.model_comparison_assembly` | `IUT3.Cor3_12.StepXI.f` | `IUT.PaperIII.Corollary312.modelComparisonAssembly` | theorem | CONDITIONALLY_VERIFIED | model test |
+| `IUT3.Cor3_12.StepXI.f.frag.model_comparison_split_strict` | `IUT3.Cor3_12.StepXI.f` | `IUT.PaperIII.Corollary312.modelSplitStrict` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Cor3_12.StepXI.f.frag.model_projection_containment` | `IUT3.Cor3_12.StepXI.f` | `IUT.PaperIII.Corollary312.modelPilot_subset_pktHull` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Cor3_12.StepXI.f.frag.stepXIf_inclusion_iff_inequality` | `IUT3.Cor3_12.StepXI.f` | `IUT.PaperIII.Corollary312.stepXIf_inclusion_iff_inequality` | theorem | CONDITIONALLY_VERIFIED |  |
 | `IUT3.Def1_1.frag.log_shell_Qp` | `IUT3.Def1_1` | `IUT.Prerequisites.PadicLog.padicLogShell_eq_range_coe` | theorem | KERNEL_VERIFIED |  |
 | `IUT3.Def1_1.frag.log_shell_model` | `IUT3.Def1_1` | `IUT.PaperIV.LocalFields.extLogShell_bounds` | theorem | KERNEL_VERIFIED |  |
@@ -183,9 +186,19 @@ Each row is one Lean lemma that checks a piece of the parent named. The parent k
 | `IUT3.Prop3_9.iii.frag.nfIdeal_admNFDegree` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.nfIdeal_admNFDegree` | theorem | CONDITIONALLY_VERIFIED | model test |
 | `IUT3.Prop3_9.iii.frag.nfIdeal_admNFFamily_theta` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.nfIdeal_admNFFamily_theta` | theorem | CONDITIONALLY_VERIFIED | model test |
 | `IUT3.Prop3_9.iii.frag.nfIdeal_log_absNorm` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.nfIdeal_log_absNorm` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Prop3_9.iii.frag.splitWitness_support` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.splitWitness_support` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Prop3_9.iii.frag.splitWitness_theta` | `IUT3.Prop3_9.iii` | `IUT.PaperIII.Corollary312.splitWitness_theta` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Rem3_1_1.frag.admNFWeights` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.admNFWeights` | definition | NOT_EXTRACTED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionFinite` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.nfIdeal_admNFLocalDegreeSum` | theorem | CONDITIONALLY_VERIFIED | model test |
 | `IUT3.Rem3_1_1.frag.nfIdeal_sum_ramification_inertia` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.nfIdeal_sum_ramification_inertia` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.splitWitness_degreeSum` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.splitWitness_degreeSum` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.splitWitness_fiber_card` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.splitWitness_fiber_card` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.splitWitness_fiber_ef` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.splitWitness_fiber_ef` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.splitWitness_fullFiber` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.splitWitness_fullFiber` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.splitWitness_localMatch` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.splitWitness_localMatch` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Rem3_1_1.frag.splitWitness_residueDegree` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.splitWitness_residueDegree` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Rem3_1_1.frag.wpc_product_weights` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.wPc_weight_dim` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Rem3_1_1.frag.wpkt_e_weighted` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.wPkt_EMeasure_log` | theorem | KERNEL_VERIFIED |  |
 | `IUT3.Rem3_1_1.frag.wpkt_warning_model` | `IUT3.Rem3_1_1` | `IUT.PaperIII.Corollary312.wPkt_warning_iff` | theorem | KERNEL_VERIFIED | model test |
@@ -226,6 +239,8 @@ Each row is one Lean lemma that checks a piece of the parent named. The parent k
 | `IUT3.Thm3_11.i.Ind2.frag.tensor_block_scalar` | `IUT3.Thm3_11.i.Ind2` | `IUT.PaperIII.Corollary312.ind2PacketAction_block` | theorem | CONDITIONALLY_VERIFIED | model test |
 | `IUT3.Thm3_11.i.Ind2.frag.tensor_orbit_hull` | `IUT3.Thm3_11.i.Ind2` | `IUT.PaperIII.Corollary312.ind2Restricts_orbitHull` | theorem | CONDITIONALLY_VERIFIED | model test |
 | `IUT3.Thm3_11.i.Ind2.frag.tensor_pure_action` | `IUT3.Thm3_11.i.Ind2` | `IUT.PaperIII.Corollary312.ind2PacketAction_tprod` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_range` | `IUT3.Thm3_11.i.Ind2` | `IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range` | theorem | KERNEL_VERIFIED | model test |
+| `IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_witness_five` | `IUT3.Thm3_11.i.Ind2` | `IUT.PaperIII.Corollary312.ind2RestrictionWitness_five` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Thm3_11.i.Ind2.frag.tensor_split_scalar` | `IUT3.Thm3_11.i.Ind2` | `IUT.PaperIII.Corollary312.ind2PacketAction_split` | theorem | CONDITIONALLY_VERIFIED | model test |
 | `IUT3.Thm3_11.i.Ind2.frag.tensor_split_sign` | `IUT3.Thm3_11.i.Ind2` | `IUT.PaperIII.Corollary312.ind2Sharpness_five` | theorem | KERNEL_VERIFIED | model test |
 | `IUT3.Thm3_11.ii.Ind3.frag.VerticalRegionFamily` | `IUT3.Thm3_11.ii.Ind3` | `IUT.PaperIII.Corollary312.VerticalRegionFamily` | structure | NOT_EXTRACTED |  |
@@ -434,6 +449,7 @@ Each row is one Lean lemma that checks a piece of the parent named. The parent k
 | `IUT4.Prop1_4.frag.iii_second` | `IUT4.Prop1_4` | `IUT.PaperIV.Proposition1_4.iii_second` | theorem | CONDITIONALLY_VERIFIED |  |
 | `IUT4.Prop1_4.frag.locdisc_mulog_galois` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.locDisc_muLog_galois` | theorem | KERNEL_VERIFIED | model test |
 | `IUT4.Prop1_4.frag.logUnit_bounds` | `IUT4.Prop1_4` | `IUT.Prerequisites.PadicVolume.padicMuLog_logUnit_bounds` | theorem | KERNEL_VERIFIED |  |
+| `IUT4.Prop1_4.frag.log_content` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.logContent_eq` | theorem | KERNEL_VERIFIED | model test |
 | `IUT4.Prop1_4.frag.many_muLog_average` | `IUT4.Prop1_4` | `IUT.Audit.TensorOrderIndexAllowance.tOrdAllow_muLog_avg` | theorem | KERNEL_VERIFIED | model test |
 | `IUT4.Prop1_4.frag.many_muLog_different` | `IUT4.Prop1_4` | `IUT.Audit.TensorOrderIndexAllowance.tOrdAllow_muLog` | theorem | KERNEL_VERIFIED | model test |
 | `IUT4.Prop1_4.frag.measure_smul` | `IUT4.Prop1_4` | `IUT.Prerequisites.PadicVolume.padicVol_measure_smul` | theorem | KERNEL_VERIFIED |  |
@@ -444,6 +460,10 @@ Each row is one Lean lemma that checks a piece of the parent named. The parent k
 | `IUT4.Prop1_4.frag.muLog_def` | `IUT4.Prop1_4` | `IUT.Prerequisites.PadicVolume.padicMuLog` | definition | NOT_EXTRACTED |  |
 | `IUT4.Prop1_4.frag.muLog_degenerate_domain` | `IUT4.Prop1_4` | `IUT.Prerequisites.PadicVolume.padicMuLogE_eq_bot_iff` | theorem | KERNEL_VERIFIED | model test |
 | `IUT4.Prop1_4.frag.muLog_laws` | `IUT4.Prop1_4` | `IUT.Prerequisites.PadicVolume.padicMuLog_p_zpow_smul` | theorem | KERNEL_VERIFIED |  |
+| `IUT4.Prop1_4.frag.packet_compact_open_content` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.packetContent_eq_haar` | theorem | KERNEL_VERIFIED | model test |
+| `IUT4.Prop1_4.frag.packet_content_coordinate_test` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.packetContent_coordinate_test` | theorem | KERNEL_VERIFIED | model test |
+| `IUT4.Prop1_4.frag.packet_content_rectangle` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.packetContent_log_rectangle` | theorem | KERNEL_VERIFIED | model test |
+| `IUT4.Prop1_4.frag.packet_content_transport` | `IUT4.Prop1_4` | `IUT.PaperIV.LocalFields.packetContent_log_transport` | theorem | KERNEL_VERIFIED | model test |
 | `IUT4.Prop1_4.frag.packet` | `IUT4.Prop1_4` | `IUT.Prerequisites.PadicVolume.padicPacketMuLog_p_zpow_smul` | theorem | KERNEL_VERIFIED |  |
 | `IUT4.Prop1_4.frag.padicPosFiniteSet` | `IUT4.Prop1_4` | `IUT.Prerequisites.PadicVolume.padicPFMuLog_mono` | theorem | KERNEL_VERIFIED | model test |
 | `IUT4.Prop1_4.frag.padic_base` | `IUT4.Prop1_4` | `IUT.Prerequisites.PadicVolume.padicVol_padic_p_zpow` | theorem | KERNEL_VERIFIED |  |
@@ -615,7 +635,7 @@ One table per kind of record, so that no table adds fragments to statements: ful
 
 | Status | IUT1 | IUT2 | IUT3 | IUT4 |
 |---|---|---|---|---|
-| STATEMENT_FORMALIZED | 30 | 33 | 122 | 344 |
+| STATEMENT_FORMALIZED | 30 | 33 | 137 | 349 |
 
 ## Proof status
 
@@ -646,8 +666,8 @@ One table per kind of record, so that no table adds fragments to statements: ful
 | Status | IUT1 | IUT2 | IUT3 | IUT4 |
 |---|---|---|---|---|
 | NOT_EXTRACTED | 27 | 1 | 20 | 37 |
-| CONDITIONALLY_VERIFIED | 0 | 3 | 30 | 38 |
-| KERNEL_VERIFIED | 3 | 29 | 72 | 269 |
+| CONDITIONALLY_VERIFIED | 0 | 3 | 31 | 38 |
+| KERNEL_VERIFIED | 3 | 29 | 86 | 274 |
 
 Statement status NOT_EXTRACTED means that the statement is not yet recorded to the standard of an extracted statement (content, hypotheses and conclusion from pages read); the record may already hold partial content. Proof status NOT_EXTRACTED means that no proof has been recorded to that standard, and it is also the proof status of a record whose Lean declaration is a definition. 172 statement records have a statement status other than NOT_EXTRACTED and proof status NOT_EXTRACTED.
 
@@ -822,7 +842,7 @@ None.
 
 ## Trust checks on the Lean library
 
-Modules checked: 136. Allowed axioms: Classical.choice, Quot.sound, propext.
+Modules checked: 142. Allowed axioms: Classical.choice, Quot.sound, propext.
 
 Unauthorized axioms:
 

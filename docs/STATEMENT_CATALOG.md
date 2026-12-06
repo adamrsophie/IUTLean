@@ -603,8 +603,16 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | `IUT3.Prop3_1` | Proposition | Local Holomorphic Tensor Packets | 92 to 93 | EXTRACTED | EXTRACTED |  | yes |
 | `IUT3.Rem3_1_1` | Remark |  | 93 to 97 | EXTRACTED | EXTRACTED |  | yes |
 | &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.admNFWeights` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | NOT_EXTRACTED | `IUT.PaperIII.Corollary312.admNFWeights` |  |
+| &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.finitePlaceCompletionFinite` |  |
+| &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard` |  |
 | &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.nfIdeal_admNFLocalDegreeSum` |  |
 | &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.nfIdeal_sum_ramification_inertia` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.nfIdeal_sum_ramification_inertia` |  |
+| &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.splitWitness_degreeSum` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.splitWitness_degreeSum` |  |
+| &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.splitWitness_fiber_card` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.splitWitness_fiber_card` |  |
+| &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.splitWitness_fiber_ef` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.splitWitness_fiber_ef` |  |
+| &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.splitWitness_fullFiber` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.splitWitness_fullFiber` |  |
+| &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.splitWitness_localMatch` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.splitWitness_localMatch` |  |
+| &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.splitWitness_residueDegree` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.splitWitness_residueDegree` |  |
 | &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.wpc_product_weights` | fragment | (scope: model_test) | 94 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.wPc_weight_dim` |  |
 | &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.wpkt_e_weighted` | fragment |  | 96, 97 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.wPkt_EMeasure_log` |  |
 | &nbsp;&nbsp;`IUT3.Rem3_1_1.frag.wpkt_warning_model` | fragment | (scope: model_test) | 95 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.wPkt_warning_iff` |  |
@@ -678,6 +686,8 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.nfIdeal_admNFDegree` | fragment | (scope: model_test) | 117 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.nfIdeal_admNFDegree` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.nfIdeal_admNFFamily_theta` | fragment | (scope: model_test) | 94, 115, 117 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.nfIdeal_admNFFamily_theta` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.nfIdeal_log_absNorm` | fragment | (scope: model_test) | 117 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.nfIdeal_log_absNorm` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.splitWitness_support` | fragment | (scope: model_test) | 117 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.splitWitness_support` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Prop3_9.iii.frag.splitWitness_theta` | fragment | (scope: model_test) | 94, 115, 117 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.splitWitness_theta` |  |
 | &nbsp;&nbsp;`IUT3.Prop3_9.iv` | part |  | 117 | EXTRACTED | EXTRACTED |  | yes |
 | `IUT3.Rem3_8_3` | Remark |  | 115 | EXTRACTED | EXTRACTED |  | yes |
 | `IUT3.Rem3_9_1` | Remark |  | 118 to 119 | INTERPRETATION_AMBIGUOUS | BLOCKED_BY_MISSING_JUSTIFICATION |  | yes |
@@ -745,6 +755,8 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.tensor_block_scalar` | fragment | (scope: model_test) | 92 to 93, 154 to 155 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.ind2PacketAction_block` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.tensor_orbit_hull` | fragment | (scope: model_test) | 92 to 93, 154 to 155 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.ind2Restricts_orbitHull` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.tensor_pure_action` | fragment | (scope: model_test) | 92 to 93, 154 to 155 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.ind2PacketAction_tprod` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_range` | fragment | (scope: model_test) | 32, 92 to 93, 154 to 155 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_witness_five` | fragment | (scope: model_test) | 32, 92 to 93, 154 to 155 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.ind2RestrictionWitness_five` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.tensor_split_scalar` | fragment | (scope: model_test) | 92 to 93, 154 to 155 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.ind2PacketAction_split` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.Ind2.frag.tensor_split_sign` | fragment | (scope: model_test) | 92 to 93, 154 to 155 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.ind2Sharpness_five` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Thm3_11.i.a` | part |  | 153 | EXTRACTED | EXTRACTED |  | yes |
@@ -823,6 +835,9 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepXI.f` | part |  | 184 | INTERPRETATION_AMBIGUOUS | BLOCKED_BY_MISSING_JUSTIFICATION |  | yes |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepXI.f.frag.example_global_not_placewise` | fragment | (scope: model_test) | 174, 184 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.TwoPlaceExample.example_global_not_placewise` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepXI.f.frag.logVolumeComparison_of_containment` | fragment |  | 115 to 117, 127, 173 to 175, 181 to 184 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.ComparisonSetting.logVolumeComparison_of_containment` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepXI.f.frag.model_comparison_assembly` | fragment | (scope: model_test) | 184 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.modelComparisonAssembly` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepXI.f.frag.model_comparison_split_strict` | fragment | (scope: model_test) | 184 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.modelSplitStrict` |  |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepXI.f.frag.model_projection_containment` | fragment | (scope: model_test) | 184 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIII.Corollary312.modelPilot_subset_pktHull` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepXI.f.frag.stepXIf_inclusion_iff_inequality` | fragment |  | 183, 184 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIII.Corollary312.stepXIf_inclusion_iff_inequality` |  |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepXI.g` | part |  | 184 to 185 | INTERPRETATION_AMBIGUOUS | BLOCKED_BY_MISSING_JUSTIFICATION |  | yes |
 | &nbsp;&nbsp;&nbsp;&nbsp;`IUT3.Cor3_12.StepXI.h` | part |  | 185 | INTERPRETATION_AMBIGUOUS | BLOCKED_BY_EXTERNAL_THEOREM |  | yes |
@@ -978,6 +993,7 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.iii_second` | fragment |  | 13 to 14 | STATEMENT_FORMALIZED | CONDITIONALLY_VERIFIED | `IUT.PaperIV.Proposition1_4.iii_second` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.locdisc_mulog_galois` | fragment | (scope: model_test) | 9, 13 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.locDisc_muLog_galois` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.logUnit_bounds` | fragment | (scope: normed-field model of a finite extension) | 10 to 11, 13 to 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Prerequisites.PadicVolume.padicMuLog_logUnit_bounds` |  |
+| &nbsp;&nbsp;`IUT4.Prop1_4.frag.log_content` | fragment | (scope: model_test) | 13 to 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.logContent_eq` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.many_muLog_average` | fragment | (scope: model_test) | 9, 13 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Audit.TensorOrderIndexAllowance.tOrdAllow_muLog_avg` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.many_muLog_different` | fragment | (scope: model_test) | 9, 13 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Audit.TensorOrderIndexAllowance.tOrdAllow_muLog` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.measure_smul` | fragment |  | 13 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Prerequisites.PadicVolume.padicVol_measure_smul` |  |
@@ -989,6 +1005,10 @@ EXTERNAL_CLAIM: a statement of another paper, stated in Lean as a proposition an
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.muLog_degenerate_domain` | fragment | (scope: model_test) | 13 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Prerequisites.PadicVolume.padicMuLogE_eq_bot_iff` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.muLog_laws` | fragment |  | 13 to 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Prerequisites.PadicVolume.padicMuLog_p_zpow_smul` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.packet` | fragment |  | 13 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Prerequisites.PadicVolume.padicPacketMuLog_p_zpow_smul` |  |
+| &nbsp;&nbsp;`IUT4.Prop1_4.frag.packet_compact_open_content` | fragment | (scope: model_test) | 9, 13 to 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.packetContent_eq_haar` |  |
+| &nbsp;&nbsp;`IUT4.Prop1_4.frag.packet_content_coordinate_test` | fragment | (scope: model_test) | 13 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.packetContent_coordinate_test` |  |
+| &nbsp;&nbsp;`IUT4.Prop1_4.frag.packet_content_rectangle` | fragment | (scope: model_test) | 13 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.packetContent_log_rectangle` |  |
+| &nbsp;&nbsp;`IUT4.Prop1_4.frag.packet_content_transport` | fragment | (scope: model_test) | 9, 13 to 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.packetContent_log_transport` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.padicPosFiniteSet` | fragment | (scope: model_test) | 13 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Prerequisites.PadicVolume.padicPFMuLog_mono` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.padic_base` | fragment |  | 13 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.Prerequisites.PadicVolume.padicVol_padic_p_zpow` |  |
 | &nbsp;&nbsp;`IUT4.Prop1_4.frag.pk_floor_step` | fragment | (scope: abstract finite-dimensional Q_p-algebra; mu^log = padicPacketMuLog) | 14 | STATEMENT_FORMALIZED | KERNEL_VERIFIED | `IUT.PaperIV.LocalFields.packet_muLog_floor_smul_le` |  |

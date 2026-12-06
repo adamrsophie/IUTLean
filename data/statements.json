@@ -16978,7 +16978,15 @@
    "IUT3.Rem3_1_1.frag.wpc_product_weights",
    "IUT3.Rem3_1_1.frag.admNFWeights",
    "IUT3.Rem3_1_1.frag.nfIdeal_sum_ramification_inertia",
-   "IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum"
+   "IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum",
+   "IUT3.Rem3_1_1.frag.splitWitness_fiber_ef",
+   "IUT3.Rem3_1_1.frag.splitWitness_fiber_card",
+   "IUT3.Rem3_1_1.frag.splitWitness_residueDegree",
+   "IUT3.Rem3_1_1.frag.splitWitness_localMatch",
+   "IUT3.Rem3_1_1.frag.splitWitness_fullFiber",
+   "IUT3.Rem3_1_1.frag.splitWitness_degreeSum",
+   "IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite",
+   "IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard"
   ],
   "has_proof_marker": false,
   "id": "IUT3.Rem3_1_1",
@@ -19978,7 +19986,12 @@
    "IUT4.Prop1_4.frag.ppv_iii_second",
    "IUT4.Prop1_4.frag.ppv_iii",
    "IUT4.Prop1_4.frag.admArIdeal_logVolume",
-   "IUT4.Prop1_4.frag.haar_content"
+   "IUT4.Prop1_4.frag.haar_content",
+   "IUT4.Prop1_4.frag.log_content",
+   "IUT4.Prop1_4.frag.packet_compact_open_content",
+   "IUT4.Prop1_4.frag.packet_content_transport",
+   "IUT4.Prop1_4.frag.packet_content_rectangle",
+   "IUT4.Prop1_4.frag.packet_content_coordinate_test"
   ],
   "has_proof_marker": true,
   "id": "IUT4.Prop1_4",
@@ -32915,7 +32928,9 @@
    "IUT3.Prop3_9.iii.frag.admNFDegree_le",
    "IUT3.Prop3_9.iii.frag.nfIdeal_log_absNorm",
    "IUT3.Prop3_9.iii.frag.nfIdeal_admNFDegree",
-   "IUT3.Prop3_9.iii.frag.nfIdeal_admNFFamily_theta"
+   "IUT3.Prop3_9.iii.frag.nfIdeal_admNFFamily_theta",
+   "IUT3.Prop3_9.iii.frag.splitWitness_support",
+   "IUT3.Prop3_9.iii.frag.splitWitness_theta"
   ],
   "id": "IUT3.Prop3_9.iii",
   "implicit_hypotheses": [],
@@ -40564,7 +40579,10 @@
   "fragments": [
    "IUT3.Cor3_12.StepXI.f.frag.stepXIf_inclusion_iff_inequality",
    "IUT3.Cor3_12.StepXI.f.frag.logVolumeComparison_of_containment",
-   "IUT3.Cor3_12.StepXI.f.frag.example_global_not_placewise"
+   "IUT3.Cor3_12.StepXI.f.frag.example_global_not_placewise",
+   "IUT3.Cor3_12.StepXI.f.frag.model_projection_containment",
+   "IUT3.Cor3_12.StepXI.f.frag.model_comparison_assembly",
+   "IUT3.Cor3_12.StepXI.f.frag.model_comparison_split_strict"
   ],
   "id": "IUT3.Cor3_12.StepXI.f",
   "implicit_hypotheses": [],
@@ -41074,6 +41092,86 @@
   "statement_status": "STATEMENT_FORMALIZED"
  },
  {
+  "conclusion": "The actual adic completion at v is a finite module over Q_p with the constructed scalar algebra.",
+  "content": "A number-field completion at a prime over p is finite over the rational p-adic field for the scalar algebra obtained by completing the rational embedding.",
+  "covers": "Finiteness of a local field in the single-label identity-tower setting motivated by the local degrees in Remark 3.1.1 (ii).",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "K is a number field and v is a height-one prime of its ring of integers.",
+   "The rational prime below v is p."
+  ],
+  "id": "IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionFinite",
+  "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+  "not_covered": "Exact degree of the completion, selection of places, paper weights, and tensor packets.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Rem3_1_1",
+  "pdf_page": 94,
+  "pdf_page_end": 94,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94 and 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 94"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The residue field of the valuation subring of the completion at v has p to the power of the global inertia degree elements.",
+  "content": "The residue cardinality of the actual completion's valuation subring is the global residue cardinality, via the equivalence induced by the integer embedding.",
+  "covers": "Residue cardinality in the number-field input to the finite-place arithmetic setting associated with Remark 3.1.1 (ii).",
+  "curated_in": "iut3.json",
+  "definitions_required": [
+   "IUT.PaperIII.Corollary312.finitePlaceCompletionResidueEquiv"
+  ],
+  "explicit_hypotheses": [
+   "K is a number field and v is a height-one prime of its ring of integers.",
+   "The rational prime below v is p."
+  ],
+  "id": "IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard",
+  "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.finitePlaceCompletionResidueEquiv_mk"
+  ],
+  "not_covered": "Identification of the valuation subring with the integral closure of Z_p, matching of the local ramification index, and extension of fractional ideals.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Rem3_1_1",
+  "pdf_page": 94,
+  "pdf_page_end": 94,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94 and 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 94"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
   "conclusion": "For each represented rational prime the sum of local dimensions equals [K : Q].",
   "content": "Verification of the single-label weight denominator in the finite-place family.",
   "covers": "Full fibers justify the common denominator in the single-label identity-tower model associated with Remark 3.1.1 (ii).",
@@ -41127,6 +41225,215 @@
   "lean_declaration": "IUT.PaperIII.Corollary312.nfIdeal_sum_ramification_inertia",
   "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesIdealDegree",
   "not_covered": "No identification with the degree of a completion and no construction of tensor packets.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Rem3_1_1",
+  "pdf_page": 94,
+  "pdf_page_end": 94,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 94"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The sum of the local dimensions over the represented rational prime is 2.",
+  "content": "Degree sum of the supplied fields in the split fiber.",
+  "covers": "Verifies the denominator of the normalized weight in the single-label identity-tower setting.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [],
+  "id": "IUT3.Rem3_1_1.frag.splitWitness_degreeSum",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+  "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Rem3_1_1",
+  "pdf_page": 94,
+  "pdf_page_end": 94,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 94"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "There are exactly two primes in the ring of integers of Q(zeta_4) over (5).",
+  "content": "Cardinality of the entire cyclotomic fiber over 5.",
+  "covers": "Tests a full two-prime fiber in the setting motivated by the normalized weight.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [],
+  "id": "IUT3.Rem3_1_1.frag.splitWitness_fiber_card",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.splitWitness_finrank"
+  ],
+  "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Rem3_1_1",
+  "pdf_page": 94,
+  "pdf_page_end": 94,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 94"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "For every prime in the fiber of (5) in Q(zeta_4), the ramification index and inertia degree both equal 1.",
+  "content": "Both degrees at every prime in the cyclotomic fiber over 5.",
+  "covers": "Computes the global arithmetic inputs for the weight denominator in the single-label identity-tower setting.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A prime in the fiber of (5) in the ring of integers of Q(zeta_4)."
+  ],
+  "id": "IUT3.Rem3_1_1.frag.splitWitness_fiber_ef",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fiber_ef",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+  "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Rem3_1_1",
+  "pdf_page": 94,
+  "pdf_page_end": 94,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 94"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "Every height-one prime lying over 5 belongs to the range of the place embedding.",
+  "content": "Coverage of the whole fiber by the two-place index.",
+  "covers": "Discharges full represented fiber coverage for this instance of the normalized weight.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [],
+  "id": "IUT3.Rem3_1_1.frag.splitWitness_fullFiber",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+  "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Rem3_1_1",
+  "pdf_page": 94,
+  "pdf_page_end": 94,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 94"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The supplied Q_5 at each index has the matching rational prime, residue degree and local dimension required by nfIdealLocalMatch.",
+  "content": "Numerical match for the supplied pair of base p-adic fields.",
+  "covers": "Discharges the arithmetic matching input for the normalized weight on this fiber.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [],
+  "id": "IUT3.Rem3_1_1.frag.splitWitness_localMatch",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_localMatch",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+  "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Rem3_1_1",
+  "pdf_page": 94,
+  "pdf_page_end": 94,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 94"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The residue degree of Q_5 is 1, using the identification of its integer ring with Z_5 and reduction to Z/5Z.",
+  "content": "Residue degree of the supplied base p-adic field.",
+  "covers": "Computes one local input of the numerical match for the supplied-field witness.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [],
+  "id": "IUT3.Rem3_1_1.frag.splitWitness_residueDegree",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_residueDegree",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+  "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
   "obligations": [],
   "page_spans": [
    [
@@ -41489,7 +41796,9 @@
    "IUT3.Thm3_11.i.Ind2.frag.tensor_block_scalar",
    "IUT3.Thm3_11.i.Ind2.frag.tensor_split_scalar",
    "IUT3.Thm3_11.i.Ind2.frag.tensor_orbit_hull",
-   "IUT3.Thm3_11.i.Ind2.frag.tensor_split_sign"
+   "IUT3.Thm3_11.i.Ind2.frag.tensor_split_sign",
+   "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_range",
+   "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_witness_five"
   ],
   "id": "IUT3.Thm3_11.i.Ind2",
   "implicit_hypotheses": [],
@@ -49392,6 +49701,59 @@
  },
  {
   "ambiguities": [
+   "The local assertion on page 138 says open subset, while the defining volume on page 137 has the compact open domain. This fragment records only the nonempty compact open version."
+  ],
+  "conclusion": "There is a bundled compact open B with underlying set extLogUnit(A), and for every such c, c(A) = c(B) and Real.log(c(A)) = Real.log(c(B)).",
+  "content": "On a nonempty compact open subset A of the integer units of a finite extension of Q_p, injectivity of the p-adic logarithm implies that its image is compact open, has the same real content as A, and has the same natural logarithm of content as A.",
+  "covers": "The equality μₖˡᵒᵍ(A) = μₖˡᵒᵍ(logₖ(A)) of [AbsTopIII], Proposition 5.7 (i)(c), page 138, for nonempty compact opens in the integer units. The real content convention allows zero at the empty set. The degree-divided form uses the normalization of IUT IV Proposition 1.4 (i), page 13.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p prime and L a finite extension of Q_p with the spectral norm and compatible Z_p-algebra structure",
+   "A a nonempty compact open subset of the image of the integer units into L",
+   "extLogUnit is injective on A",
+   "c is real content on compact opens, additive on disjoint unions, invariant under additive translation, and normalized at the ring of integers"
+  ],
+  "external_dependencies": [
+   "[AbsTopIII], Proposition 5.7 (i)(a), (i)(c), pages 137 to 139"
+  ],
+  "id": "IUT4.Prop1_4.frag.log_content",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIV.LocalFields.logContent_eq",
+  "lean_module": "IUT.PaperIV.LocalFields.LogCompactOpenVolume",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.logContent_padicMuLog"
+  ],
+  "not_covered": "Unrestricted open subsets beyond the compact open domain, the induced volume on the torsion quotient used in the proof of Proposition 1.4 (ii), packet content, and reconstruction.",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    13,
+    14
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 13,
+  "pdf_page_end": 14,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [
+   "IUT4.Prop1_4.frag.haar_content"
+  ],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "renders of pages 13 and 14, and of [AbsTopIII] pages 137 to 139",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 13 to 14"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [
    "The paper's d_i presupposes a principal different; the library states it for every prime P over p (one prime, as the ring of integers is local, though that locality is not proved in the library)."
   ],
   "conclusion": "(1/J) * sum_{j in Icc 1 J} padicPacketMuLog p (packet of Fin (j+1) copies) (mu j) (packetNormalizationSet) (tdManyIntegers) = -((J+1)/4) * (D * log p).",
@@ -50016,6 +50378,194 @@
    "pages_read": "rendered and checked: pages 9, 13",
    "paper": "Inter-universal Teichmuller Theory IV",
    "pdf_pages": "page 13"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "For each compact open A, including the empty set, c(A) is the real product Haar mass of A divided by the real product Haar mass of the integer box.",
+  "content": "On a finite product of finite extensions of Q_p, the compact open content laws on the product force equality with normalized product Haar on all compact opens.",
+  "covers": "Model for the compact open domain of Proposition 1.4 (i), page 13. The one-field laws in [AbsTopIII], Proposition 5.7 (i)(a), are imposed on the product. Common-level coset partitions are proved.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p prime and a finite family of finite extensions of Q_p with the spectral topology",
+   "additive Haar measures on the factors with the Borel measurable structures",
+   "c a real function on compact opens that is disjoint additive, translation invariant, and one on the product of the integer rings"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Prop1_4.frag.packet_compact_open_content",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_eq_haar",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.packetContent_coset_partition"
+  ],
+  "not_covered": "The source packet content laws and the source weights; the logarithm, torsion quotient and reconstruction. The source packet value is not shown to satisfy the three content laws on the product.",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    9,
+    9
+   ],
+   [
+    4,
+    13,
+    14
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 9,
+  "pdf_page_end": 14,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_in_paper": "Topics in Absolute Anabelian Geometry III, pages 137 to 139",
+   "pages_read": "renders of pages 9, 13 and 14",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 13 to 14"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "The packet Haar value of the box with only O_a replaced by p O_a equals minus w times log p if and only if w equals dim L_a / dim W.",
+  "content": "Scaling one coordinate of the integral box by p isolates its coefficient on the field-degree-divided Haar log-volume. The test is for packet Haar, not the source packet value.",
+  "covers": "An independent coordinate test of Haar coefficients, beyond the common-scaling calibration printed in Proposition 1.4 (i), page 13.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p prime and a finite-dimensional commutative Q_p-algebra W split into finitely many finite extensions L_j",
+   "a Borel measurable structure and additive Haar measure on the coordinates of W",
+   "a chosen factor a with decidable equality on the index type and a proposed real coefficient w"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Prop1_4.frag.packet_content_coordinate_test",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_coordinate_test",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+  "not_covered": "The identification of the source content, its coordinate values or the IUT III weighted functional. The source packet value is not shown to satisfy the three content laws on the product.",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    13,
+    13
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 13,
+  "pdf_page_end": 13,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "renders of pages 9, 13 and 14",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "log(c(product S_j)) / dim W equals the sum of (dim L_j / dim W) times the field-degree-divided Haar log-volume of S_j for each j.",
+  "content": "For real compact open content satisfying the three laws on the product, the dimension-divided logarithm on nonempty compact open rectangles uses the dimension ratios on the already degree-divided one-field Haar logarithms.",
+  "covers": "Rectangle coefficients in the Haar model of Proposition 1.4 (i), page 13, as distinct from tensor-factor additivity in the computation on page 14.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p prime and a finite-dimensional commutative Q_p-algebra W split into finitely many finite extensions L_j",
+   "spectral topology on the factors and Borel measurable spaces with additive Haar measures on the factors and their coordinate spaces and on the coordinates of W",
+   "real compact open content c on the product satisfying the three content laws, normalized on the integer box",
+   "a nonempty compact open set S_j in each factor"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Prop1_4.frag.packet_content_rectangle",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+  "not_covered": "Identification with any source weight system. The source packet value is not shown to satisfy the three content laws on the product.",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    13,
+    13
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 13,
+  "pdf_page_end": 13,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "renders of pages 9, 13 and 14",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "c(B) is positive and log(c(B)) divided by dim W equals padicPacketMuLog at A, normalized on the integral elements of W.",
+  "content": "For a supplied splitting and real compact open content satisfying the three laws on the product, the degree-divided logarithm of the content of a nonempty compact open image equals packet Haar log-volume.",
+  "covers": "Model of the compact open packet log-volume in Proposition 1.4 (i), page 13. Transport uses the image of the integral normalizer and applies to arbitrary compact opens.",
+  "curated_in": "iut4.json",
+  "definitions_required": [],
+  "explicit_hypotheses": [
+   "p prime and a finite-dimensional commutative Q_p-algebra W split by an algebra equivalence e into finitely many finite extensions",
+   "spectral topology, Borel measurable structures and additive Haar measures in the factors and an additive Haar measure in the coordinates of W",
+   "real compact open content c on the product satisfying disjoint additivity, additive translation invariance and c(integer box)=1",
+   "a set A of W with bundled nonempty compact open image B=e(A)"
+  ],
+  "external_dependencies": [],
+  "id": "IUT4.Prop1_4.frag.packet_content_transport",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_log_transport",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+  "not_covered": "Identifying the exponentiated source packet log-volume with a content satisfying the product laws. The source packet value is not shown to satisfy the three content laws on the product.",
+  "obligations": [],
+  "page_spans": [
+   [
+    4,
+    9,
+    9
+   ],
+   [
+    4,
+    13,
+    14
+   ]
+  ],
+  "paper": 4,
+  "parent": "IUT4.Prop1_4",
+  "pdf_page": 9,
+  "pdf_page_end": 14,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 1,
+  "section_title": "Log-volume Estimates",
+  "source": {
+   "pages_read": "renders of pages 9, 13 and 14",
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 13 to 14"
   },
   "statement_status": "STATEMENT_FORMALIZED"
  },
@@ -60164,6 +60714,86 @@
   "statement_status": "STATEMENT_FORMALIZED"
  },
  {
+  "conclusion": "Every prime where the fractional ideal exponent of (5) is nonzero belongs to the range of the place embedding.",
+  "content": "Coverage of the support of the principal fractional ideal (5).",
+  "covers": "Discharges ideal support coverage for the finite global sum.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [],
+  "id": "IUT3.Prop3_9.iii.frag.splitWitness_support",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_support",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+  "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    117,
+    117
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.iii",
+  "pdf_page": 117,
+  "pdf_page_end": 117,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 117"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "The theta-side log-volume of the supplied two-place family is the real number -log 5 coerced to EReal, for any q-side exponents.",
+  "content": "Theta-side volume of the principal fractional ideal (5) with two supplied copies of Q_5.",
+  "covers": "Evaluates the finite weighted sum in the supplied-field setting motivated by Proposition 3.9.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "An arbitrary integer-valued q-side exponent function on Fin 2."
+  ],
+  "id": "IUT3.Prop3_9.iii.frag.splitWitness_theta",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_theta",
+  "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+  "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    94,
+    94
+   ],
+   [
+    3,
+    115,
+    115
+   ],
+   [
+    3,
+    117,
+    117
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Prop3_9.iii",
+  "pdf_page": 94,
+  "pdf_page_end": 117,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 94, 115, 117",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 94, 115, 117"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
   "ambiguities": [],
   "conclusion": "hullDegRigid (h U) = hullDegRigid U; for units and permutations also hullDegHull preserved; for the shear the stated values, with hullDegHull changed from (log p)/2 to log p.",
   "content": "Every continuous Q_p-linear automorphism h of V with measure(h O) = measure(O) preserves mu^log of every set. Multiplication by a unit g of V with |g_s| = 1 for all s and every permutation of the coordinates of K^I preserve both mu^log and mu^log of hulls. The shear (x, y) -> (x + y, y) of Q_p^2 maps O onto O and preserves mu^log of every set, but for U0 = Z_p x p^-1 Z_p: mu^log(U0) = mu^log(hull U0) = (log p)/2, while the image of U0 has mu^log = (log p)/2, hull p^-1 O and mu^log of the hull = log p.",
@@ -66706,6 +67336,131 @@
   "statement_status": "STATEMENT_FORMALIZED"
  },
  {
+  "conclusion": "The q-side regions lie in the hulls, the global hull log-volume is real, and the global q-side log-volume is at most the global hull log-volume. Each hull log-volume is bounded above by that of its container.",
+  "content": "On supplied products, projection coverage yields hull containment, which gives the global inequality by finite-support monotonicity without a sign premise. Positive q-side masses and compact-finiteness yield positive finite hull masses. The hull support gives the real finite sum. Separate local container upper bounds use the principal form, stability and column containment. Only the separate admissible-family conclusion assumes a negative q-side sign.",
+  "covers": "Model test motivated by page 184, on supplied products only. Assumed projection coverage and the hull domain give containment. Positive q-side masses and compact-finiteness imply positive finite principal hull masses, and hull support gives a finite real sum. The two finite supports and containment give the comparison without a sign premise. The global hull value is not assumed nonnegative. Principal container form, stability, and column containment give the separate local bound.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A place-indexed family of finite products of proper discretely normed fields with supplied group actions, measurable spaces, orbits, columns, measures, q-side regions and positive place weights",
+   "The joint unions lie in the principal hull domain and the containers are principal boxes",
+   "Column containment, container stability, and coordinate projection coverage",
+   "The q-side and hull log-volumes each vanish outside a finite set of places",
+   "Each q-side region has positive measure, and each measure is finite on compact sets"
+  ],
+  "id": "IUT3.Cor3_12.StepXI.f.frag.model_comparison_assembly",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.modelComparisonAssembly",
+  "lean_module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion"
+  ],
+  "not_covered": "No construction or identification of source pilot regions, actions, containers, determinant normalization, or source projection coverage.",
+  "notes": "The companion interface theorem uses the same containment and measure premises with an assumed negative q-side sign, solely to form the numerical interface. It does not require the local container premises. No source coverage implication is proved, and no region, action, container or normalization is identified with a source object.",
+  "obligations": [
+   "hs: stability of the container under (Ind1), (Ind2); for (Ind2) compare Proposition 1.2 (vi), page 32; for (Ind1) no assertion found on the pages read."
+  ],
+  "page_spans": [
+   [
+    3,
+    184,
+    184
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Cor3_12.StepXI.f",
+  "pdf_page": 184,
+  "pdf_page_end": 184,
+  "proof_status": "CONDITIONALLY_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 104 to 105, 117, 127, 154 to 156, 173 to 175, 181 to 184",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 184"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "Projection coverage and disjointness from the joint union both hold, with placewise containment after taking the hull. The global q-side log-volume is minus twice log p and is strictly below the global hull log-volume zero. The container log-volume is zero.",
+  "content": "In a one-place split swap model, projection coverage holds although the supplied region misses the joint union. This separates coverage from membership in the union. The assembly supplies hull containment. The strict comparison here is by sign: a negative model log-volume is below zero.",
+  "covers": "A split-model test of coverage, disjointness and explicit Haar values only.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "A prime p and the Borel measurable structure on the p-adic field"
+  ],
+  "id": "IUT3.Cor3_12.StepXI.f.frag.model_comparison_split_strict",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.modelSplitStrict",
+  "lean_module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+  "lemmas": [
+   "IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "IUT.PaperIII.Corollary312.modelSplitHull"
+  ],
+  "not_covered": "No identification with source geometry or normalization. No implication about C5 on the source objects.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    184,
+    184
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Cor3_12.StepXI.f",
+  "pdf_page": 184,
+  "pdf_page_end": 184,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 104 to 105, 117, 127, 154 to 156, 173 to 175, 181 to 184",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 184"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "conclusion": "Q is contained in the principal hull of the union.",
+  "content": "Assumed coordinate projection coverage puts the supplied region Q in the least principal-box hull of the joint union. No log-volume sign hypothesis is used.",
+  "covers": "Geometry of two supplied model regions. The proof uses the coordinate bounds of the least principal box, not a source coverage premise.",
+  "curated_in": "iut3.json",
+  "explicit_hypotheses": [
+   "Finite product of normed fields with discrete norms",
+   "The union has compact closure and nonzero coordinate projections",
+   "Each coordinate projection of Q is contained in the corresponding union projection"
+  ],
+  "id": "IUT3.Cor3_12.StepXI.f.frag.model_projection_containment",
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+  "lean_module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+  "not_covered": "No input prime-strip link, simultaneous holomorphic expressibility, or source objects are defined or checked.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    184,
+    184
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Cor3_12.StepXI.f",
+  "pdf_page": 184,
+  "pdf_page_end": 184,
+  "proof_status": "KERNEL_VERIFIED",
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 104 to 105, 117, 127, 154 to 156, 173 to 175, 181 to 184",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "page 184"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
   "ambiguities": [],
   "conclusion": "-absLogQ ∈ possibleLogVolumes v ↔ ((−absLogQ : ℝ) : EReal) ≤ negLogTheta",
   "content": "For given numbers, −absLogQ ∈ {λ ∈ ℝ | λ ≤ negLogTheta} if and only if −absLogQ ≤ negLogTheta; proved by Iff.rfl, since the set is defined by that inequality.",
@@ -67395,6 +68150,115 @@
    "pages_read": "rendered and checked: pages 92, 93, 154, 155",
    "paper": "Inter-universal Teichmuller Theory III",
    "pdf_pages": "pages 92 to 93, 154 to 155"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "ind2Restricts holds if and only if the supplied set is contained in the range of ind2PacketAction.",
+  "content": "Pure tensors determine each packet action. A set satisfies the modeled restriction exactly when it is contained in the range of the action of tuples of compatible families.",
+  "covers": "Range criterion for the finite-level model motivated by the input summand indexing on pages 92 and 154.",
+  "curated_in": "iut3.json",
+  "definitions_required": [
+   "ind2Restricts",
+   "ind2PacketAction"
+  ],
+  "explicit_hypotheses": [
+   "Prime p, a common ambient field with compatible Q_p and Z_p algebra structures, and an indexed family of finite intermediate fields.",
+   "A supplied set of Q_p-linear automorphisms of the packet."
+  ],
+  "external_dependencies": [],
+  "id": "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_range",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind2RestrictionWitness",
+  "not_covered": "No identification with the reconstructed action and no claim that this criterion holds for its maps.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    32,
+    32
+   ],
+   [
+    3,
+    92,
+    93
+   ],
+   [
+    3,
+    154,
+    155
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind2",
+  "pdf_page": 32,
+  "pdf_page_end": 155,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 32, 92, 93, 154, 155",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 32, 92 to 93, 154 to 155"
+  },
+  "statement_status": "STATEMENT_FORMALIZED"
+ },
+ {
+  "ambiguities": [],
+  "conclusion": "There exists a degree-two intermediate field, a two-coordinate packet splitting, and a compatible family with the stated restriction and hull properties. Adjoining the sign flip at split coordinate zero fails restriction.",
+  "content": "In a split quadratic packet at five, identity and negation in just one input factor induce distinct packet maps. The two maps are identity and global negation. The pair restricts and leaves the split hull of every region unchanged, without the class field premise.",
+  "covers": "Witness and separation for the modeled input summand restriction.",
+  "curated_in": "iut3.json",
+  "definitions_required": [
+   "ind2Restricts",
+   "ind2PacketAction",
+   "ind2SplitSign",
+   "pktHull"
+  ],
+  "explicit_hypotheses": [],
+  "external_dependencies": [],
+  "id": "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_witness_five",
+  "implicit_hypotheses": [],
+  "kind": "fragment",
+  "lean_declaration": "IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+  "lean_module": "IUT.PaperIII.Corollary312.Ind2RestrictionWitness",
+  "not_covered": "The reconstructed actions and pilot regions, and the class field premise of the general hull theorem.",
+  "obligations": [],
+  "page_spans": [
+   [
+    3,
+    32,
+    32
+   ],
+   [
+    3,
+    92,
+    93
+   ],
+   [
+    3,
+    154,
+    155
+   ]
+  ],
+  "paper": 3,
+  "parent": "IUT3.Thm3_11.i.Ind2",
+  "pdf_page": 32,
+  "pdf_page_end": 155,
+  "proof_status": "KERNEL_VERIFIED",
+  "results_used": [],
+  "scope": "model_test",
+  "section": 3,
+  "section_title": "Multiradial Logarithmic Gaussian Procession Monoids",
+  "source": {
+   "pages_read": "rendered and checked: pages 32, 92, 93, 154, 155",
+   "paper": "Inter-universal Teichmuller Theory III",
+   "pdf_pages": "pages 32, 92 to 93, 154 to 155"
   },
   "statement_status": "STATEMENT_FORMALIZED"
  },

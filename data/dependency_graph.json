@@ -246,7 +246,7 @@
     "to": "IUT4.Prop3_10"
    }
   ],
-  "component_scope": "670 statement records; 634 fragments and 35 unresolved citation targets are left out",
+  "component_scope": "670 statement records; 654 fragments and 35 unresolved citation targets are left out",
   "critical_path": [
    "IUT1.Cor1_2",
    "IUT1.Cor2_3",
@@ -1682,13 +1682,17 @@
    "IUT.PaperIII.Corollary312.AdmissiblePlacesArithmetic",
    "IUT.PaperIII.Corollary312.AdmissiblePlacesIdealDegree",
    "IUT.PaperIII.Corollary312.AdmissiblePlacesNumberField",
+   "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
    "IUT.PaperIII.Corollary312.Comparison",
+   "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
    "IUT.PaperIII.Corollary312.Ind1Equivariance",
+   "IUT.PaperIII.Corollary312.Ind2RestrictionWitness",
    "IUT.PaperIII.Corollary312.Ind2TensorTransport",
    "IUT.PaperIII.Corollary312.Indeterminacy",
    "IUT.PaperIII.Corollary312.IsmOrbitHull",
    "IUT.PaperIII.Corollary312.IsmScalarOrbit",
    "IUT.PaperIII.Corollary312.LabelAverage",
+   "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
    "IUT.PaperIII.Corollary312.Numerical",
    "IUT.PaperIII.Corollary312.PacketHull",
    "IUT.PaperIII.Corollary312.Places",
@@ -1714,8 +1718,10 @@
    "IUT.PaperIV.LocalFields.LocalDiscriminantCubic",
    "IUT.PaperIV.LocalFields.LocalDiscriminantCubicSplit",
    "IUT.PaperIV.LocalFields.LocalDiscriminantExample",
+   "IUT.PaperIV.LocalFields.LogCompactOpenVolume",
    "IUT.PaperIV.LocalFields.LogLatticeIdentification",
    "IUT.PaperIV.LocalFields.Logarithm",
+   "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
    "IUT.PaperIV.LocalFields.PacketIdentifications",
    "IUT.PaperIV.LocalFields.PacketPrincipalVolume",
    "IUT.PaperIV.LocalFields.PacketSuitable",
@@ -3320,6 +3326,27 @@
     "scope": "fragment"
    },
    {
+    "declaration": "IUT.PaperIII.Corollary312.modelComparisonAssembly",
+    "declaration_found": true,
+    "parent": "IUT3.Cor3_12.StepXI.f",
+    "record": "IUT3.Cor3_12.StepXI.f.frag.model_comparison_assembly",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.modelSplitStrict",
+    "declaration_found": true,
+    "parent": "IUT3.Cor3_12.StepXI.f",
+    "record": "IUT3.Cor3_12.StepXI.f.frag.model_comparison_split_strict",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+    "declaration_found": true,
+    "parent": "IUT3.Cor3_12.StepXI.f",
+    "record": "IUT3.Cor3_12.StepXI.f.frag.model_projection_containment",
+    "scope": "fragment"
+   },
+   {
     "declaration": "IUT.PaperIII.Corollary312.stepXIf_inclusion_iff_inequality",
     "declaration_found": true,
     "parent": "IUT3.Cor3_12.StepXI.f",
@@ -3593,10 +3620,38 @@
     "scope": "fragment"
    },
    {
+    "declaration": "IUT.PaperIII.Corollary312.splitWitness_support",
+    "declaration_found": true,
+    "parent": "IUT3.Prop3_9.iii",
+    "record": "IUT3.Prop3_9.iii.frag.splitWitness_support",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.splitWitness_theta",
+    "declaration_found": true,
+    "parent": "IUT3.Prop3_9.iii",
+    "record": "IUT3.Prop3_9.iii.frag.splitWitness_theta",
+    "scope": "fragment"
+   },
+   {
     "declaration": "IUT.PaperIII.Corollary312.admNFWeights",
     "declaration_found": true,
     "parent": "IUT3.Rem3_1_1",
     "record": "IUT3.Rem3_1_1.frag.admNFWeights",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionFinite",
+    "declaration_found": true,
+    "parent": "IUT3.Rem3_1_1",
+    "record": "IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard",
+    "declaration_found": true,
+    "parent": "IUT3.Rem3_1_1",
+    "record": "IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard",
     "scope": "fragment"
    },
    {
@@ -3611,6 +3666,48 @@
     "declaration_found": true,
     "parent": "IUT3.Rem3_1_1",
     "record": "IUT3.Rem3_1_1.frag.nfIdeal_sum_ramification_inertia",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+    "declaration_found": true,
+    "parent": "IUT3.Rem3_1_1",
+    "record": "IUT3.Rem3_1_1.frag.splitWitness_degreeSum",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+    "declaration_found": true,
+    "parent": "IUT3.Rem3_1_1",
+    "record": "IUT3.Rem3_1_1.frag.splitWitness_fiber_card",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.splitWitness_fiber_ef",
+    "declaration_found": true,
+    "parent": "IUT3.Rem3_1_1",
+    "record": "IUT3.Rem3_1_1.frag.splitWitness_fiber_ef",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+    "declaration_found": true,
+    "parent": "IUT3.Rem3_1_1",
+    "record": "IUT3.Rem3_1_1.frag.splitWitness_fullFiber",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.splitWitness_localMatch",
+    "declaration_found": true,
+    "parent": "IUT3.Rem3_1_1",
+    "record": "IUT3.Rem3_1_1.frag.splitWitness_localMatch",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.splitWitness_residueDegree",
+    "declaration_found": true,
+    "parent": "IUT3.Rem3_1_1",
+    "record": "IUT3.Rem3_1_1.frag.splitWitness_residueDegree",
     "scope": "fragment"
    },
    {
@@ -3891,6 +3988,20 @@
     "declaration_found": true,
     "parent": "IUT3.Thm3_11.i.Ind2",
     "record": "IUT3.Thm3_11.i.Ind2.frag.tensor_pure_action",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range",
+    "declaration_found": true,
+    "parent": "IUT3.Thm3_11.i.Ind2",
+    "record": "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_range",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+    "declaration_found": true,
+    "parent": "IUT3.Thm3_11.i.Ind2",
+    "record": "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_witness_five",
     "scope": "fragment"
    },
    {
@@ -5364,6 +5475,13 @@
     "scope": "fragment"
    },
    {
+    "declaration": "IUT.PaperIV.LocalFields.logContent_eq",
+    "declaration_found": true,
+    "parent": "IUT4.Prop1_4",
+    "record": "IUT4.Prop1_4.frag.log_content",
+    "scope": "fragment"
+   },
+   {
     "declaration": "IUT.Audit.TensorOrderIndexAllowance.tOrdAllow_muLog_avg",
     "declaration_found": true,
     "parent": "IUT4.Prop1_4",
@@ -5438,6 +5556,34 @@
     "declaration_found": true,
     "parent": "IUT4.Prop1_4",
     "record": "IUT4.Prop1_4.frag.packet",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIV.LocalFields.packetContent_eq_haar",
+    "declaration_found": true,
+    "parent": "IUT4.Prop1_4",
+    "record": "IUT4.Prop1_4.frag.packet_compact_open_content",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIV.LocalFields.packetContent_coordinate_test",
+    "declaration_found": true,
+    "parent": "IUT4.Prop1_4",
+    "record": "IUT4.Prop1_4.frag.packet_content_coordinate_test",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+    "declaration_found": true,
+    "parent": "IUT4.Prop1_4",
+    "record": "IUT4.Prop1_4.frag.packet_content_rectangle",
+    "scope": "fragment"
+   },
+   {
+    "declaration": "IUT.PaperIV.LocalFields.packetContent_log_transport",
+    "declaration_found": true,
+    "parent": "IUT4.Prop1_4",
+    "record": "IUT4.Prop1_4.frag.packet_content_transport",
     "scope": "fragment"
    },
    {
@@ -24899,6 +25045,36 @@
    "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.logVolumeComparison_of_containment"
   },
   {
+   "from": "IUT3.Cor3_12.StepXI.f.frag.model_comparison_assembly",
+   "kind": "fragment_of",
+   "to": "IUT3.Cor3_12.StepXI.f"
+  },
+  {
+   "from": "IUT3.Cor3_12.StepXI.f.frag.model_comparison_assembly",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly"
+  },
+  {
+   "from": "IUT3.Cor3_12.StepXI.f.frag.model_comparison_split_strict",
+   "kind": "fragment_of",
+   "to": "IUT3.Cor3_12.StepXI.f"
+  },
+  {
+   "from": "IUT3.Cor3_12.StepXI.f.frag.model_comparison_split_strict",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitStrict"
+  },
+  {
+   "from": "IUT3.Cor3_12.StepXI.f.frag.model_projection_containment",
+   "kind": "fragment_of",
+   "to": "IUT3.Cor3_12.StepXI.f"
+  },
+  {
+   "from": "IUT3.Cor3_12.StepXI.f.frag.model_projection_containment",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull"
+  },
+  {
    "from": "IUT3.Cor3_12.StepXI.f.frag.stepXIf_inclusion_iff_inequality",
    "kind": "fragment_of",
    "to": "IUT3.Cor3_12.StepXI.f"
@@ -27587,6 +27763,26 @@
    "from": "IUT3.Prop3_9.iii.frag.nfIdeal_log_absNorm",
    "kind": "formalized_by",
    "to": "lean:IUT.PaperIII.Corollary312.nfIdeal_log_absNorm"
+  },
+  {
+   "from": "IUT3.Prop3_9.iii.frag.splitWitness_support",
+   "kind": "fragment_of",
+   "to": "IUT3.Prop3_9.iii"
+  },
+  {
+   "from": "IUT3.Prop3_9.iii.frag.splitWitness_support",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_support"
+  },
+  {
+   "from": "IUT3.Prop3_9.iii.frag.splitWitness_theta",
+   "kind": "fragment_of",
+   "to": "IUT3.Prop3_9.iii"
+  },
+  {
+   "from": "IUT3.Prop3_9.iii.frag.splitWitness_theta",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_theta"
   },
   {
    "from": "IUT3.Prop3_9.iv",
@@ -30584,6 +30780,26 @@
    "to": "lean:IUT.PaperIII.Corollary312.admNFWeights"
   },
   {
+   "from": "IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite",
+   "kind": "fragment_of",
+   "to": "IUT3.Rem3_1_1"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionFinite"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard",
+   "kind": "fragment_of",
+   "to": "IUT3.Rem3_1_1"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard"
+  },
+  {
    "from": "IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum",
    "kind": "fragment_of",
    "to": "IUT3.Rem3_1_1"
@@ -30602,6 +30818,66 @@
    "from": "IUT3.Rem3_1_1.frag.nfIdeal_sum_ramification_inertia",
    "kind": "formalized_by",
    "to": "lean:IUT.PaperIII.Corollary312.nfIdeal_sum_ramification_inertia"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_degreeSum",
+   "kind": "fragment_of",
+   "to": "IUT3.Rem3_1_1"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_degreeSum",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_fiber_card",
+   "kind": "fragment_of",
+   "to": "IUT3.Rem3_1_1"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_fiber_card",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_fiber_ef",
+   "kind": "fragment_of",
+   "to": "IUT3.Rem3_1_1"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_fiber_ef",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_ef"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_fullFiber",
+   "kind": "fragment_of",
+   "to": "IUT3.Rem3_1_1"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_fullFiber",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_localMatch",
+   "kind": "fragment_of",
+   "to": "IUT3.Rem3_1_1"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_localMatch",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_residueDegree",
+   "kind": "fragment_of",
+   "to": "IUT3.Rem3_1_1"
+  },
+  {
+   "from": "IUT3.Rem3_1_1.frag.splitWitness_residueDegree",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_residueDegree"
   },
   {
    "from": "IUT3.Rem3_1_1.frag.wpc_product_weights",
@@ -32892,6 +33168,26 @@
    "from": "IUT3.Thm3_11.i.Ind2.frag.tensor_pure_action",
    "kind": "formalized_by",
    "to": "lean:IUT.PaperIII.Corollary312.ind2PacketAction_tprod"
+  },
+  {
+   "from": "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_range",
+   "kind": "fragment_of",
+   "to": "IUT3.Thm3_11.i.Ind2"
+  },
+  {
+   "from": "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_range",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range"
+  },
+  {
+   "from": "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_witness_five",
+   "kind": "fragment_of",
+   "to": "IUT3.Thm3_11.i.Ind2"
+  },
+  {
+   "from": "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_witness_five",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five"
   },
   {
    "from": "IUT3.Thm3_11.i.Ind2.frag.tensor_split_scalar",
@@ -36139,6 +36435,26 @@
    "to": "lean:IUT.Prerequisites.PadicVolume.padicMuLog_logUnit_bounds"
   },
   {
+   "from": "IUT4.Prop1_4.frag.log_content",
+   "kind": "fragment_of",
+   "to": "IUT4.Prop1_4"
+  },
+  {
+   "from": "IUT4.Prop1_4.frag.log_content",
+   "kind": "depends_on",
+   "to": "IUT4.Prop1_4.frag.haar_content"
+  },
+  {
+   "from": "IUT4.Prop1_4.frag.log_content",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIV.LocalFields.logContent_eq"
+  },
+  {
+   "from": "IUT4.Prop1_4.frag.log_content",
+   "kind": "depends_on_external",
+   "to": "ref:AbsTopIII"
+  },
+  {
    "from": "IUT4.Prop1_4.frag.many_muLog_average",
    "kind": "depends_on",
    "to": "IUT4.Prop1_1.frag.locdisc_disc_different"
@@ -36297,6 +36613,46 @@
    "from": "IUT4.Prop1_4.frag.packet",
    "kind": "formalized_by",
    "to": "lean:IUT.Prerequisites.PadicVolume.padicPacketMuLog_p_zpow_smul"
+  },
+  {
+   "from": "IUT4.Prop1_4.frag.packet_compact_open_content",
+   "kind": "fragment_of",
+   "to": "IUT4.Prop1_4"
+  },
+  {
+   "from": "IUT4.Prop1_4.frag.packet_compact_open_content",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContent_eq_haar"
+  },
+  {
+   "from": "IUT4.Prop1_4.frag.packet_content_coordinate_test",
+   "kind": "fragment_of",
+   "to": "IUT4.Prop1_4"
+  },
+  {
+   "from": "IUT4.Prop1_4.frag.packet_content_coordinate_test",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContent_coordinate_test"
+  },
+  {
+   "from": "IUT4.Prop1_4.frag.packet_content_rectangle",
+   "kind": "fragment_of",
+   "to": "IUT4.Prop1_4"
+  },
+  {
+   "from": "IUT4.Prop1_4.frag.packet_content_rectangle",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContent_log_rectangle"
+  },
+  {
+   "from": "IUT4.Prop1_4.frag.packet_content_transport",
+   "kind": "fragment_of",
+   "to": "IUT4.Prop1_4"
+  },
+  {
+   "from": "IUT4.Prop1_4.frag.packet_content_transport",
+   "kind": "formalized_by",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport"
   },
   {
    "from": "IUT4.Prop1_4.frag.padicPosFiniteSet",
@@ -58859,6 +59215,16 @@
    "to": "lean:IUT.PaperII.IsmFiniteLevel.ismLogLattice"
   },
   {
+   "from": "lean:IUT.PaperII.IsmFiniteLevel.ismFiniteLevel.congr_simp",
+   "kind": "lean_uses",
+   "to": "ext:RingHomInvPair.ids"
+  },
+  {
+   "from": "lean:IUT.PaperII.IsmFiniteLevel.ismFiniteLevel.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperII.IsmFiniteLevel.ismFiniteLevel"
+  },
+  {
    "from": "lean:IUT.PaperII.IsmFiniteLevel.ismFiniteLevel_image_fixedField",
    "kind": "lean_uses",
    "to": "ext:IntermediateField.mem_fixedField_iff"
@@ -66279,6 +66645,21 @@
    "to": "lean:IUT.PaperIII.Corollary312.logVolume"
   },
   {
+   "from": "lean:IUT.PaperIII.Corollary312.ModelNegativeQLogVolume",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ModelNegativeQLogVolume",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.PlaceWeights"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ModelNegativeQLogVolume",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.globalQLogVolume"
+  },
+  {
    "from": "lean:IUT.PaperIII.Corollary312.NonzeroLabel",
    "kind": "lean_uses",
    "to": "lean:IUT.PaperII.Labels.AbsLabel"
@@ -72484,6 +72865,391 @@
    "to": "lean:IUT.PaperIV.LocalFields.extLogUnit_image_subset_extLogShell"
   },
   {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.RingOfIntegers.instIsDedekindDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.RingOfIntegers.instIsFractionRing"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionContinuousSMul",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionContinuousSMul",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionContinuousSMul",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionContinuousSMul",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionContinuousSMul",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_continuous"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionContinuousSMul",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionFinite",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionFinite",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionFinite",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionFinite",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionFinite",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime_eq_iff_liesOver"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerAlgebra",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.RingOfIntegers.instIsDedekindDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerAlgebra",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.RingOfIntegers.instIsFractionRing"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerAlgebra",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerAlgebra",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerAlgebra",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerAlgebra",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerMatch",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.RingOfIntegers.instIsDedekindDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerMatch",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.RingOfIntegers.instIsFractionRing"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerAlgebra"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerTower",
+   "kind": "lean_uses",
+   "to": "ext:IsScalarTower.of_algebraMap_eq"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerTower",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.RingOfIntegers.instIsDedekindDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerTower",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.RingOfIntegers.instIsFractionRing"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerTower",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerTower",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerTower",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerTower",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerAlgebra"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerTower",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionRatTower",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionRatTower",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionRatTower",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionRatTower",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionRatTower",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_rat"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionRatTower",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueEquiv"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdeal_prime_absNorm"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionFinite"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerAlgebra"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerMatch"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerTower"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_isLocalRing"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_maximalIdeal_liesOver"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.unitVolResidueDegree"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.unitVol_card_residueField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueEquiv_mk",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueEquiv"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime_eq_iff_liesOver"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_continuous",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_continuous",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_continuous",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_continuous",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_continuous",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime_eq_iff_liesOver"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_rat",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.RingOfIntegers.instIsDedekindDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_rat",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.RingOfIntegers.instIsFractionRing"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_rat",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.to_charZero"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_rat",
+   "kind": "lean_uses",
+   "to": "ext:Padic.instCharZero"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_rat",
+   "kind": "lean_uses",
+   "to": "ext:RingHom.map_rat_algebraMap"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_rat",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_rat",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_rat",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_rat",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
    "from": "lean:IUT.PaperIII.Corollary312.finite_nonzeroLabel",
    "kind": "lean_uses",
    "to": "ext:And.right"
@@ -73589,6 +74355,21 @@
    "to": "lean:IUT.PaperIII.Corollary312.ismScalarFamilyGroup"
   },
   {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2PacketAction.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2Packet"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2PacketAction.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2PacketAction"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2PacketAction.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ismScalarFamilyGroup"
+  },
+  {
    "from": "lean:IUT.PaperIII.Corollary312.ind2PacketAction_block",
    "kind": "lean_uses",
    "to": "lean:IUT.PaperII.IsmRigidity.ismRigidClassFieldClaim"
@@ -73759,6 +74540,81 @@
    "to": "lean:IUT.PaperIII.Corollary312.ismScalarFamilyGroup"
   },
   {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperII.IsmFiniteLevel.ismFiniteLevel"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2Packet"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2PacketAction"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2PacketAction_tprod"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2Restricts"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2Sharpness_five"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2SplitSign"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2SplitSign_apply"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ismScalarAction"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ismScalarFamilyGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.scalHullNormOne"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.scalHull_iUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.scalHull_mem_normOne_iff"
+  },
+  {
    "from": "lean:IUT.PaperIII.Corollary312.ind2Restricts",
    "kind": "lean_uses",
    "to": "lean:IUT.PaperIII.Corollary312.ind2Packet"
@@ -73770,6 +74626,36 @@
   },
   {
    "from": "lean:IUT.PaperIII.Corollary312.ind2Restricts",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ismScalarFamilyGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2Packet"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2PacketAction"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2PacketAction_tprod"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind2Restricts"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ismScalarAction"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range",
    "kind": "lean_uses",
    "to": "lean:IUT.PaperIII.Corollary312.ismScalarFamilyGroup"
   },
@@ -74682,6 +75568,1391 @@
    "from": "lean:IUT.PaperIII.Corollary312.logVolume_neg_iff",
    "kind": "lean_uses",
    "to": "lean:IUT.PaperIII.Corollary312.logVolume"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "ext:Set.iUnion_prod'"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "ext:congrArg"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.mk"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnImage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDiscrete"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullForms"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_isHullMap"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDiscrete"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union",
+   "kind": "lean_uses",
+   "to": "ext:Set.iUnion_prod'"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.image"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.unionImages"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDiscrete"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admHullSupport"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admQSupport"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admSettings"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admThetaLogVolume_eq_real_sum"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admWeights"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.mk"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.Containment"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.unionImages"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.μ"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.GlobalLogVolumeComparison"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.ContainerStable"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.logVol_hull_jointColumnUnion_le_shellContainer"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ModelPilotProjectionCoverage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.PlaceWeights"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.PlaceWeights.placeWeight"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.PlacewiseContainment"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.UpperSemiCompatible"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.shellContainer"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.globalLogVolumeComparison_of_placewiseContainment"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.globalThetaLogVolume"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.logVolume"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.logVolume_mono"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDiscrete"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullForms"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullNondeg"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_isCompact_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_isHullMap"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_isLeast"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admConclusion_of_placewiseContainment"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admHullPos"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.mk"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.Containment"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.unionImages"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.μ"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.Conclusion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.LogVolumeAlmostAllZero"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ModelNegativeQLogVolume"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ModelPilotProjectionCoverage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.PlaceWeights"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.PlacewiseContainment"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.globalPilotLogVolumes"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDiscrete"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullForms"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullNondeg"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_isCompact_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_isLeast"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ModelPilotProjectionCoverage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDiscrete"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullForms"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullNondeg"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_isLeast"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_mem_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitColumns",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitColumns",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.mk"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitColumns",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1SplitGenerators"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitColumns",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitSmall"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitColumns",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullIntegers"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitColumns",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.baseRegion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.baseRegion_subset_orbitUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.ind1"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.ind2"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnImage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.orbitImage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.orbitUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ModelPilotProjectionCoverage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.columnRegion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1SplitGenerators"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1SplitSwap"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitColumns"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitQ"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitSmall"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_mem_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.baseRegion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnImage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.orbitImage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.orbitUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.columnRegion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1SplitGenerators"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1SplitSwap"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitColumns"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitQ"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitSmall"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_mem_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.baseRegion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnImage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.orbitImage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.orbitUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.columnRegion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.shellContainer"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1SplitGenerators"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1SplitOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1Split_orbitHull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitColumns"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitSmall"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullIntegers"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_mem_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitMeasure",
+   "kind": "lean_uses",
+   "to": "ext:IsUltrametricDist.nonarchimedeanAddGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitMeasure",
+   "kind": "lean_uses",
+   "to": "ext:NonarchimedeanAddGroup.toIsTopologicalAddGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitMeasure",
+   "kind": "lean_uses",
+   "to": "ext:Padic.instIsUltrametricDist"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitMeasure",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicVolZp"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitOrbit",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitOrbit",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.columnRegion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitOrbit",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1SplitOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitOrbit",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitColumns"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitQ",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitSmall"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.ContainerStable"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.containerOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.ind1"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.ind2"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion_subset_containerOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.orbitUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.orbitUnion_containerOrbit_eq"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.UpperSemiCompatible"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.columnRegion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.mk"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.shellContainer"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1SplitGenerators"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1Split_containerStable"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitColumns"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitMeasure"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitQ"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitSmall"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDiscrete_padic"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullIntegers"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullNondeg"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal_one"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_isCompact_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_mem_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSetting.congr_simp",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitSetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitSmall",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.hull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.hullOfUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.qPilot"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.unionImages"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ComparisonSetting.μ"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.GlobalLogVolumeComparison"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.ContainerStable"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.containerOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.ind1"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.ind2"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointColumnUnion_subset_containerOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.jointGroup"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.orbitUnion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.IndeterminacyOrbit.orbitUnion_containerOrbit_eq"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ModelPilotProjectionCoverage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.PlaceWeights"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.PlacewiseContainment"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.UpperSemiCompatible"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.columnRegion"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.mk"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.VerticalRegionFamily.shellContainer"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.globalLogVolume"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.globalQLogVolume"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.globalThetaLogVolume"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1SplitGenerators"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.ind1Split_containerStable"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.logVolume"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitColumns"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitHull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitMeasure"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitOrbit"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitQ"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitSetting"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.modelSplitSmall"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDiscrete_padic"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullDomain"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullForms"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullIntegers"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullNondeg"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHullPrincipal_one"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_isCompact_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_measure_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.pktHull_mem_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.unitPlaceWeights"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.weightedLocalLogVolume"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicVolZp"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicVol_measure_smul"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicVol_padic_unitBall"
   },
   {
    "from": "lean:IUT.PaperIII.Corollary312.nfIdealLocalMatch",
@@ -77502,6 +79773,511 @@
    "from": "lean:IUT.PaperIII.Corollary312.scalHull_tensor_smul",
    "kind": "lean_uses",
    "to": "lean:IUT.PaperIII.Corollary312.scalHull_tensor_image"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessFiber",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessBaseIdeal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessFiber",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessIdeal",
+   "kind": "lean_uses",
+   "to": "ext:CyclotomicField.instNumberField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessIdeal",
+   "kind": "lean_uses",
+   "to": "ext:Nat.instAtLeastTwoHAddOfNat"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessIdeal",
+   "kind": "lean_uses",
+   "to": "ext:Nat.instNeZeroSucc"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessIdeal",
+   "kind": "lean_uses",
+   "to": "ext:NumberField.RingOfIntegers.instIsFractionRing"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessIdeal",
+   "kind": "lean_uses",
+   "to": "ext:Rat.numberField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessIdeal",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessLocal",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessLocal",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessBaseIdeal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessFiber"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime",
+   "kind": "lean_uses",
+   "to": "ext:of_decide_eq_true"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admNFLocalDegreeSum"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdeal_admNFLocalDegreeSum"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessLocal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_finrank"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdeal_sum_ramification_inertia"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessBaseIdeal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessFiber"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_ef"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_finrank"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_ef",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_ef",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessBaseIdeal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_ef",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessFiber"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_ef",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_ef",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_finrank",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime_eq_iff_liesOver"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessBaseIdeal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessFiber"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealLocalMatch"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime_eq_iff_liesOver"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessBaseIdeal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessFiber"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessLocal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_ef"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_residueDegree"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.unitVolResidueDegree"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_residueDegree",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_residueDegree",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_residueDegree",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_isLocalRing"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_residueDegree",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_maximalIdeal_liesOver"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_residueDegree",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.unitVolResidueDegree"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_residueDegree",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.unitVol_card_residueField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealPrime_eq_iff_liesOver"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdealSupport"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdeal_mem_support"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessBaseIdeal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessIdeal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admSettings"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.AdmissiblePlaceFamily.admWeights"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admArField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admAr_fact"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admNFFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.admNFMeasFamily"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.globalThetaLogVolume"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.nfIdeal_admNFFamily_theta"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessField"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessIdeal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessLocal"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_finrank"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch"
+  },
+  {
+   "from": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIII.Corollary312.splitWitness_support"
   },
   {
    "from": "lean:IUT.PaperIII.Corollary312.stepXIf_inclusion_iff_inequality",
@@ -85769,6 +88545,241 @@
    "to": "lean:IUT.PaperIV.LocalFields.locDisc_norm_discr_pow"
   },
   {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLogOnePlus"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLogOnePlus_image_closedBall"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLogUnit"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLogUnit_one_add"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLog_isUltrametricDist"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLog_lt_one_of_mul_pow_lt_one"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLog_norm_one_add"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContentIntegers"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContentLaws"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContentTranslate"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContent_coset_partition"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_closedBall_eq_range_mul"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_isLocalRing"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_isUnit_iff"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_maximalIdeal_liesOver"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_range_units_eq_unitSphere"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_uniformizer"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.unitVolIncl"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.unitVolLogHom"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.volBridge_range_mul_eq_smul"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLogOnePlus"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLogOnePlus_image_closedBall"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLogOnePlus_injOn"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLogUnit"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLogUnit_one_add"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLog_isUltrametricDist"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLog_lt_one_of_mul_pow_lt_one"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLog_norm_natCast"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLog_norm_one_add"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.logContent_padicMuLog"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_closedBall_eq_range_mul"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_isUnit_iff"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_range_units_eq_unitSphere"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.unitVolIncl"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.unitVolLogHom"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.unitVol_extLogUnit_one"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.volBridge_muLog_integralClosure"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.volBridge_muLog_smul"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.volBridge_range_mul_eq_smul"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicMuLog"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_padicMuLog",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLogUnit"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_padicMuLog",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContentIntegers"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_padicMuLog",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContentLaws"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_padicMuLog",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContent_haar_laws"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_padicMuLog",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContent_log_eq_padicMuLog"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_padicMuLog",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.logContent_eq"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.logContent_padicMuLog",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicMuLog"
+  },
+  {
    "from": "lean:IUT.PaperIV.LocalFields.logLatticeEquiv",
    "kind": "lean_uses",
    "to": "lean:IUT.PaperIV.LocalFields.logLatticePacketMap"
@@ -86232,6 +89243,236 @@
    "from": "lean:IUT.PaperIV.LocalFields.one_le_differentOrder_of_dvd_ramificationIdx_padic",
    "kind": "lean_uses",
    "to": "lean:IUT.PaperIV.LocalFields.ramificationIdx_pos_of_liesOver"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContentIdeal",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetNormalizationSet"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContentIntegers",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContentBox"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContentIntegers",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicVol_unitBall_isOpen_isCompact"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coe_integers",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContentIntegers"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coe_integers",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetNormalizationSet"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coe_integers",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.volBridge_padicVolIntegral_iff"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coe_integers",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicVolIntegral"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coordinate_test",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetNormalizationSet"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coordinate_test",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_norm_natCast_p"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coordinate_test",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.ppv_muLog_principal"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coordinate_test",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.ppv_sum_finrank"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coordinate_test",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicPacketMuLog"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coset_partition",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.extLog_isUltrametricDist"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coset_partition",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContentTranslate"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coset_partition",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContentIdeal"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coset_partition",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetNormalizationSet"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coset_partition",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_closedBall_eq_range_mul"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coset_partition",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_integralClosure_eq_unitBall"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coset_partition",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.padicBridge_norm_natCast_p"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coset_partition",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.volBridge_padicVolIntegral_iff"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_coset_partition",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.volBridge_range_mul_eq_smul"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_eq_haar",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContentLaws"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_eq_haar",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContentTranslate"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_eq_haar",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContentIdeal"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_eq_haar",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContentIntegers"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_eq_haar",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContent_coe_integers"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_eq_haar",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContent_coset_partition"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_eq_haar",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetNormalizationSet"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_eq_haar",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packet_zero_mem_normalization"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContentLaws"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContentBox"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContentIntegers"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetNormalizationSet"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packet_muLog_pi_region"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicPacketMuLog"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.haarContentLaws"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContentIntegers"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContent_coe_integers"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetContent_eq_haar"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packetNormalizationSet"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packet_muLog_transport"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packet_normalization_image"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport",
+   "kind": "lean_uses",
+   "to": "lean:IUT.PaperIV.LocalFields.packet_zero_mem_normalization"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicMuLog"
+  },
+  {
+   "from": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport",
+   "kind": "lean_uses",
+   "to": "lean:IUT.Prerequisites.PadicVolume.padicPacketMuLog"
   },
   {
    "from": "lean:IUT.PaperIV.LocalFields.packetIdMap",
@@ -141763,6 +145004,45 @@
   },
   {
    "distance_from_abc": null,
+   "id": "IUT3.Cor3_12.StepXI.f.frag.model_comparison_assembly",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Cor3_12.StepXI.f",
+   "proof_status": "CONDITIONALLY_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Cor3_12.StepXI.f.frag.model_comparison_split_strict",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.modelSplitStrict",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Cor3_12.StepXI.f",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Cor3_12.StepXI.f.frag.model_projection_containment",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Cor3_12.StepXI.f",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
    "id": "IUT3.Cor3_12.StepXI.f.frag.stepXIf_inclusion_iff_inequality",
    "kind": "fragment",
    "lean_declaration": "IUT.PaperIII.Corollary312.stepXIf_inclusion_iff_inequality",
@@ -143147,6 +146427,32 @@
    "type": "fragment"
   },
   {
+   "distance_from_abc": null,
+   "id": "IUT3.Prop3_9.iii.frag.splitWitness_support",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_support",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Prop3_9.iii",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Prop3_9.iii.frag.splitWitness_theta",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_theta",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Prop3_9.iii",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
    "distance_from_abc": 3,
    "id": "IUT3.Prop3_9.iv",
    "kind": "Proposition",
@@ -143659,6 +146965,32 @@
   },
   {
    "distance_from_abc": null,
+   "id": "IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionFinite",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Rem3_1_1",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Rem3_1_1",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
    "id": "IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum",
    "kind": "fragment",
    "lean_declaration": "IUT.PaperIII.Corollary312.nfIdeal_admNFLocalDegreeSum",
@@ -143675,6 +147007,84 @@
    "id": "IUT3.Rem3_1_1.frag.nfIdeal_sum_ramification_inertia",
    "kind": "fragment",
    "lean_declaration": "IUT.PaperIII.Corollary312.nfIdeal_sum_ramification_inertia",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Rem3_1_1",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Rem3_1_1.frag.splitWitness_degreeSum",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Rem3_1_1",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Rem3_1_1.frag.splitWitness_fiber_card",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Rem3_1_1",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Rem3_1_1.frag.splitWitness_fiber_ef",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fiber_ef",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Rem3_1_1",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Rem3_1_1.frag.splitWitness_fullFiber",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Rem3_1_1",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Rem3_1_1.frag.splitWitness_localMatch",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Rem3_1_1",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Rem3_1_1.frag.splitWitness_residueDegree",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_residueDegree",
    "on_critical_path": false,
    "paper": 3,
    "parent": "IUT3.Rem3_1_1",
@@ -144767,6 +148177,32 @@
    "id": "IUT3.Thm3_11.i.Ind2.frag.tensor_pure_action",
    "kind": "fragment",
    "lean_declaration": "IUT.PaperIII.Corollary312.ind2PacketAction_tprod",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Thm3_11.i.Ind2",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_range",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range",
+   "on_critical_path": false,
+   "paper": 3,
+   "parent": "IUT3.Thm3_11.i.Ind2",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_witness_five",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
    "on_critical_path": false,
    "paper": 3,
    "parent": "IUT3.Thm3_11.i.Ind2",
@@ -148165,6 +151601,19 @@
   },
   {
    "distance_from_abc": null,
+   "id": "IUT4.Prop1_4.frag.log_content",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIV.LocalFields.logContent_eq",
+   "on_critical_path": false,
+   "paper": 4,
+   "parent": "IUT4.Prop1_4",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
    "id": "IUT4.Prop1_4.frag.many_muLog_average",
    "kind": "fragment",
    "lean_declaration": "IUT.Audit.TensorOrderIndexAllowance.tOrdAllow_muLog_avg",
@@ -148298,6 +151747,58 @@
    "id": "IUT4.Prop1_4.frag.packet",
    "kind": "fragment",
    "lean_declaration": "IUT.Prerequisites.PadicVolume.padicPacketMuLog_p_zpow_smul",
+   "on_critical_path": false,
+   "paper": 4,
+   "parent": "IUT4.Prop1_4",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT4.Prop1_4.frag.packet_compact_open_content",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_eq_haar",
+   "on_critical_path": false,
+   "paper": 4,
+   "parent": "IUT4.Prop1_4",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT4.Prop1_4.frag.packet_content_coordinate_test",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_coordinate_test",
+   "on_critical_path": false,
+   "paper": 4,
+   "parent": "IUT4.Prop1_4",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT4.Prop1_4.frag.packet_content_rectangle",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+   "on_critical_path": false,
+   "paper": 4,
+   "parent": "IUT4.Prop1_4",
+   "proof_status": "KERNEL_VERIFIED",
+   "statement_status": "STATEMENT_FORMALIZED",
+   "title": null,
+   "type": "fragment"
+  },
+  {
+   "distance_from_abc": null,
+   "id": "IUT4.Prop1_4.frag.packet_content_transport",
+   "kind": "fragment",
+   "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_log_transport",
    "on_critical_path": false,
    "paper": 4,
    "parent": "IUT4.Prop1_4",
@@ -151679,6 +155180,10 @@
    "type": "external_lean_theorem"
   },
   {
+   "id": "ext:CyclotomicField.instNumberField",
+   "type": "external_lean_theorem"
+  },
+  {
    "id": "ext:Decidable.byContradiction",
    "type": "external_lean_theorem"
   },
@@ -152463,6 +155968,10 @@
    "type": "external_lean_theorem"
   },
   {
+   "id": "ext:Padic.instCharZero",
+   "type": "external_lean_theorem"
+  },
+  {
    "id": "ext:Padic.instIsUltrametricDist",
    "type": "external_lean_theorem"
   },
@@ -152659,6 +156168,10 @@
    "type": "external_lean_theorem"
   },
   {
+   "id": "ext:RingHom.map_rat_algebraMap",
+   "type": "external_lean_theorem"
+  },
+  {
    "id": "ext:RingHom.map_zero",
    "type": "external_lean_theorem"
   },
@@ -152708,6 +156221,10 @@
   },
   {
    "id": "ext:Set.iUnion_const",
+   "type": "external_lean_theorem"
+  },
+  {
+   "id": "ext:Set.iUnion_prod'",
    "type": "external_lean_theorem"
   },
   {
@@ -166206,6 +169723,17 @@
     "Quot.sound",
     "propext"
    ],
+   "id": "lean:IUT.PaperII.IsmFiniteLevel.ismFiniteLevel.congr_simp",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.Ind2RestrictionWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
    "id": "lean:IUT.PaperII.IsmFiniteLevel.ismFiniteLevel_image_fixedField",
    "kind": "theorem",
    "module": "IUT.PaperII.IsmFiniteLevel",
@@ -169255,6 +172783,24 @@
   },
   {
    "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.ModelNegativeQLogVolume",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [],
+   "id": "lean:IUT.PaperIII.Corollary312.ModelPilotProjectionCoverage",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
     "Quot.sound",
     "propext"
    ],
@@ -171504,6 +175050,160 @@
     "Quot.sound",
     "propext"
    ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionAlgebra",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionContinuousSMul",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionFinite",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerAlgebra",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerMatch",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionIntegerTower",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionRatTower",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueDegree_of_integerMatch",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueEquiv",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionResidueEquiv_mk",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_continuous",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.finitePlaceCompletionScalarMap_rat",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
    "id": "lean:IUT.PaperIII.Corollary312.finite_nonzeroLabel",
    "kind": "theorem",
    "module": "IUT.PaperIII.Corollary312.LabelAverage",
@@ -171878,6 +175578,17 @@
     "Quot.sound",
     "propext"
    ],
+   "id": "lean:IUT.PaperIII.Corollary312.ind2PacketAction.congr_simp",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.Ind2RestrictionWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
    "id": "lean:IUT.PaperIII.Corollary312.ind2PacketAction_block",
    "kind": "theorem",
    "module": "IUT.PaperIII.Corollary312.Ind2TensorTransport",
@@ -171922,9 +175633,31 @@
     "Quot.sound",
     "propext"
    ],
+   "id": "lean:IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.Ind2RestrictionWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
    "id": "lean:IUT.PaperIII.Corollary312.ind2Restricts",
    "kind": "definition",
    "module": "IUT.PaperIII.Corollary312.Ind2TensorTransport",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.Ind2RestrictionWitness",
    "type": "lean_declaration"
   },
   {
@@ -172306,6 +176039,193 @@
    "id": "lean:IUT.PaperIII.Corollary312.measureInvariantSubgroup",
    "kind": "definition",
    "module": "IUT.PaperIII.Corollary312.Indeterminacy",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting.congr_simp",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelAssemblySetting_union",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelSplitColumns",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelSplitCoverage",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelSplitDisjoint",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelSplitHull",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelSplitMeasure",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelSplitOrbit",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelSplitQ",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelSplitSetting",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelSplitSetting.congr_simp",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelSplitSmall",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.modelSplitStrict",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
    "type": "lean_declaration"
   },
   {
@@ -173659,6 +177579,181 @@
    "id": "lean:IUT.PaperIII.Corollary312.scalHull_tensor_smul",
    "kind": "theorem",
    "module": "IUT.PaperIII.Corollary312.ScalarOrbitHull",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitnessBaseIdeal",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitnessFiber",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitnessField",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitnessIdeal",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitnessLocal",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitnessPlace",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitnessPrime",
+   "kind": "definition",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitness_fiber_ef",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitness_finrank",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitness_localMatch",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitness_residueDegree",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitness_support",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIII.Corollary312.splitWitness_theta",
+   "kind": "theorem",
+   "module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
    "type": "lean_declaration"
   },
   {
@@ -178439,6 +182534,39 @@
     "Quot.sound",
     "propext"
    ],
+   "id": "lean:IUT.PaperIV.LocalFields.logContent_eq",
+   "kind": "theorem",
+   "module": "IUT.PaperIV.LocalFields.LogCompactOpenVolume",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIV.LocalFields.logContent_five",
+   "kind": "theorem",
+   "module": "IUT.PaperIV.LocalFields.LogCompactOpenVolume",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIV.LocalFields.logContent_padicMuLog",
+   "kind": "theorem",
+   "module": "IUT.PaperIV.LocalFields.LogCompactOpenVolume",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
    "id": "lean:IUT.PaperIV.LocalFields.logLatticeEquiv",
    "kind": "definition",
    "module": "IUT.PaperIV.LocalFields.LogLatticeIdentification",
@@ -178607,6 +182735,105 @@
    "id": "lean:IUT.PaperIV.LocalFields.one_le_differentOrder_of_dvd_ramificationIdx_padic",
    "kind": "theorem",
    "module": "IUT.PaperIV.LocalFields.Tame",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIV.LocalFields.packetContentBox",
+   "kind": "definition",
+   "module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIV.LocalFields.packetContentIdeal",
+   "kind": "definition",
+   "module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIV.LocalFields.packetContentIntegers",
+   "kind": "definition",
+   "module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIV.LocalFields.packetContent_coe_integers",
+   "kind": "theorem",
+   "module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIV.LocalFields.packetContent_coordinate_test",
+   "kind": "theorem",
+   "module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIV.LocalFields.packetContent_coset_partition",
+   "kind": "theorem",
+   "module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIV.LocalFields.packetContent_eq_haar",
+   "kind": "theorem",
+   "module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+   "kind": "theorem",
+   "module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+   "type": "lean_declaration"
+  },
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "id": "lean:IUT.PaperIV.LocalFields.packetContent_log_transport",
+   "kind": "theorem",
+   "module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
    "type": "lean_declaration"
   },
   {

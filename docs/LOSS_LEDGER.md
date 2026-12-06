@@ -306,6 +306,9 @@ identification of any loss with `c` is an obligation that the library does not m
   In `Ind2TensorTransport.lean`, under `ismRigidClassFieldClaim` and the
   assumed pure tensor restriction `ind2Restricts`, each block inherits one product of
   input units and the modeled orbit leaves the hull and its normalized log-volume unchanged.
+  The separate witness `ind2RestrictionWitness_five` proves the restriction for identity
+  and global negation, and proves failure for the enlarged set with one split sign flip.
+  It does not identify the source action or settle the class field premise.
 * **Allowance in IUT IV.** Step (v), page 27: (Ind1) and (Ind2) "are taken into account by the
   arbitrary nature of the automorphism φ" of Proposition 1.4 (iii), and (Ind3) by considering
   upper bounds together with a nonpositive power of `p_{v_ℚ}`. Step (vi), page 29: the

@@ -2746,7 +2746,15 @@
       "IUT3.Rem3_1_1.frag.wpc_product_weights",
       "IUT3.Rem3_1_1.frag.admNFWeights",
       "IUT3.Rem3_1_1.frag.nfIdeal_sum_ramification_inertia",
-      "IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum"
+      "IUT3.Rem3_1_1.frag.nfIdeal_admNFLocalDegreeSum",
+      "IUT3.Rem3_1_1.frag.splitWitness_fiber_ef",
+      "IUT3.Rem3_1_1.frag.splitWitness_fiber_card",
+      "IUT3.Rem3_1_1.frag.splitWitness_residueDegree",
+      "IUT3.Rem3_1_1.frag.splitWitness_localMatch",
+      "IUT3.Rem3_1_1.frag.splitWitness_fullFiber",
+      "IUT3.Rem3_1_1.frag.splitWitness_degreeSum",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite",
+      "IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard"
     ]
   },
   "IUT3.Rem3_1_1.frag.wpkt_e_weighted": {
@@ -4471,7 +4479,9 @@
       "IUT3.Prop3_9.iii.frag.admNFDegree_le",
       "IUT3.Prop3_9.iii.frag.nfIdeal_log_absNorm",
       "IUT3.Prop3_9.iii.frag.nfIdeal_admNFDegree",
-      "IUT3.Prop3_9.iii.frag.nfIdeal_admNFFamily_theta"
+      "IUT3.Prop3_9.iii.frag.nfIdeal_admNFFamily_theta",
+      "IUT3.Prop3_9.iii.frag.splitWitness_support",
+      "IUT3.Prop3_9.iii.frag.splitWitness_theta"
     ]
   },
   "IUT3.Prop3_9.iii.frag.globalLogVolume": {
@@ -6133,7 +6143,9 @@
       "IUT3.Thm3_11.i.Ind2.frag.tensor_block_scalar",
       "IUT3.Thm3_11.i.Ind2.frag.tensor_split_scalar",
       "IUT3.Thm3_11.i.Ind2.frag.tensor_orbit_hull",
-      "IUT3.Thm3_11.i.Ind2.frag.tensor_split_sign"
+      "IUT3.Thm3_11.i.Ind2.frag.tensor_split_sign",
+      "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_range",
+      "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_witness_five"
     ],
     "source": {
       "paper": "Inter-universal Teichmuller Theory III",
@@ -8030,7 +8042,10 @@
     "fragments": [
       "IUT3.Cor3_12.StepXI.f.frag.stepXIf_inclusion_iff_inequality",
       "IUT3.Cor3_12.StepXI.f.frag.logVolumeComparison_of_containment",
-      "IUT3.Cor3_12.StepXI.f.frag.example_global_not_placewise"
+      "IUT3.Cor3_12.StepXI.f.frag.example_global_not_placewise",
+      "IUT3.Cor3_12.StepXI.f.frag.model_projection_containment",
+      "IUT3.Cor3_12.StepXI.f.frag.model_comparison_assembly",
+      "IUT3.Cor3_12.StepXI.f.frag.model_comparison_split_strict"
     ]
   },
   "IUT3.Cor3_12.StepXI.g": {
@@ -10400,5 +10415,368 @@
     "statement_status": "STATEMENT_FORMALIZED",
     "proof_status": "KERNEL_VERIFIED",
     "scope": "model_test"
+  },
+  "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_range": {
+    "kind": "fragment",
+    "parent": "IUT3.Thm3_11.i.Ind2",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 32, 92 to 93, 154 to 155",
+      "pages_read": "rendered and checked: pages 32, 92, 93, 154, 155"
+    },
+    "content": "Pure tensors determine each packet action. A set satisfies the modeled restriction exactly when it is contained in the range of the action of tuples of compatible families.",
+    "explicit_hypotheses": [
+      "Prime p, a common ambient field with compatible Q_p and Z_p algebra structures, and an indexed family of finite intermediate fields.",
+      "A supplied set of Q_p-linear automorphisms of the packet."
+    ],
+    "implicit_hypotheses": [],
+    "conclusion": "ind2Restricts holds if and only if the supplied set is contained in the range of ind2PacketAction.",
+    "definitions_required": [
+      "ind2Restricts",
+      "ind2PacketAction"
+    ],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.ind2Restricts_iff_subset_range",
+    "lean_module": "IUT.PaperIII.Corollary312.Ind2RestrictionWitness",
+    "covers": "Range criterion for the finite-level model motivated by the input summand indexing on pages 92 and 154.",
+    "not_covered": "No identification with the reconstructed action and no claim that this criterion holds for its maps.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test"
+  },
+  "IUT3.Thm3_11.i.Ind2.frag.tensor_restriction_witness_five": {
+    "kind": "fragment",
+    "parent": "IUT3.Thm3_11.i.Ind2",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 32, 92 to 93, 154 to 155",
+      "pages_read": "rendered and checked: pages 32, 92, 93, 154, 155"
+    },
+    "content": "In a split quadratic packet at five, identity and negation in just one input factor induce distinct packet maps. The two maps are identity and global negation. The pair restricts and leaves the split hull of every region unchanged, without the class field premise.",
+    "explicit_hypotheses": [],
+    "implicit_hypotheses": [],
+    "conclusion": "There exists a degree-two intermediate field, a two-coordinate packet splitting, and a compatible family with the stated restriction and hull properties. Adjoining the sign flip at split coordinate zero fails restriction.",
+    "definitions_required": [
+      "ind2Restricts",
+      "ind2PacketAction",
+      "ind2SplitSign",
+      "pktHull"
+    ],
+    "results_used": [],
+    "external_dependencies": [],
+    "lean_declaration": "IUT.PaperIII.Corollary312.ind2RestrictionWitness_five",
+    "lean_module": "IUT.PaperIII.Corollary312.Ind2RestrictionWitness",
+    "covers": "Witness and separation for the modeled input summand restriction.",
+    "not_covered": "The reconstructed actions and pilot regions, and the class field premise of the general hull theorem.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "ambiguities": [],
+    "scope": "model_test"
+  },
+  "IUT3.Rem3_1_1.frag.splitWitness_fiber_ef": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94, 115, 117"
+    },
+    "content": "Both degrees at every prime in the cyclotomic fiber over 5.",
+    "explicit_hypotheses": [
+      "A prime in the fiber of (5) in the ring of integers of Q(zeta_4)."
+    ],
+    "conclusion": "For every prime in the fiber of (5) in Q(zeta_4), the ramification index and inertia degree both equal 1.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fiber_ef",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+    "covers": "Computes the global arithmetic inputs for the weight denominator in the single-label identity-tower setting.",
+    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Rem3_1_1.frag.splitWitness_fiber_card": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94, 115, 117"
+    },
+    "content": "Cardinality of the entire cyclotomic fiber over 5.",
+    "explicit_hypotheses": [],
+    "conclusion": "There are exactly two primes in the ring of integers of Q(zeta_4) over (5).",
+    "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fiber_card",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+    "covers": "Tests a full two-prime fiber in the setting motivated by the normalized weight.",
+    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.splitWitness_finrank"
+    ]
+  },
+  "IUT3.Rem3_1_1.frag.splitWitness_residueDegree": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94, 115, 117"
+    },
+    "content": "Residue degree of the supplied base p-adic field.",
+    "explicit_hypotheses": [],
+    "conclusion": "The residue degree of Q_5 is 1, using the identification of its integer ring with Z_5 and reduction to Z/5Z.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_residueDegree",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+    "covers": "Computes one local input of the numerical match for the supplied-field witness.",
+    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Rem3_1_1.frag.splitWitness_localMatch": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94, 115, 117"
+    },
+    "content": "Numerical match for the supplied pair of base p-adic fields.",
+    "explicit_hypotheses": [],
+    "conclusion": "The supplied Q_5 at each index has the matching rational prime, residue degree and local dimension required by nfIdealLocalMatch.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_localMatch",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+    "covers": "Discharges the arithmetic matching input for the normalized weight on this fiber.",
+    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Rem3_1_1.frag.splitWitness_fullFiber": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94, 115, 117"
+    },
+    "content": "Coverage of the whole fiber by the two-place index.",
+    "explicit_hypotheses": [],
+    "conclusion": "Every height-one prime lying over 5 belongs to the range of the place embedding.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_fullFiber",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+    "covers": "Discharges full represented fiber coverage for this instance of the normalized weight.",
+    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Rem3_1_1.frag.splitWitness_degreeSum": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94, 115, 117"
+    },
+    "content": "Degree sum of the supplied fields in the split fiber.",
+    "explicit_hypotheses": [],
+    "conclusion": "The sum of the local dimensions over the represented rational prime is 2.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_degreeSum",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+    "covers": "Verifies the denominator of the normalized weight in the single-label identity-tower setting.",
+    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Prop3_9.iii.frag.splitWitness_support": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.iii",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 117",
+      "pages_read": "rendered and checked: pages 94, 115, 117"
+    },
+    "content": "Coverage of the support of the principal fractional ideal (5).",
+    "explicit_hypotheses": [],
+    "conclusion": "Every prime where the fractional ideal exponent of (5) is nonzero belongs to the range of the place embedding.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_support",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+    "covers": "Discharges ideal support coverage for the finite global sum.",
+    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Prop3_9.iii.frag.splitWitness_theta": {
+    "kind": "fragment",
+    "parent": "IUT3.Prop3_9.iii",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "pages 94, 115, 117",
+      "pages_read": "rendered and checked: pages 94, 115, 117"
+    },
+    "content": "Theta-side volume of the principal fractional ideal (5) with two supplied copies of Q_5.",
+    "explicit_hypotheses": [
+      "An arbitrary integer-valued q-side exponent function on Fin 2."
+    ],
+    "conclusion": "The theta-side log-volume of the supplied two-place family is the real number -log 5 coerced to EReal, for any q-side exponents.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.splitWitness_theta",
+    "lean_module": "IUT.PaperIII.Corollary312.AdmissiblePlacesSplitWitness",
+    "covers": "Evaluates the finite weighted sum in the supplied-field setting motivated by Proposition 3.9.",
+    "not_covered": "No identification with finite-place completions, extended ideals, source packets or arithmetic line bundles.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Cor3_12.StepXI.f.frag.model_projection_containment": {
+    "kind": "fragment",
+    "parent": "IUT3.Cor3_12.StepXI.f",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 184",
+      "pages_read": "rendered and checked: pages 104 to 105, 117, 127, 154 to 156, 173 to 175, 181 to 184"
+    },
+    "content": "Assumed coordinate projection coverage puts the supplied region Q in the least principal-box hull of the joint union. No log-volume sign hypothesis is used.",
+    "explicit_hypotheses": [
+      "Finite product of normed fields with discrete norms",
+      "The union has compact closure and nonzero coordinate projections",
+      "Each coordinate projection of Q is contained in the corresponding union projection"
+    ],
+    "conclusion": "Q is contained in the principal hull of the union.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.modelPilot_subset_pktHull",
+    "lean_module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+    "covers": "Geometry of two supplied model regions. The proof uses the coordinate bounds of the least principal box, not a source coverage premise.",
+    "not_covered": "No input prime-strip link, simultaneous holomorphic expressibility, or source objects are defined or checked.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "scope": "model_test",
+    "obligations": []
+  },
+  "IUT3.Cor3_12.StepXI.f.frag.model_comparison_assembly": {
+    "kind": "fragment",
+    "parent": "IUT3.Cor3_12.StepXI.f",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 184",
+      "pages_read": "rendered and checked: pages 104 to 105, 117, 127, 154 to 156, 173 to 175, 181 to 184"
+    },
+    "content": "On supplied products, projection coverage yields hull containment, which gives the global inequality by finite-support monotonicity without a sign premise. Positive q-side masses and compact-finiteness yield positive finite hull masses. The hull support gives the real finite sum. Separate local container upper bounds use the principal form, stability and column containment. Only the separate admissible-family conclusion assumes a negative q-side sign.",
+    "explicit_hypotheses": [
+      "A place-indexed family of finite products of proper discretely normed fields with supplied group actions, measurable spaces, orbits, columns, measures, q-side regions and positive place weights",
+      "The joint unions lie in the principal hull domain and the containers are principal boxes",
+      "Column containment, container stability, and coordinate projection coverage",
+      "The q-side and hull log-volumes each vanish outside a finite set of places",
+      "Each q-side region has positive measure, and each measure is finite on compact sets"
+    ],
+    "conclusion": "The q-side regions lie in the hulls, the global hull log-volume is real, and the global q-side log-volume is at most the global hull log-volume. Each hull log-volume is bounded above by that of its container.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.modelComparisonAssembly",
+    "lean_module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+    "covers": "Model test motivated by page 184, on supplied products only. Assumed projection coverage and the hull domain give containment. Positive q-side masses and compact-finiteness imply positive finite principal hull masses, and hull support gives a finite real sum. The two finite supports and containment give the comparison without a sign premise. The global hull value is not assumed nonnegative. Principal container form, stability, and column containment give the separate local bound.",
+    "not_covered": "No construction or identification of source pilot regions, actions, containers, determinant normalization, or source projection coverage.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "CONDITIONALLY_VERIFIED",
+    "scope": "model_test",
+    "obligations": [
+      "hs: stability of the container under (Ind1), (Ind2); for (Ind2) compare Proposition 1.2 (vi), page 32; for (Ind1) no assertion found on the pages read."
+    ],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.modelComparisonAssembly_admConclusion"
+    ],
+    "notes": "The companion interface theorem uses the same containment and measure premises with an assumed negative q-side sign, solely to form the numerical interface. It does not require the local container premises. No source coverage implication is proved, and no region, action, container or normalization is identified with a source object."
+  },
+  "IUT3.Cor3_12.StepXI.f.frag.model_comparison_split_strict": {
+    "kind": "fragment",
+    "parent": "IUT3.Cor3_12.StepXI.f",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 184",
+      "pages_read": "rendered and checked: pages 104 to 105, 117, 127, 154 to 156, 173 to 175, 181 to 184"
+    },
+    "content": "In a one-place split swap model, projection coverage holds although the supplied region misses the joint union. This separates coverage from membership in the union. The assembly supplies hull containment. The strict comparison here is by sign: a negative model log-volume is below zero.",
+    "explicit_hypotheses": [
+      "A prime p and the Borel measurable structure on the p-adic field"
+    ],
+    "conclusion": "Projection coverage and disjointness from the joint union both hold, with placewise containment after taking the hull. The global q-side log-volume is minus twice log p and is strictly below the global hull log-volume zero. The container log-volume is zero.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.modelSplitStrict",
+    "lean_module": "IUT.PaperIII.Corollary312.ModelComparisonAssembly",
+    "covers": "A split-model test of coverage, disjointness and explicit Haar values only.",
+    "not_covered": "No identification with source geometry or normalization. No implication about C5 on the source objects.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "scope": "model_test",
+    "obligations": [],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.modelSplitCoverage",
+      "IUT.PaperIII.Corollary312.modelSplitDisjoint",
+      "IUT.PaperIII.Corollary312.modelSplitHull"
+    ]
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionFinite": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94 and 117"
+    },
+    "content": "A number-field completion at a prime over p is finite over the rational p-adic field for the scalar algebra obtained by completing the rational embedding.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "The rational prime below v is p."
+    ],
+    "conclusion": "The actual adic completion at v is a finite module over Q_p with the constructed scalar algebra.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionFinite",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+    "covers": "Finiteness of a local field in the single-label identity-tower setting motivated by the local degrees in Remark 3.1.1 (ii).",
+    "not_covered": "Exact degree of the completion, selection of places, paper weights, and tensor packets.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": []
+  },
+  "IUT3.Rem3_1_1.frag.finitePlaceCompletionResidueCard": {
+    "kind": "fragment",
+    "parent": "IUT3.Rem3_1_1",
+    "scope": "model_test",
+    "source": {
+      "paper": "Inter-universal Teichmuller Theory III",
+      "pdf_pages": "page 94",
+      "pages_read": "rendered and checked: pages 94 and 117"
+    },
+    "content": "The residue cardinality of the actual completion's valuation subring is the global residue cardinality, via the equivalence induced by the integer embedding.",
+    "explicit_hypotheses": [
+      "K is a number field and v is a height-one prime of its ring of integers.",
+      "The rational prime below v is p."
+    ],
+    "conclusion": "The residue field of the valuation subring of the completion at v has p to the power of the global inertia degree elements.",
+    "lean_declaration": "IUT.PaperIII.Corollary312.finitePlaceCompletionResidueCard",
+    "lean_module": "IUT.PaperIII.Corollary312.FinitePlaceCompletionBridge",
+    "covers": "Residue cardinality in the number-field input to the finite-place arithmetic setting associated with Remark 3.1.1 (ii).",
+    "not_covered": "Identification of the valuation subring with the integral closure of Z_p, matching of the local ramification index, and extension of fractional ideals.",
+    "statement_status": "STATEMENT_FORMALIZED",
+    "proof_status": "KERNEL_VERIFIED",
+    "obligations": [],
+    "definitions_required": [
+      "IUT.PaperIII.Corollary312.finitePlaceCompletionResidueEquiv"
+    ],
+    "lemmas": [
+      "IUT.PaperIII.Corollary312.finitePlaceCompletionResidueEquiv_mk"
+    ]
   }
 }

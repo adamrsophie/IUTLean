@@ -4244,7 +4244,12 @@
    "IUT4.Prop1_4.frag.ppv_iii_second",
    "IUT4.Prop1_4.frag.ppv_iii",
    "IUT4.Prop1_4.frag.admArIdeal_logVolume",
-   "IUT4.Prop1_4.frag.haar_content"
+   "IUT4.Prop1_4.frag.haar_content",
+   "IUT4.Prop1_4.frag.log_content",
+   "IUT4.Prop1_4.frag.packet_compact_open_content",
+   "IUT4.Prop1_4.frag.packet_content_transport",
+   "IUT4.Prop1_4.frag.packet_content_rectangle",
+   "IUT4.Prop1_4.frag.packet_content_coordinate_test"
   ]
  },
  "IUT4.Prop1_4.frag.ii_identity": {
@@ -14962,5 +14967,166 @@
    "IUT.PaperIV.LocalFields.haarContent_haar_laws",
    "IUT.PaperIV.LocalFields.haarContent_eq_haar"
   ]
+ },
+ "IUT4.Prop1_4.frag.log_content": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 13 to 14",
+   "pages_read": "renders of pages 13 and 14, and of [AbsTopIII] pages 137 to 139"
+  },
+  "content": "On a nonempty compact open subset A of the integer units of a finite extension of Q_p, injectivity of the p-adic logarithm implies that its image is compact open, has the same real content as A, and has the same natural logarithm of content as A.",
+  "explicit_hypotheses": [
+   "p prime and L a finite extension of Q_p with the spectral norm and compatible Z_p-algebra structure",
+   "A a nonempty compact open subset of the image of the integer units into L",
+   "extLogUnit is injective on A",
+   "c is real content on compact opens, additive on disjoint unions, invariant under additive translation, and normalized at the ring of integers"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "There is a bundled compact open B with underlying set extLogUnit(A), and for every such c, c(A) = c(B) and Real.log(c(A)) = Real.log(c(B)).",
+  "definitions_required": [],
+  "results_used": [
+   "IUT4.Prop1_4.frag.haar_content"
+  ],
+  "external_dependencies": [
+   "[AbsTopIII], Proposition 5.7 (i)(a), (i)(c), pages 137 to 139"
+  ],
+  "lean_declaration": "IUT.PaperIV.LocalFields.logContent_eq",
+  "lean_module": "IUT.PaperIV.LocalFields.LogCompactOpenVolume",
+  "covers": "The equality μₖˡᵒᵍ(A) = μₖˡᵒᵍ(logₖ(A)) of [AbsTopIII], Proposition 5.7 (i)(c), page 138, for nonempty compact opens in the integer units. The real content convention allows zero at the empty set. The degree-divided form uses the normalization of IUT IV Proposition 1.4 (i), page 13.",
+  "not_covered": "Unrestricted open subsets beyond the compact open domain, the induced volume on the torsion quotient used in the proof of Proposition 1.4 (ii), packet content, and reconstruction.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [
+   "The local assertion on page 138 says open subset, while the defining volume on page 137 has the compact open domain. This fragment records only the nonempty compact open version."
+  ],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.logContent_padicMuLog"
+  ]
+ },
+ "IUT4.Prop1_4.frag.packet_compact_open_content": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 13 to 14",
+   "pages_read": "renders of pages 9, 13 and 14",
+   "pages_in_paper": "Topics in Absolute Anabelian Geometry III, pages 137 to 139"
+  },
+  "content": "On a finite product of finite extensions of Q_p, the compact open content laws on the product force equality with normalized product Haar on all compact opens.",
+  "explicit_hypotheses": [
+   "p prime and a finite family of finite extensions of Q_p with the spectral topology",
+   "additive Haar measures on the factors with the Borel measurable structures",
+   "c a real function on compact opens that is disjoint additive, translation invariant, and one on the product of the integer rings"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "For each compact open A, including the empty set, c(A) is the real product Haar mass of A divided by the real product Haar mass of the integer box.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_eq_haar",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+  "covers": "Model for the compact open domain of Proposition 1.4 (i), page 13. The one-field laws in [AbsTopIII], Proposition 5.7 (i)(a), are imposed on the product. Common-level coset partitions are proved.",
+  "not_covered": "The source packet content laws and the source weights; the logarithm, torsion quotient and reconstruction. The source packet value is not shown to satisfy the three content laws on the product.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test",
+  "lemmas": [
+   "IUT.PaperIV.LocalFields.packetContent_coset_partition"
+  ]
+ },
+ "IUT4.Prop1_4.frag.packet_content_transport": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "pages 9, 13 to 14",
+   "pages_read": "renders of pages 9, 13 and 14"
+  },
+  "content": "For a supplied splitting and real compact open content satisfying the three laws on the product, the degree-divided logarithm of the content of a nonempty compact open image equals packet Haar log-volume.",
+  "explicit_hypotheses": [
+   "p prime and a finite-dimensional commutative Q_p-algebra W split by an algebra equivalence e into finitely many finite extensions",
+   "spectral topology, Borel measurable structures and additive Haar measures in the factors and an additive Haar measure in the coordinates of W",
+   "real compact open content c on the product satisfying disjoint additivity, additive translation invariance and c(integer box)=1",
+   "a set A of W with bundled nonempty compact open image B=e(A)"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "c(B) is positive and log(c(B)) divided by dim W equals padicPacketMuLog at A, normalized on the integral elements of W.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_log_transport",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+  "covers": "Model of the compact open packet log-volume in Proposition 1.4 (i), page 13. Transport uses the image of the integral normalizer and applies to arbitrary compact opens.",
+  "not_covered": "Identifying the exponentiated source packet log-volume with a content satisfying the product laws. The source packet value is not shown to satisfy the three content laws on the product.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT4.Prop1_4.frag.packet_content_rectangle": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13",
+   "pages_read": "renders of pages 9, 13 and 14"
+  },
+  "content": "For real compact open content satisfying the three laws on the product, the dimension-divided logarithm on nonempty compact open rectangles uses the dimension ratios on the already degree-divided one-field Haar logarithms.",
+  "explicit_hypotheses": [
+   "p prime and a finite-dimensional commutative Q_p-algebra W split into finitely many finite extensions L_j",
+   "spectral topology on the factors and Borel measurable spaces with additive Haar measures on the factors and their coordinate spaces and on the coordinates of W",
+   "real compact open content c on the product satisfying the three content laws, normalized on the integer box",
+   "a nonempty compact open set S_j in each factor"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "log(c(product S_j)) / dim W equals the sum of (dim L_j / dim W) times the field-degree-divided Haar log-volume of S_j for each j.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_log_rectangle",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+  "covers": "Rectangle coefficients in the Haar model of Proposition 1.4 (i), page 13, as distinct from tensor-factor additivity in the computation on page 14.",
+  "not_covered": "Identification with any source weight system. The source packet value is not shown to satisfy the three content laws on the product.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test"
+ },
+ "IUT4.Prop1_4.frag.packet_content_coordinate_test": {
+  "kind": "fragment",
+  "parent": "IUT4.Prop1_4",
+  "source": {
+   "paper": "Inter-universal Teichmuller Theory IV",
+   "pdf_pages": "page 13",
+   "pages_read": "renders of pages 9, 13 and 14"
+  },
+  "content": "Scaling one coordinate of the integral box by p isolates its coefficient on the field-degree-divided Haar log-volume. The test is for packet Haar, not the source packet value.",
+  "explicit_hypotheses": [
+   "p prime and a finite-dimensional commutative Q_p-algebra W split into finitely many finite extensions L_j",
+   "a Borel measurable structure and additive Haar measure on the coordinates of W",
+   "a chosen factor a with decidable equality on the index type and a proposed real coefficient w"
+  ],
+  "implicit_hypotheses": [],
+  "conclusion": "The packet Haar value of the box with only O_a replaced by p O_a equals minus w times log p if and only if w equals dim L_a / dim W.",
+  "definitions_required": [],
+  "results_used": [],
+  "external_dependencies": [],
+  "lean_declaration": "IUT.PaperIV.LocalFields.packetContent_coordinate_test",
+  "lean_module": "IUT.PaperIV.LocalFields.PacketCompactOpenContent",
+  "covers": "An independent coordinate test of Haar coefficients, beyond the common-scaling calibration printed in Proposition 1.4 (i), page 13.",
+  "not_covered": "The identification of the source content, its coordinate values or the IUT III weighted functional. The source packet value is not shown to satisfy the three content laws on the product.",
+  "statement_status": "STATEMENT_FORMALIZED",
+  "proof_status": "KERNEL_VERIFIED",
+  "obligations": [],
+  "ambiguities": [],
+  "scope": "model_test"
  }
 }

@@ -23,8 +23,9 @@ to cover the ideal support. For the theta-volume weights all represented fibers 
 
 ## Not proved
 
-The local residue and degree matches are assumed for supplied fields, not proved for the
-completions of `K`. No Haar measure on those completions is constructed, and no extension of
+The general comparison assumes the matches for supplied fields.
+The split example `splitWitness_localMatch` proves them for two supplied copies
+of the base field at 5. The matches are not proved for the completions of `K`. No Haar measure on those completions is constructed, and no extension of
 a global ideal to the completion is identified with a power of its maximal ideal. Regions
 other than powers of maximal ideals, the labels and processions, and the archimedean places
 are not included.
